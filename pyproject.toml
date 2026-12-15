@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lceda-eco-agent"
+version = "0.1.0"
+description = "可审计、可复核的嘉立创EDA工程改版助手"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["jsonschema>=4.22,<5"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+eco-agent = "eco_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+eco_agent = ["eco-plan.v1.schema.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
