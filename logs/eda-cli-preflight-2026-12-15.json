@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "product": "嘉立创EDA专业版",
+  "app_version": "4.1.128.eafc08c8",
+  "format_cli_bundle": "0.3.101.420b48f4",
+  "node_executable": "D:\\node.EXE",
+  "format_cli_executable": "C:\\Program Files\\lceda-pro\\resources\\app\\assets\\pro-api\\0.3.101.420b48f4\\cli.js",
+  "cli_help_exit_code": 0,
+  "cli_help": "用法：node cli.js <command> [options]\n\n命令：\n  help [options]      渐进式查询全部接口信息（帮助文档披露）\n  validate [options]  校验 eprj3 整文件格式完整性（lc-protocol 校验器）\n\nvalidate 选项：\n  --file <路径>            要校验的源文件（必需）\n  --doc <TYPE>             期望的文档类型（如 SCH_PAGE / PCB）\n  --lenient                必填字段缺失降为 warning（存量老文件用）\n  --no-schema              跳过 JSON Schema 字段校验\n  --max-problems <N>       最多返回 N 条问题\n  --quiet                  不输出 info 级问题\n\nhelp 选项：\n  --namespace <eda|format|external>  命名空间（缺省返回总览）\n  --class-name <name>                类名 / 类型名 / external 分组名（别名 --type-name）\n  --method-name <name>               方法名 / 接口名（仅 eda 场景）\n\n未列出的选项会直接报错，不会被静默忽略。\n\n示例：\n  node cli.js help\n  node cli.js help --namespace eda\n  node cli.js help --namespace eda --class-name PCB_Document\n  node cli.js help --namespace eda --class-name PCB_Document --method-name autoLayout\n  node cli.js help --namespace format --class-name EStrokeStyle\n",
+  "blockers": []
+}
