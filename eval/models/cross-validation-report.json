@@ -1,0 +1,90 @@
+{
+  "schemaVersion": "model-cross-validation.v1",
+  "createdAtUtc": "2026-12-16T05:50:33.718373+00:00",
+  "status": "BLOCKED_MISSING_CREDENTIALS",
+  "inputs": {
+    "project_topology.json": "4c6fb9d5c6e92c2f888b96bbbb007491a996f2b91917605b1028002f9c25bcf6",
+    "stm32f103c8t6_pins.json": "171dbfc7e8b3d0aa5a5ab4f84e13f4b29c809651807055d7dfabb89f3727cbc8",
+    "gd32f103c8t6_pins.json": "73ee40bae02073004dba272f3cb04d456115886d28f35227f3a80761f0111338",
+    "critical_pin_evidence.json": "8a658eb955236b2cc56ef66ec1c937680ee88529ac5acddbad218be9198cb7d2"
+  },
+  "promptSha256": "3d47b62a5299a8b5e4b0684f8b57e3d8cc5b8da0a629d1848b5dce4d11072ed2",
+  "providers": {
+    "deepseek": {
+      "model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "credentialEnv": "DEEPSEEK_API_KEY",
+      "credentialPresent": false,
+      "requestParameters": {
+        "temperature": 0,
+        "max_tokens": 8192,
+        "response_format": {
+          "type": "json_object"
+        }
+      },
+      "promptSha256": "3d47b62a5299a8b5e4b0684f8b57e3d8cc5b8da0a629d1848b5dce4d11072ed2",
+      "inputSourceSha256": {
+        "project_topology.json": "4c6fb9d5c6e92c2f888b96bbbb007491a996f2b91917605b1028002f9c25bcf6",
+        "stm32f103c8t6_pins.json": "171dbfc7e8b3d0aa5a5ab4f84e13f4b29c809651807055d7dfabb89f3727cbc8",
+        "gd32f103c8t6_pins.json": "73ee40bae02073004dba272f3cb04d456115886d28f35227f3a80761f0111338",
+        "critical_pin_evidence.json": "8a658eb955236b2cc56ef66ec1c937680ee88529ac5acddbad218be9198cb7d2"
+      }
+    },
+    "qwen": {
+      "model": "qwen-plus",
+      "endpoint": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1/chat/completions",
+      "credentialEnv": "DASHSCOPE_API_KEY",
+      "credentialPresent": false,
+      "requestParameters": {
+        "temperature": 0,
+        "max_tokens": 8192,
+        "response_format": {
+          "type": "json_object"
+        }
+      },
+      "promptSha256": "3d47b62a5299a8b5e4b0684f8b57e3d8cc5b8da0a629d1848b5dce4d11072ed2",
+      "inputSourceSha256": {
+        "project_topology.json": "4c6fb9d5c6e92c2f888b96bbbb007491a996f2b91917605b1028002f9c25bcf6",
+        "stm32f103c8t6_pins.json": "171dbfc7e8b3d0aa5a5ab4f84e13f4b29c809651807055d7dfabb89f3727cbc8",
+        "gd32f103c8t6_pins.json": "73ee40bae02073004dba272f3cb04d456115886d28f35227f3a80761f0111338",
+        "critical_pin_evidence.json": "8a658eb955236b2cc56ef66ec1c937680ee88529ac5acddbad218be9198cb7d2"
+      }
+    }
+  },
+  "missingCredentialEnvironmentVariables": [
+    "DEEPSEEK_API_KEY",
+    "DASHSCOPE_API_KEY"
+  ],
+  "calls": {
+    "deepseek": {
+      "state": "skipped_missing_credentials",
+      "latencyMs": null,
+      "usage": null,
+      "candidate": null,
+      "summary": {
+        "returnedPinCount": null,
+        "missingPinNumbers": null,
+        "pendingReviewCount": null,
+        "confidence": null
+      }
+    },
+    "qwen": {
+      "state": "skipped_missing_credentials",
+      "latencyMs": null,
+      "usage": null,
+      "candidate": null,
+      "summary": {
+        "returnedPinCount": null,
+        "missingPinNumbers": null,
+        "pendingReviewCount": null,
+        "confidence": null
+      }
+    }
+  },
+  "comparison": {
+    "state": "not_run",
+    "comparedSourcePinCount": null,
+    "agreementRate": null,
+    "conflictCount": null
+  }
+}

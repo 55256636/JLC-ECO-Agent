@@ -1,0 +1,2 @@
+provider=deepseek event=skipped reason=missing_credential env=DEEPSEEK_API_KEY http_requests=0
+provider=qwen event=skipped reason=missing_credential env=DASHSCOPE_API_KEY http_requests=0
