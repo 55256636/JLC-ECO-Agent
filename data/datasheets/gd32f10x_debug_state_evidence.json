@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "official-debug-state-evidence.v1",
+  "status": "VERIFIED_SOURCE_EXCERPTS",
+  "manufacturer": "GigaDevice",
+  "documents": [
+    {
+      "documentId": "gd32f10x_an076_rev1_3",
+      "title": "GD32F10x Series Hardware Development Guide",
+      "documentNumber": "AN076",
+      "revision": "1.3",
+      "sourceUrl": "https://www.gd32mcu.com/data/documents/applicationNote/AN076%20GD32F10x%20Hardware%20Development%20Guide_Rev1.3.pdf",
+      "pdfSha256": "6fb09b194be0b3d4de4b96e37fa340a669aae029abd030e7599a18d195fe7c3e",
+      "evidence": [
+        {
+          "id": "an076_reset_modes",
+          "page": 35,
+          "excerpt": "After reset, the debug related ports are in input PU/PD mode, where:\nPA14: JTCK/SWCLK in pull-down mode.\nPA13: JTMS/SWDIO in pull-up mode.",
+          "excerptSha256": "13c0f9c34c071b0730cc6e79d9073627402d1402dfbf010fe97aebaac2e080bc",
+          "supports": ["PA13/SWDIO reset input pull-up", "PA14/SWCLK reset input pull-down"]
+        },
+        {
+          "id": "an076_swd_assignment",
+          "page": 35,
+          "excerpt": "Table 2-11. SWD Download Debug Interface Assignment\nAlternate function GPIO Port\nSWDIO PA13\nSWCLK PA14",
+          "excerptSha256": "4b886ba2f70fdc6fc4fb5ff0f55a52e6450d804b387d0def8bc29b39846a697c",
+          "supports": ["SWDIO=PA13", "SWCLK=PA14"]
+        }
+      ]
+    },
+    {
+      "documentId": "gd32f10x_user_manual_rev2_9",
+      "title": "GD32F10x User Manual",
+      "revision": "2.9",
+      "sourceUrl": "https://www.gd32mcu.com/data/documents/userManual/GD32F10x_User_Manual_Rev2.9.pdf",
+      "pdfSha256": "fb9e5d9877923c078c283f35098e3916370d47390a3fc7c46ce03418b2a39b1c",
+      "evidence": [
+        {
+          "id": "user_manual_reset_swj",
+          "page": 160,
+          "excerpt": "JTAG-DP and SW-DP Enabled (Reset state)\n000 X X X X X\nThe SWJ(Serial Wire JTAG) supports JTAG or SWD access to the Cortex debug port.\nThe default state after reset is SWJ ON without trace. This allows JTAG or SW mode to be enabled by sending a specific sequence on the JTMS/JTCK pin.",
+          "excerptSha256": "41894a13848ce7de6c803924af9daeb473b568dcd65836a223e0909e9b4d4dda",
+          "supports": ["JTAG-DP and SW-DP enabled in reset state", "SWD access to Cortex debug port"]
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Evidence establishes the GD32F10x pin assignment and documented reset state; firmware may subsequently change SWJ configuration.",
+    "This evidence does not change the automatic pending_review disposition and does not constitute a human approval or ECO execution authorization."
+  ]
+}

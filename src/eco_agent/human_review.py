@@ -22,15 +22,42 @@ def _write(path: Path, value: Any) -> None:
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
+def _validate_debug_state_evidence(evidence: dict[str, Any]) -> None:
+    expected_ids = {"an076_reset_modes", "an076_swd_assignment", "user_manual_reset_swj"}
+    found: dict[str, dict[str, Any]] = {}
+    for document in evidence.get("documents", []):
+        digest = str(document.get("pdfSha256", ""))
+        if len(digest) != 64 or any(char not in "0123456789abcdef" for char in digest.lower()):
+            raise ValueError(f"Invalid official PDF SHA-256 in {document.get('documentId', 'unknown document')}.")
+        for excerpt in document.get("evidence", []):
+            excerpt_id = str(excerpt.get("id", ""))
+            actual = hashlib.sha256(str(excerpt.get("excerpt", "")).encode("utf-8")).hexdigest()
+            if actual != excerpt.get("excerptSha256"):
+                raise ValueError(f"Excerpt SHA-256 mismatch for official evidence {excerpt_id}.")
+            if excerpt_id in found:
+                raise ValueError(f"Duplicate official evidence id: {excerpt_id}.")
+            found[excerpt_id] = excerpt
+    missing = expected_ids - set(found)
+    if missing:
+        raise ValueError(f"Missing required GD32 reset/SWD evidence: {', '.join(sorted(missing))}.")
+
+
 def build_review_packet(
     cross_validation_path: Path,
     source_pin_evidence_path: Path,
     target_pin_evidence_path: Path,
     critical_evidence_path: Path,
     topology_path: Path,
+    debug_state_evidence_path: Path | None = None,
 ) -> dict[str, Any]:
-    paths = [Path(cross_validation_path), Path(source_pin_evidence_path), Path(target_pin_evidence_path), Path(critical_evidence_path), Path(topology_path)]
-    evaluation, source_doc, target_doc, critical, topology = [_read(path) for path in paths]
+    base_paths = [Path(cross_validation_path), Path(source_pin_evidence_path), Path(target_pin_evidence_path), Path(critical_evidence_path), Path(topology_path)]
+    paths = list(base_paths)
+    if debug_state_evidence_path is not None:
+        paths.append(Path(debug_state_evidence_path))
+    evaluation, source_doc, target_doc, critical, topology = [_read(path) for path in base_paths]
+    debug_state_evidence = _read(Path(debug_state_evidence_path)) if debug_state_evidence_path is not None else None
+    if debug_state_evidence is not None:
+        _validate_debug_state_evidence(debug_state_evidence)
     if evaluation.get("status") != "COMPLETED_HUMAN_REVIEW_REQUIRED":
         raise ValueError("A completed two-provider evaluation is required before creating a review packet.")
     comparison = evaluation.get("comparison", {})
@@ -69,6 +96,7 @@ def build_review_packet(
                 "targetName": target_pin["name"],
                 "projectNet": project_nets.get(number),
                 "criticalRole": critical_item.get("role") if critical_item else None,
+                "criticalEvidenceConditions": critical_item.get("evidenceConditions") if critical_item else None,
                 "sourceDatasheetEvidence": {
                     "page": source_pin["evidence"]["page"],
                     "excerpt": source_pin["evidence"]["excerpt"],
@@ -100,6 +128,18 @@ def build_review_packet(
             path.name: {"path": path.as_posix(), "sha256": _sha256(path)}
             for path in paths
         },
+        "devicePackages": {
+            "source": source_doc.get("package"),
+            "target": target_doc.get("package"),
+        },
+        "supportingEvidence": {
+            "gd32DebugState": debug_state_evidence,
+        },
+        "projectInterfaces": {
+            "usb": critical.get("actualUsbInterface"),
+            "clocks": critical.get("actualClockInterfaces"),
+            "uart": critical.get("actualUartInterface"),
+        },
         "crossValidation": {
             "promptSha256": evaluation.get("promptSha256"),
             "agreementRate": comparison.get("agreementRate"),
@@ -112,7 +152,7 @@ def build_review_packet(
             "acceptedDecisions": ["confirmed", "blocked", "pending_review"],
             "unresolvedPinsKeepExecutionBlocked": True,
             "modelConfidenceDoesNotConstituteApproval": True,
-            "pins34And37": "Remain pending_review unless a human records separate firmware/debug-mode evidence with a verified file hash and rationale.",
+            "pins34And37": "Their original automatic disposition stays pending_review. A human may cite the packet-bound official GD32 reset-state/SWD evidence or a separately hashed firmware/debug-mode file; these are evidence for review, not an automatic decision.",
             "approval": "A separate human decision file must bind to this packet SHA-256, identify reviewer and timestamp, and resolve every pin. Approval only changes gate status; it never runs the EDA executor.",
         },
         "pinReviews": review_items,
@@ -120,19 +160,68 @@ def build_review_packet(
 
 
 def build_decision_template(packet: dict[str, Any], packet_sha256: str) -> dict[str, Any]:
+    approved_roles = {"VBAT", "VDD", "VSS", "VDDA", "VSSA", "NRST", "BOOT0", "OSC32_IN", "OSC32_OUT", "OSC_IN", "OSC_OUT", "SWDIO", "SWCLK"}
+    debug_evidence = (packet.get("supportingEvidence") or {}).get("gd32DebugState") or {}
+    debug_ref_by_id = {
+        item["id"]: f"debugEvidence:{document['documentId']}:page{item['page']}:sha256:{item['excerptSha256']}"
+        for document in debug_evidence.get("documents", [])
+        for item in document.get("evidence", [])
+    }
+    required_debug_evidence_ids = {"an076_reset_modes", "an076_swd_assignment", "user_manual_reset_swj"}
+    debug_evidence_ready = required_debug_evidence_ids.issubset(debug_ref_by_id)
+
+    def proposed_decision(item: dict[str, Any]) -> tuple[str, str, list[str]]:
+        number = item["sourcePinNumber"]
+        role = item.get("criticalRole")
+        source_page = item["sourceDatasheetEvidence"]
+        target_page = item["targetDatasheetEvidence"]
+        evidence_conditions = item.get("criticalEvidenceConditions") or {}
+        conditions_ok = all(evidence_conditions.get(key) is True for key in (
+            "samePhysicalPinNumber", "sameLqfp48Package", "sourceFunctionExplicit", "targetFunctionExplicit", "snippetsAndHashesVerified"
+        ))
+        package_ok = packet.get("devicePackages") == {"source": "LQFP48", "target": "LQFP48"}
+        same_pin = item.get("sourcePinNumber") == item.get("targetPhysicalPinNumber")
+        references = [
+            f"sourceExcerptSha256:{source_page['excerptSha256']}",
+            f"targetExcerptSha256:{target_page['excerptSha256']}",
+        ]
+        eligible = role in approved_roles and package_ok and same_pin and conditions_ok
+        if number in {"34", "37"}:
+            eligible = eligible and debug_evidence_ready
+            references.extend(debug_ref_by_id[key] for key in sorted(required_debug_evidence_ids) if key in debug_ref_by_id)
+        if eligible:
+            reason = f"{role} has same-number LQFP48 source/target evidence and verified vendor excerpts; this is a proposed hardware-review outcome only."
+            if number in {"34", "37"}:
+                reason += " Official GD32 documents also identify the SWD pins and reset-state debug configuration; firmware may still change that configuration."
+            if number in {"3", "4", "5", "6"}:
+                reason += " This proposal covers pin-function correspondence only; oscillator electrical limits and the real crystal/load network still need engineering review."
+            return "approved_for_execution", reason, references
+        return "pending_review", "Pin multiplexing, peripheral-instance compatibility, or the requested evidence conditions are not fully established for this project; keep for human review.", references
+
     return {
         "schemaVersion": "eco-human-review-decision.v1",
         "packetSha256": packet_sha256,
         "reviewer": "",
         "reviewedAtUtc": "",
         "decision": "pending_review",
+        "reviewNotice": "Per-pin proposals are recommendations from bound LQFP48 evidence. Every actual decision remains pending_review until a human signs it; proposals do not change automatic dispositions or authorize ECO execution.",
+        "proposalCaveats": [
+            "Same-number LQFP48 pins do not prove identical alternate-function peripheral instances.",
+            "The real project routes U1 PA9/PA10 (pins 30/31) to CH340N as USART1_TX/RX; the GD32 datasheet names those target functions USART0_TX/RX. Both pins remain pending_review until firmware migration is reviewed.",
+            "The USB-C D+/D- path is through CH340N and has no MCU U1 pins on those nets; it is not a reason to approve MCU USB mappings.",
+            "Crystal pin suggestions cover pin-function correspondence only. Oscillator electrical limits and crystal/load-network compatibility remain unverified.",
+        ],
         "pinDecisions": [
             {
                 "sourcePinNumber": item["sourcePinNumber"],
                 "decision": "pending_review",
+                "proposedDecision": proposed_decision(item)[0],
+                "proposalRationale": proposed_decision(item)[1],
+                "proposedEvidenceRefs": proposed_decision(item)[2],
                 "reviewer": "",
                 "rationale": "",
                 "evidenceRefs": [f"sourceExcerptSha256:{item['sourceDatasheetEvidence']['excerptSha256']}", f"targetExcerptSha256:{item['targetDatasheetEvidence']['excerptSha256']}"],
+                "debugStateEvidenceRefs": [debug_ref_by_id[key] for key in sorted(required_debug_evidence_ids) if key in debug_ref_by_id] if item["sourcePinNumber"] in {"34", "37"} else [],
                 "firmwareEvidence": None if not item["requiresSpecialFirmwareEvidence"] else {"path": "", "sha256": "", "description": ""},
             }
             for item in packet["pinReviews"]
@@ -184,19 +273,31 @@ def validate_human_decision(packet_path: Path, decision_path: Path) -> dict[str,
         if not required_refs.issubset(refs):
             blockers.append(f"Pin {number}: exact source and target Datasheet excerpt hashes must be cited.")
         if number in {"34", "37"} and item.get("decision") == "confirmed":
-            firmware = item.get("firmwareEvidence")
-            if not isinstance(firmware, dict):
-                blockers.append(f"Pin {number}: firmware/debug-mode evidence is required; the default SWD review gate remains pending.")
+            debug_evidence = (packet.get("supportingEvidence") or {}).get("gd32DebugState") or {}
+            debug_ref_by_id = {
+                evidence["id"]: f"debugEvidence:{document['documentId']}:page{evidence['page']}:sha256:{evidence['excerptSha256']}"
+                for document in debug_evidence.get("documents", [])
+                for evidence in document.get("evidence", [])
+            }
+            required_debug_ids = {"an076_reset_modes", "an076_swd_assignment", "user_manual_reset_swj"}
+            required_debug_refs = {debug_ref_by_id[key] for key in required_debug_ids if key in debug_ref_by_id}
+            submitted_debug_refs = set(item.get("debugStateEvidenceRefs", [])) if isinstance(item.get("debugStateEvidenceRefs"), list) else set()
+            if len(required_debug_refs) == len(required_debug_ids) and required_debug_refs.issubset(submitted_debug_refs):
+                pass
             else:
-                evidence_path = Path(str(firmware.get("path", "")))
-                try:
-                    actual_hash = _sha256(evidence_path)
-                except OSError:
-                    actual_hash = None
-                if not actual_hash or firmware.get("sha256") != actual_hash:
-                    blockers.append(f"Pin {number}: firmware evidence file is missing or its SHA-256 does not match.")
-                if not str(firmware.get("description", "")).strip():
-                    blockers.append(f"Pin {number}: firmware evidence description is required.")
+                firmware = item.get("firmwareEvidence")
+                if not isinstance(firmware, dict):
+                    blockers.append(f"Pin {number}: cite the packet-bound GD32 reset/SWD excerpts or provide a hash-verified firmware/debug-mode evidence file.")
+                else:
+                    evidence_path = Path(str(firmware.get("path", "")))
+                    try:
+                        actual_hash = _sha256(evidence_path)
+                    except OSError:
+                        actual_hash = None
+                    if not actual_hash or firmware.get("sha256") != actual_hash:
+                        blockers.append(f"Pin {number}: firmware evidence file is missing or its SHA-256 does not match.")
+                    if not str(firmware.get("description", "")).strip():
+                        blockers.append(f"Pin {number}: firmware evidence description is required.")
     if decision.get("decision") == "approve" and any(item.get("decision") != "confirmed" for item in submitted.values()):
         blockers.append("Every pin must be explicitly confirmed before approving ECO review.")
     approved = not blockers and decision.get("decision") == "approve"

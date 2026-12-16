@@ -25,6 +25,7 @@ def main() -> int:
     packet_parser.add_argument("--target-pins", type=Path, required=True)
     packet_parser.add_argument("--critical-evidence", type=Path, required=True)
     packet_parser.add_argument("--topology", type=Path, required=True)
+    packet_parser.add_argument("--debug-state-evidence", type=Path)
     packet_parser.add_argument("--packet-output", type=Path, required=True)
     packet_parser.add_argument("--decision-template-output", type=Path, required=True)
     decision_parser = commands.add_parser("validate", help="validate a human decision without running EDA")
@@ -40,6 +41,7 @@ def main() -> int:
             target_pin_evidence_path=args.target_pins,
             critical_evidence_path=args.critical_evidence,
             topology_path=args.topology,
+            debug_state_evidence_path=args.debug_state_evidence,
         )
         args.packet_output.parent.mkdir(parents=True, exist_ok=True)
         args.packet_output.write_text(json.dumps(packet, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
