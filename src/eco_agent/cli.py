@@ -13,6 +13,7 @@ from .critical_evidence import write_critical_pin_evidence
 from .eda import discover_installation, run_cli_help, validate_project_file
 from .datasheet import write_lqfp48_evidence
 from .models import run_model_cross_validation
+from .scenarios import build_incompatible_package_report
 from .topology import parse_topology_files, write_topology
 from .rules import evaluate_real_topology
 from .validation import validate_plan, validate_project_artifact
@@ -151,6 +152,15 @@ def build_parser() -> argparse.ArgumentParser:
     models.add_argument("--critical-evidence", type=Path, required=True, help="关键脚与实际接口证据 JSON")
     models.add_argument("--output-dir", type=Path, required=True, help="评测产物目录，建议 eval/models")
 
+    incompatible = commands.add_parser(
+        "audit-incompatible-package", help="用显式测试目标封装生成阻断风险报告；不调用 EDA 执行器"
+    )
+    incompatible.add_argument("--project", type=Path, required=True, help="真实校准副本 .eprj3 入口")
+    incompatible.add_argument("--topology", type=Path, required=True, help="与工程对应的真实拓扑 JSON")
+    incompatible.add_argument("--source-pins", type=Path, required=True, help="源器件官方 Datasheet 引脚证据 JSON")
+    incompatible.add_argument("--target-package", required=True, help="用于门禁负例的测试封装，例如 LQFP64")
+    incompatible.add_argument("--output", type=Path, required=True, help="BLOCKED 风险报告 JSON")
+
     rules = commands.add_parser(
         "evaluate-eco", help="用真实工程拓扑、Datasheet 证据与校准 ERC/DRC 基线执行 ECO 安全规则"
     )
@@ -239,6 +249,25 @@ def main() -> int:
                 }
             )
             return 0 if report["status"] == "COMPLETED_HUMAN_REVIEW_REQUIRED" else 2
+        if args.command == "audit-incompatible-package":
+            report = build_incompatible_package_report(
+                project_path=args.project,
+                topology_path=args.topology,
+                source_pins_path=args.source_pins,
+                target_package=args.target_package,
+            )
+            args.output.parent.mkdir(parents=True, exist_ok=True)
+            args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            _print_json(
+                {
+                    "ok": report["verdict"] == "BLOCKED" and not report["execution"]["executionLayerEntered"],
+                    "verdict": report["verdict"],
+                    "targetPackage": report["scenarioInput"]["targetPackage"],
+                    "riskReport": str(args.output.resolve()),
+                    "edaCommandsIssued": report["execution"]["edaCommandsIssued"],
+                }
+            )
+            return 0
         if args.command == "evaluate-eco":
             report = evaluate_real_topology(
                 topology_path=args.topology,
