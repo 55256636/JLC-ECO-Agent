@@ -1,0 +1,23 @@
+{
+  "schematicNetlist": {
+    "name": "schematic-netlist-jlceda.json",
+    "bytes": 129655,
+    "api": "eda.sch_Netlist.getNetlist(\\\"JLCEDA\\\")"
+  },
+  "schematicBom": {
+    "name": "schematic-bom.csv",
+    "bytes": 1385,
+    "api": "eda.sch_ManufactureData.getBomFile(\\\"baseline-bom\\\",\\\"csv\\\")"
+  },
+  "pcbNetlist": {
+    "name": "baseline-pcb-netlist.enet",
+    "reportedBytes": 83153,
+    "api": "eda.pcb_ManufactureData.getNetlistFile(\\\"baseline-pcb-netlist\\\",\\\"JLCEDA\\\")"
+  },
+  "pcbBom": {
+    "name": "baseline-pcb-bom.csv",
+    "reportedBytes": 2500,
+    "api": "eda.pcb_ManufactureData.getBomFile(\\\"baseline-pcb-bom\\\",\\\"csv\\\")"
+  },
+  "pcbLayerCount": 289
+}

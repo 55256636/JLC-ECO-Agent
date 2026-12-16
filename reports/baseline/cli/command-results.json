@@ -1,0 +1,33 @@
+[
+  {
+    "command": "C:\\Program Files\\lceda-pro\\lceda-pro.exe --help",
+    "exitCode": 0,
+    "ok": true,
+    "log": "help.log"
+  },
+  {
+    "command": "C:\\Program Files\\lceda-pro\\lceda-pro.exe doctor",
+    "exitCode": 0,
+    "ok": true,
+    "log": "doctor.log"
+  },
+  {
+    "command": "C:\\Program Files\\lceda-pro\\lceda-pro.exe open --path \"D:/JLC-ECO-Agent/data/baseline/STM32f103c8t6最小系统板/STM32f103c8t6最小系统板.eprj3\" --headless true",
+    "exitCode": 0,
+    "ok": true,
+    "sessionId": "b13cd6ba-f85a-4b3e-a369-76241cdb405c",
+    "log": "open-eprj3.log"
+  },
+  {
+    "command": "C:\\Program Files\\lceda-pro\\lceda-pro.exe session close --session b13cd6ba-f85a-4b3e-a369-76241cdb405c --destroy",
+    "exitCode": 0,
+    "ok": true,
+    "log": "session-close-check.log"
+  },
+  {
+    "command": "C:\\Program Files\\lceda-pro\\lceda-pro.exe format validate --help",
+    "exitCode": 0,
+    "ok": true,
+    "log": "format-validate-help.log"
+  }
+]

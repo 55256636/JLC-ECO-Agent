@@ -1,0 +1,17 @@
+{
+  "source": "嘉立创EDA专业版 v4.1.128 bridge API exports, see raw invoke logs",
+  "schematic": {
+    "components": 37,
+    "pins": 184,
+    "connectedNets": 47,
+    "bomItems": 16,
+    "bomQuantityTotal": 37.0
+  },
+  "pcb": {
+    "components": 33,
+    "connectedNets": 47,
+    "bomItems": 15,
+    "bomQuantityTotal": 33.0,
+    "layerEntries": 289
+  }
+}

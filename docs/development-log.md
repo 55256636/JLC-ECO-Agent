@@ -9,3 +9,12 @@
 - 验证：Windows Python 3.12环境运行7条安全门单元测试，结果为7 passed。
 - 边界：没有提供本项目的真实 `.eprj3` 文件、选定芯片料号或两颗芯片的官方Datasheet。因此本条记录**只验证了安装包中格式CLI能够运行，不代表真实工程已校验，也不代表AI、替换、网络重连、BOM、ERC或DRC已运行**。
 - 下一个可验证里程碑：对一份参赛期间新建并选定的真实 `.eprj3` 文件运行格式校验，保存工程SHA-256和原始CLI报告。随后读取该真实工程的元件和网表，并采集改版前ERC作为工程基线。
+
+## 2026-12-16：真实STM32工程基线与EDA导出
+
+- 工程：`data/baseline/STM32f103c8t6最小系统板/`，包含 `.eprj3` 入口、`sch/`、`pcb/` 和工程说明。入口 SHA-256 与确定性目录树摘要见 [`reports/baseline/project-manifest.json`](../reports/baseline/project-manifest.json)。
+- EDA：嘉立创EDA专业版 `4.1.128.eafc08c8`。桌面 CLI `doctor` 与 `open --path ... --headless true` 成功；通过真实会话 API 导出原理图及 PCB 网表/BOM、PCB 层，并执行实际 SCH_Drc 与 PCB_Drc。命令、退出码、原始响应和导出文件见 [`reports/baseline/README.md`](../reports/baseline/README.md)。
+- 基线：原理图 37 个元件、47 个有连接网络、16 条 BOM；原理图严格 DRC 因 `ATTRMATCHCODE` 和 `CHECKFLOATPIN` 两类 warning 返回 false。PCB DRC 报告原理图与 PCB 网表不一致。
+- 格式校验边界：当前 CLI `format validate` 不将 `.eprj3` 工程索引视作设计记录流；工程内 `.esch2`/`.epcb2` 由当前 schema 校验时也报告旧版字段缺失。实时 EDA 打开与 DRC 的结果分别保留，不混作同一种验证。
+- 资料缺口：用户指定目录中的 STM32 与 GD32 Datasheet PDF 均缺失；本阶段未生成芯片兼容性结论或引脚映射。
+- 下一步：基于上述真实网表和 BOM 实现确定性拓扑解析，连续两次生成相同 SHA-256 的 `project_topology.json`。

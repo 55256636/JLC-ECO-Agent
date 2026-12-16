@@ -1,0 +1,2498 @@
+PROTEL NETLIST 2.0
+[
+DESIGNATOR
+U1
+FOOTPRINT
+LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL
+PARTTYPE
+STM32F103C8T6
+DESCRIPTION
+CPU内核:ARM Cortex-M3;CPU最大主频:72MHz;程序存储容量:64KB;程序存储器类型:FLASH;RAM总容量:20KB;GPIO端口数量:37;ADC(位数):12bit;工作温度范围:-40℃~+85℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+STM32F103C8T6
+PCB Layer
+Default
+Symbol
+STM32F103C8T6
+Designator
+U1
+Supplier
+LCSC
+Manufacturer
+ST(意法半导体)
+Manufacturer Part
+STM32F103C8T6
+Supplier Part
+C8734
+JLCPCB Part Class
+Basic Part
+Name
+STM32F103C8T6
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge1
+LCSC Part Name
+ARM Cortex-M3 72MHz MSL=3
+Supplier Footprint
+LQFP-48(7x7)
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20220812/8363ACEC51AD55ECEB84799464F7CB85.pdf
+3D Model Title
+LQFP-48_L7.0-W7.0-H1.4-LS9.0-P0.50
+CPU Core
+ARM Cortex-M3
+CPU Maximum Speed
+72MHz
+Operating Voltage Range
+2V~3.6V
+Program Storage Size
+64KB
+Program Memory Type
+FLASH
+RAM Size
+20KB
+EEPROM
+64KB
+GPIO Ports Number
+37
+ADC (Bit)
+12bit
+DAC (Bit)
+-
+PWM (Bit)
+-
+Universal Serial Bus
+-
+Internal Comparator
+-
+Peripheral/Function
+看门狗；DMA；看门狗；片载温度传感器
+communication protocol
+-
+Watchdog
+-
+Real-Time Clock
+-
+Infrared Data Association
+-
+Low-Voltage Detect
+-
+CCP Capture/Compare
+-
+Secure Digital Input and Output
+-
+Direct Memory Access
+-
+Internal Oscillator
+有
+Operating Temperature Range
+-40℃~+85℃
+Description
+CPU内核:ARM Cortex-M3;CPU最大主频:72MHz;程序存储容量:64KB;程序存储器类型:FLASH;RAM总容量:20KB;GPIO端口数量:37;ADC(位数):12bit;工作温度范围:-40℃~+85℃;
+
+*
+]
+[
+DESIGNATOR
+U3
+FOOTPRINT
+SOT-223-4_L6.5-W3.5-P2.30-LS7.0-BR
+PARTTYPE
+AMS1117-3.3_C347222
+DESCRIPTION
+输出类型:固定;输出极性:正;最大输入电压:18V;输出电压:3.3V;输出电流:1A;电源纹波抑制比(PSRR):60dB@(120Hz);
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+AMS1117-3.3_C347222
+PCB Layer
+Default
+Symbol
+AMS1117-3.3_C347222
+Designator
+U3
+Name
+AMS1117-3.3
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge2
+LCSC Part Name
+AMS1117-3.3
+Supplier Part
+C347222
+Manufacturer
+UMW(广东友台半导体)
+Manufacturer Part
+AMS1117-3.3
+Supplier Footprint
+SOT-223
+JLCPCB Part Class
+扩展库
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20211011/50CC665C22E3A66C08379A4A74BDA25C.pdf
+Supplier
+LCSC
+3D Model Title
+SOT-223-4P_L6.5-W3.5-H1.6-LS7.0-P2.30
+Output Type
+固定
+Output Polarity
+正
+Number of Outputs
+1
+Maximum Input Voltage
+18V
+Output Voltage
+3.3V
+Dropout Voltage
+1.3V@(1A)
+Output Current
+1A
+Power Supply Rejection Ratio (PSRR)
+60dB@(120Hz)
+Description
+输出类型:固定;输出极性:正;最大输入电压:18V;输出电压:3.3V;输出电流:1A;电源纹波抑制比(PSRR):60dB@(120Hz);
+
+*
+]
+[
+DESIGNATOR
+H3
+FOOTPRINT
+HDR-TH_20P-P2.54-V-M
+PARTTYPE
+PZ254-1-20-Z-8.5_C2894943
+DESCRIPTION
+排数:单排;总PIN位数:20P;间距:2.54mm;插针结构:1x20P;行距:-;安装类型:直插;圆针/方针:方针;额定电流:3A;额定电压:-;配合针长度:6mm;塑高:2.5mm;端接针长度:3mm;触头材质:-;工作温度范围:-40℃~+105℃;颜色:黑色;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+PZ254-1-20-Z-8.5_C2894943
+PCB Layer
+Default
+Symbol
+PZ254-1-20-Z-8.5
+Designator
+H3
+Supplier
+LCSC
+Supplier Part
+C2894943
+Manufacturer
+HCTL(华灿天禄)
+Manufacturer Part
+PZ254-1-20-Z-8.5
+JLCPCB Part Class
+扩展库
+Name
+PZ254-1-20-Z-8.5
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge18
+LCSC Part Name
+2.54mm 1x20P 直插 方针
+Supplier Footprint
+插件,P=2.54mm
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20230609/805D25CEF03592837AF6F506EEB5ED41.pdf
+3D Model Title
+HDR-M-2.54_1x20
+Number of Rows
+单排
+Number of Pins
+20P
+Pitch
+2.54mm
+Pin Structure
+1x20P
+Row Spacing
+-
+Mounting Type
+直插
+Circluar Pins/Square Pins
+方针
+Current Rating (Max)
+3A
+Voltage Rating (Max)
+-
+Length of Mating Pin
+6mm
+Insulation Height
+2.5mm
+Length of End Connection Pin
+3mm
+Contact Material
+-
+Operating Temperature Range
+-40℃~+105℃
+Color
+黑色
+Description
+排数:单排;总PIN位数:20P;间距:2.54mm;插针结构:1x20P;行距:-;安装类型:直插;圆针/方针:方针;额定电流:3A;额定电压:-;配合针长度:6mm;塑高:2.5mm;端接针长度:3mm;触头材质:-;工作温度范围:-40℃~+105℃;颜色:黑色;
+
+*
+]
+[
+DESIGNATOR
+H4
+FOOTPRINT
+HDR-TH_20P-P2.54-V-M
+PARTTYPE
+PZ254-1-20-Z-8.5_C2894943
+DESCRIPTION
+排数:单排;总PIN位数:20P;间距:2.54mm;插针结构:1x20P;行距:-;安装类型:直插;圆针/方针:方针;额定电流:3A;额定电压:-;配合针长度:6mm;塑高:2.5mm;端接针长度:3mm;触头材质:-;工作温度范围:-40℃~+105℃;颜色:黑色;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+PZ254-1-20-Z-8.5_C2894943
+PCB Layer
+Default
+Symbol
+PZ254-1-20-Z-8.5
+Designator
+H4
+Supplier
+LCSC
+Supplier Part
+C2894943
+Manufacturer
+HCTL(华灿天禄)
+Manufacturer Part
+PZ254-1-20-Z-8.5
+JLCPCB Part Class
+扩展库
+Name
+PZ254-1-20-Z-8.5
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge19
+LCSC Part Name
+2.54mm 1x20P 直插 方针
+Supplier Footprint
+插件,P=2.54mm
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20230609/805D25CEF03592837AF6F506EEB5ED41.pdf
+3D Model Title
+HDR-M-2.54_1x20
+Number of Rows
+单排
+Number of Pins
+20P
+Pitch
+2.54mm
+Pin Structure
+1x20P
+Row Spacing
+-
+Mounting Type
+直插
+Circluar Pins/Square Pins
+方针
+Current Rating (Max)
+3A
+Voltage Rating (Max)
+-
+Length of Mating Pin
+6mm
+Insulation Height
+2.5mm
+Length of End Connection Pin
+3mm
+Contact Material
+-
+Operating Temperature Range
+-40℃~+105℃
+Color
+黑色
+Description
+排数:单排;总PIN位数:20P;间距:2.54mm;插针结构:1x20P;行距:-;安装类型:直插;圆针/方针:方针;额定电流:3A;额定电压:-;配合针长度:6mm;塑高:2.5mm;端接针长度:3mm;触头材质:-;工作温度范围:-40℃~+105℃;颜色:黑色;
+
+*
+]
+[
+DESIGNATOR
+X2
+FOOTPRINT
+HC-49S_L11.0-W4.7-P4.88
+PARTTYPE
+S1C80000ZWGAC
+DESCRIPTION
+频率:8MHz;频率公差:±20ppm;负载电容:20pF;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+S1C80000ZWGAC
+PCB Layer
+Default
+Symbol
+S1C80000ZWGAC
+Designator
+X2
+Name
+8MHz
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge3
+LCSC Part Name
+8MHz ±20ppm 20pF
+Supplier Part
+C2929685
+Manufacturer
+JYJE(晶友嘉)
+Manufacturer Part
+S1C80000ZWGAC
+Supplier Footprint
+HC-49S
+JLCPCB Part Class
+扩展库
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20211213/D374FEC0EDCCBD098E5F362AD0579675.pdf
+Supplier
+LCSC
+3D Model Title
+HC-49S_L11.0-W4.7-P4.88
+Crystal Type
+直插无源晶振
+Value
+8MHz
+Frequency Tolerance
+±20ppm
+Frequency Stability
+±30ppm
+Load Capacitance
+20pF
+Equivalent Series Resistance (ESR)
+60Ω
+Operating Temperature
+-40℃~+85℃
+Description
+频率:8MHz;频率公差:±20ppm;负载电容:20pF;
+
+*
+]
+[
+DESIGNATOR
+USB1
+FOOTPRINT
+USB-C-SMD_KH-TYPE-C-16P
+PARTTYPE
+KH-TYPE-C-16P
+DESCRIPTION
+Type-C母座 16PIN 立式四角贴板无压片
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+KH-TYPE-C-16P
+PCB Layer
+Default
+Symbol
+KH-TYPE-C-16P
+Designator
+USB1
+Supplier
+LCSC
+Supplier Part
+C709357
+Manufacturer
+kinghelm(金航标)
+Manufacturer Part
+KH-TYPE-C-16P
+JLCPCB Part Class
+扩展库
+Name
+KH-TYPE-C-16P
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge5
+LCSC Part Name
+Type-C母座
+Supplier Footprint
+-
+Datasheet
+
+3D Model Title
+USB-C-SMD_KH-TYPE-C-16P
+Description
+Type-C母座 16PIN 立式四角贴板无压片
+
+*
+]
+[
+DESIGNATOR
+LED1
+FOOTPRINT
+LED0805-RD_RED
+PARTTYPE
+NCD0805R1
+DESCRIPTION
+发光颜色:红灯;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+NCD0805R1
+PCB Layer
+Default
+Symbol
+FC-2012HRK-620D
+Designator
+LED1
+Name
+NCD0805R1
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge6
+LCSC Part Name
+红灯
+Supplier Part
+C84256
+Manufacturer
+国星光电
+Manufacturer Part
+NCD0805R1
+Supplier Footprint
+0805
+JLCPCB Part Class
+基础库
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20200820/C84256_F0A75A43B3EAD75808600A0514C76B99.pdf
+Supplier
+LCSC
+3D Model Title
+LED0805-RD_RED
+Emitted Color
+红灯
+Description
+发光颜色:红灯;
+
+*
+]
+[
+DESIGNATOR
+LED2
+FOOTPRINT
+LED0805-RD_RED
+PARTTYPE
+NCD0805R1
+DESCRIPTION
+发光颜色:红灯;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+NCD0805R1
+PCB Layer
+Default
+Symbol
+FC-2012HRK-620D
+Designator
+LED2
+Name
+NCD0805R1
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge7
+LCSC Part Name
+红灯
+Supplier Part
+C84256
+Manufacturer
+国星光电
+Manufacturer Part
+NCD0805R1
+Supplier Footprint
+0805
+JLCPCB Part Class
+基础库
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20200820/C84256_F0A75A43B3EAD75808600A0514C76B99.pdf
+Supplier
+LCSC
+3D Model Title
+LED0805-RD_RED
+Emitted Color
+红灯
+Description
+发光颜色:红灯;
+
+*
+]
+[
+DESIGNATOR
+U4
+FOOTPRINT
+SOP-8_L4.9-W3.9-P1.27-LS6.0-BL
+PARTTYPE
+CH340N
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CH340N
+PCB Layer
+Default
+Symbol
+CH340N_C2977777
+Designator
+U4
+Name
+CH340N
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge8
+LCSC Part Name
+CH340N
+Supplier Part
+C2977777
+Manufacturer
+WCH(南京沁恒)
+Manufacturer Part
+CH340N
+Supplier Footprint
+SOP-8
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20220223/82A45E4FF89B3EDCAD50B354450A7EF4.pdf
+Supplier
+LCSC
+3D Model Title
+SOP-8_L4.9-W3.9-P1.27-LS6.0-BL-1
+Description
+
+
+*
+]
+[
+DESIGNATOR
+SW2
+FOOTPRINT
+SW-SMD_4P-L4.2-W3.3-P2.15-LS5.1
+PARTTYPE
+K2-1808SN-A3SW-01
+DESCRIPTION
+触点电流:50mA;额定电压(DC):12V;绝缘电阻:100MΩ;安装方式:立贴;作用力:180gf@±30gf;机械寿命:100000;工作温度:-25℃~+85℃;开关长度:4.2mm;开关宽度:3.25mm;开关高度:2.5mm;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+K2-1808SN-A3SW-01
+PCB Layer
+Default
+Symbol
+K2-1808SN-A3SW-01
+Designator
+SW2
+Name
+K2-1808SN-A3SW-01
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge13
+LCSC Part Name
+3*4*2.5 贴片开关180G
+Supplier Part
+C2690012
+Manufacturer
+韩国韩荣
+Manufacturer Part
+K2-1808SN-A3SW-01
+Supplier Footprint
+SMD
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20180927/C283535_7E7907F3E7B6C1691E1DC87E363D082A.pdf
+Supplier
+LCSC
+3D Model Title
+SW-SMD_4P-L4.2-W3.3-H2.5-P2.15-LS5.1
+Contact Current
+50mA
+Voltage Rating (DC)
+12V
+Insulation Resistance
+100MΩ
+Mounting Sytle
+立贴
+Operating Force
+180gf@±30gf
+Mechanical Life
+100000
+Operating Temperature
+-25℃~+85℃
+Switch Length
+4.2mm
+Switch Width
+3.25mm
+Switch Height
+2.5mm
+Description
+触点电流:50mA;额定电压(DC):12V;绝缘电阻:100MΩ;安装方式:立贴;作用力:180gf@±30gf;机械寿命:100000;工作温度:-25℃~+85℃;开关长度:4.2mm;开关宽度:3.25mm;开关高度:2.5mm;
+
+*
+]
+[
+DESIGNATOR
+C1
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C1
+Device
+CAP_0603
+PCB Layer
+Default
+Symbol
+CapAcitance
+Name
+100nF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge14
+Supplier Footprint
+0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Description
+
+
+*
+]
+[
+DESIGNATOR
+C2
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C2
+Device
+CAP_0603
+PCB Layer
+Default
+Symbol
+CapAcitance
+Name
+100nF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge15
+Supplier Footprint
+0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Description
+
+
+*
+]
+[
+DESIGNATOR
+C3
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C3
+Device
+CAP_0603
+PCB Layer
+Default
+Symbol
+CapAcitance
+Name
+100nF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge16
+Supplier Footprint
+0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Description
+
+
+*
+]
+[
+DESIGNATOR
+C4
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C4
+Device
+CAP_0603
+PCB Layer
+Default
+Symbol
+CapAcitance
+Name
+100nF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge17
+Supplier Footprint
+0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Description
+
+
+*
+]
+[
+DESIGNATOR
+C5
+FOOTPRINT
+C0603
+PARTTYPE
+CC0603JRNPO9BN220
+DESCRIPTION
+容值:22pF;精度:±5%;额定电压:50V;材质(温度系数):NP0;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CC0603JRNPO9BN220
+PCB Layer
+Default
+Symbol
+CC0603JRNPO9BN220
+Designator
+C5
+Name
+22pF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge20
+LCSC Part Name
+22pF ±5% 50V
+Supplier Part
+C105620
+Manufacturer
+YAGEO(国巨)
+Manufacturer Part
+CC0603JRNPO9BN220
+Supplier Footprint
+0603
+JLCPCB Part Class
+扩展库
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20170425/1493115771353.pdf
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+22pF
+Tolerance
+±5%
+Voltage Rated
+50V
+Temperature Coefficient
+NP0
+Description
+容值:22pF;精度:±5%;额定电压:50V;材质(温度系数):NP0;
+
+*
+]
+[
+DESIGNATOR
+C6
+FOOTPRINT
+C0603
+PARTTYPE
+CC0603JRNPO9BN220
+DESCRIPTION
+容值:22pF;精度:±5%;额定电压:50V;材质(温度系数):NP0;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CC0603JRNPO9BN220
+PCB Layer
+Default
+Symbol
+CC0603JRNPO9BN220
+Designator
+C6
+Name
+22pF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge21
+LCSC Part Name
+22pF ±5% 50V
+Supplier Part
+C105620
+Manufacturer
+YAGEO(国巨)
+Manufacturer Part
+CC0603JRNPO9BN220
+Supplier Footprint
+0603
+JLCPCB Part Class
+扩展库
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20170425/1493115771353.pdf
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+22pF
+Tolerance
+±5%
+Voltage Rated
+50V
+Temperature Coefficient
+NP0
+Description
+容值:22pF;精度:±5%;额定电压:50V;材质(温度系数):NP0;
+
+*
+]
+[
+DESIGNATOR
+C7
+FOOTPRINT
+C0603
+PARTTYPE
+CC0603JRNPO9BN220
+DESCRIPTION
+容值:22pF;精度:±5%;额定电压:50V;材质(温度系数):NP0;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CC0603JRNPO9BN220
+PCB Layer
+Default
+Symbol
+CC0603JRNPO9BN220
+Designator
+C7
+Name
+22pF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge22
+LCSC Part Name
+22pF ±5% 50V
+Supplier Part
+C105620
+Manufacturer
+YAGEO(国巨)
+Manufacturer Part
+CC0603JRNPO9BN220
+Supplier Footprint
+0603
+JLCPCB Part Class
+扩展库
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20170425/1493115771353.pdf
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+22pF
+Tolerance
+±5%
+Voltage Rated
+50V
+Temperature Coefficient
+NP0
+Description
+容值:22pF;精度:±5%;额定电压:50V;材质(温度系数):NP0;
+
+*
+]
+[
+DESIGNATOR
+C8
+FOOTPRINT
+C0603
+PARTTYPE
+CC0603JRNPO9BN220
+DESCRIPTION
+容值:22pF;精度:±5%;额定电压:50V;材质(温度系数):NP0;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CC0603JRNPO9BN220
+PCB Layer
+Default
+Symbol
+CC0603JRNPO9BN220
+Designator
+C8
+Name
+22pF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge23
+LCSC Part Name
+22pF ±5% 50V
+Supplier Part
+C105620
+Manufacturer
+YAGEO(国巨)
+Manufacturer Part
+CC0603JRNPO9BN220
+Supplier Footprint
+0603
+JLCPCB Part Class
+扩展库
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20170425/1493115771353.pdf
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+22pF
+Tolerance
+±5%
+Voltage Rated
+50V
+Temperature Coefficient
+NP0
+Description
+容值:22pF;精度:±5%;额定电压:50V;材质(温度系数):NP0;
+
+*
+]
+[
+DESIGNATOR
+R1
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R1
+PCB Layer
+Default
+Device
+Res_0603
+Symbol
+电阻
+Name
+10K
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge24
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+10K
+Description
+
+
+*
+]
+[
+DESIGNATOR
+R2
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R2
+PCB Layer
+Default
+Device
+Res_0603
+Symbol
+电阻
+Name
+10K
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge25
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+10K
+Description
+
+
+*
+]
+[
+DESIGNATOR
+C9
+FOOTPRINT
+C0603
+PARTTYPE
+CL10A106KP8NNNC
+DESCRIPTION
+容值:10uF;精度:±10%;额定电压:10V;材质(温度系数):X5R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10A106KP8NNNC
+PCB Layer
+Default
+Symbol
+CL10A106KP8NNNC
+Designator
+C9
+Name
+10uF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge26
+LCSC Part Name
+10uF ±10% 10V
+Supplier Part
+C19702
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10A106KP8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+基础库
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20160103/1457707703378.pdf
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+10uF
+Tolerance
+±10%
+Voltage Rated
+10V
+Temperature Coefficient
+X5R
+Description
+容值:10uF;精度:±10%;额定电压:10V;材质(温度系数):X5R;
+
+*
+]
+[
+DESIGNATOR
+C10
+FOOTPRINT
+C0603
+PARTTYPE
+CL10A106KP8NNNC
+DESCRIPTION
+容值:10uF;精度:±10%;额定电压:10V;材质(温度系数):X5R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10A106KP8NNNC
+PCB Layer
+Default
+Symbol
+CL10A106KP8NNNC
+Designator
+C10
+Name
+10uF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge27
+LCSC Part Name
+10uF ±10% 10V
+Supplier Part
+C19702
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10A106KP8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+基础库
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20160103/1457707703378.pdf
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+10uF
+Tolerance
+±10%
+Voltage Rated
+10V
+Temperature Coefficient
+X5R
+Description
+容值:10uF;精度:±10%;额定电压:10V;材质(温度系数):X5R;
+
+*
+]
+[
+DESIGNATOR
+C11
+FOOTPRINT
+C0603
+PARTTYPE
+0603B104K500NT
+DESCRIPTION
+容值:100nF;精度:±10%;额定电压:50V;材质(温度系数):X7R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+0603B104K500NT
+PCB Layer
+Default
+Symbol
+0603B104K500NT
+Designator
+C11
+Name
+100nF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge28
+LCSC Part Name
+100nF ±10% 50V
+Supplier Part
+C30926
+Manufacturer
+FH(风华)
+Manufacturer Part
+0603B104K500NT
+Supplier Footprint
+0603
+JLCPCB Part Class
+扩展库
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20170923/C30926_1506149436298988724.pdf
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Tolerance
+±10%
+Voltage Rated
+50V
+Temperature Coefficient
+X7R
+Description
+容值:100nF;精度:±10%;额定电压:50V;材质(温度系数):X7R;
+
+*
+]
+[
+DESIGNATOR
+C12
+FOOTPRINT
+C0603
+PARTTYPE
+0603B104K500NT
+DESCRIPTION
+容值:100nF;精度:±10%;额定电压:50V;材质(温度系数):X7R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+0603B104K500NT
+PCB Layer
+Default
+Symbol
+0603B104K500NT
+Designator
+C12
+Name
+100nF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge29
+LCSC Part Name
+100nF ±10% 50V
+Supplier Part
+C30926
+Manufacturer
+FH(风华)
+Manufacturer Part
+0603B104K500NT
+Supplier Footprint
+0603
+JLCPCB Part Class
+扩展库
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20170923/C30926_1506149436298988724.pdf
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Tolerance
+±10%
+Voltage Rated
+50V
+Temperature Coefficient
+X7R
+Description
+容值:100nF;精度:±10%;额定电压:50V;材质(温度系数):X7R;
+
+*
+]
+[
+DESIGNATOR
+SW3
+FOOTPRINT
+SW-SMD_4P-L4.2-W3.3-P2.15-LS5.1
+PARTTYPE
+K2-1808SN-A3SW-01
+DESCRIPTION
+触点电流:50mA;额定电压(DC):12V;绝缘电阻:100MΩ;安装方式:立贴;作用力:180gf@±30gf;机械寿命:100000;工作温度:-25℃~+85℃;开关长度:4.2mm;开关宽度:3.25mm;开关高度:2.5mm;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+K2-1808SN-A3SW-01
+PCB Layer
+Default
+Symbol
+K2-1808SN-A3SW-01
+Designator
+SW3
+Name
+K2-1808SN-A3SW-01
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge30
+LCSC Part Name
+3*4*2.5 贴片开关180G
+Supplier Part
+C2690012
+Manufacturer
+韩国韩荣
+Manufacturer Part
+K2-1808SN-A3SW-01
+Supplier Footprint
+SMD
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20180927/C283535_7E7907F3E7B6C1691E1DC87E363D082A.pdf
+Supplier
+LCSC
+3D Model Title
+SW-SMD_4P-L4.2-W3.3-H2.5-P2.15-LS5.1
+Contact Current
+50mA
+Voltage Rating (DC)
+12V
+Insulation Resistance
+100MΩ
+Mounting Sytle
+立贴
+Operating Force
+180gf@±30gf
+Mechanical Life
+100000
+Operating Temperature
+-25℃~+85℃
+Switch Length
+4.2mm
+Switch Width
+3.25mm
+Switch Height
+2.5mm
+Description
+触点电流:50mA;额定电压(DC):12V;绝缘电阻:100MΩ;安装方式:立贴;作用力:180gf@±30gf;机械寿命:100000;工作温度:-25℃~+85℃;开关长度:4.2mm;开关宽度:3.25mm;开关高度:2.5mm;
+
+*
+]
+[
+DESIGNATOR
+R3
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R3
+PCB Layer
+Default
+Device
+Res_0603
+Symbol
+电阻
+Name
+10K
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge31
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+10K
+Description
+
+
+*
+]
+[
+DESIGNATOR
+C13
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C13
+Device
+CAP_0603
+PCB Layer
+Default
+Symbol
+CapAcitance
+Name
+100nF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge32
+Supplier Footprint
+0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Description
+
+
+*
+]
+[
+DESIGNATOR
+C14
+FOOTPRINT
+C0603
+PARTTYPE
+0603B104K500NT
+DESCRIPTION
+容值:100nF;精度:±10%;额定电压:50V;材质(温度系数):X7R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+0603B104K500NT
+PCB Layer
+Default
+Symbol
+0603B104K500NT
+Designator
+C14
+Name
+100nF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge33
+LCSC Part Name
+100nF ±10% 50V
+Supplier Part
+C30926
+Manufacturer
+FH(风华)
+Manufacturer Part
+0603B104K500NT
+Supplier Footprint
+0603
+JLCPCB Part Class
+扩展库
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20170923/C30926_1506149436298988724.pdf
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Tolerance
+±10%
+Voltage Rated
+50V
+Temperature Coefficient
+X7R
+Description
+容值:100nF;精度:±10%;额定电压:50V;材质(温度系数):X7R;
+
+*
+]
+[
+DESIGNATOR
+R5
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R5
+PCB Layer
+Default
+Device
+Res_0603
+Symbol
+电阻
+Name
+10K
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge35
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+10K
+Description
+
+
+*
+]
+[
+DESIGNATOR
+H5
+FOOTPRINT
+HDR-TH_4P-P2.54-V-M
+PARTTYPE
+PZ254V-11-04P
+DESCRIPTION
+排数:单排;总PIN位数:4P;间距:2.54mm;插针结构:1x4P;行距:-;安装类型:直插;圆针/方针:方针;额定电流:3A;额定电压:250V;配合针长度:6mm;塑高:2.5mm;端接针长度:3mm;触头材质:-;工作温度范围:-40℃~+105℃;颜色:黑色;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+PZ254V-11-04P
+PCB Layer
+Default
+Symbol
+PZ254V-11-04P_C2691448
+Designator
+H5
+Supplier
+LCSC
+Supplier Part
+C2691448
+Manufacturer
+XFCN(兴飞)
+Manufacturer Part
+PZ254V-11-04P
+JLCPCB Part Class
+扩展库
+Name
+PZ254V-11-04P
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge36
+LCSC Part Name
+2.54mm 1x4P 直插 方针
+Supplier Footprint
+插件,P=2.54mm
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20200309/C492403_F9F19131791D08044AD4F84F8E751A34.pdf
+3D Model Title
+HDR-TH_4P-P2.54-M-LI-1X4P
+Number of Rows
+单排
+Number of Pins
+4P
+Pitch
+2.54mm
+Pin Structure
+1x4P
+Row Spacing
+-
+Mounting Type
+直插
+Circluar Pins/Square Pins
+方针
+Current Rating (Max)
+3A
+Voltage Rating (Max)
+250V
+Length of Mating Pin
+6mm
+Insulation Height
+2.5mm
+Length of End Connection Pin
+3mm
+Contact Material
+-
+Operating Temperature Range
+-40℃~+105℃
+Color
+黑色
+Description
+排数:单排;总PIN位数:4P;间距:2.54mm;插针结构:1x4P;行距:-;安装类型:直插;圆针/方针:方针;额定电流:3A;额定电压:250V;配合针长度:6mm;塑高:2.5mm;端接针长度:3mm;触头材质:-;工作温度范围:-40℃~+105℃;颜色:黑色;
+
+*
+]
+[
+DESIGNATOR
+R6
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R6
+PCB Layer
+Default
+Device
+Res_0603
+Symbol
+电阻
+Name
+10K
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge37
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+10K
+Description
+
+
+*
+]
+[
+DESIGNATOR
+TP1
+FOOTPRINT
+M3螺丝
+PARTTYPE
+M3螺丝
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+TP1
+Device
+M3螺丝
+PCB Layer
+Default
+Symbol
+螺丝孔
+Name
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge9
+Supplier Footprint
+插件
+Description
+
+
+*
+]
+[
+DESIGNATOR
+TP2
+FOOTPRINT
+M3螺丝
+PARTTYPE
+M3螺丝
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+TP2
+Device
+M3螺丝
+PCB Layer
+Default
+Symbol
+螺丝孔
+Name
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge10
+Supplier Footprint
+插件
+Description
+
+
+*
+]
+[
+DESIGNATOR
+TP3
+FOOTPRINT
+M3螺丝
+PARTTYPE
+M3螺丝
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+TP3
+Device
+M3螺丝
+PCB Layer
+Default
+Symbol
+螺丝孔
+Name
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge11
+Supplier Footprint
+插件
+Description
+
+
+*
+]
+[
+DESIGNATOR
+TP4
+FOOTPRINT
+M3螺丝
+PARTTYPE
+M3螺丝
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+TP4
+Device
+M3螺丝
+PCB Layer
+Default
+Symbol
+螺丝孔
+Name
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge12
+Supplier Footprint
+插件
+Description
+
+
+*
+]
+[
+DESIGNATOR
+C15
+FOOTPRINT
+C0603
+PARTTYPE
+CL10A106KP8NNNC
+DESCRIPTION
+容值:10uF;精度:±10%;额定电压:10V;材质(温度系数):X5R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10A106KP8NNNC
+PCB Layer
+Default
+Symbol
+CL10A106KP8NNNC
+Designator
+C15
+Name
+10uF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge34
+LCSC Part Name
+10uF ±10% 10V
+Supplier Part
+C19702
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10A106KP8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+基础库
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20160103/1457707703378.pdf
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+10uF
+Tolerance
+±10%
+Voltage Rated
+10V
+Temperature Coefficient
+X5R
+Description
+容值:10uF;精度:±10%;额定电压:10V;材质(温度系数):X5R;
+
+*
+]
+[
+DESIGNATOR
+X3
+FOOTPRINT
+OSC-SMD_L3.2-W1.5
+PARTTYPE
+X321532768KGD2SI
+DESCRIPTION
+频率:32.768kHz;频率公差:±20ppm;负载电容:12.5pF;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+X321532768KGD2SI
+PCB Layer
+Default
+Symbol
+X321532768KGD2SI
+Designator
+X3
+Name
+32.768kHz
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge4
+LCSC Part Name
+32.768kHz ±20ppm 12.5pF YST310S
+Supplier Part
+C620155
+Manufacturer
+YXC(扬兴晶振)
+Manufacturer Part
+X321532768KGD2SI
+Supplier Footprint
+SMD3215-2P
+JLCPCB Part Class
+扩展库
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20210329/C620155_E5A74FC0D27C5E9015A8D75DE9484FEA.pdf
+Supplier
+LCSC
+3D Model Title
+OSC-SMD_L3.2-W1.5-H0.8
+Crystal Type
+贴片无源晶振
+Value
+32.768kHz
+Frequency Tolerance
+±20ppm
+Load Capacitance
+12.5pF
+Operating Temperature
+-40℃~+85℃
+Description
+频率:32.768kHz;频率公差:±20ppm;负载电容:12.5pF;
+
+*
+]
+(
+VBAT 
+U1-1 STM32F103C8T6-VBAT Input   
+H3-20 PZ254-1-20-Z-8.5_C2894943-20 Input   
+)
+(
+PC13 
+U1-2 STM32F103C8T6-PC13-TAMPER-RTC Input   
+H3-19 PZ254-1-20-Z-8.5_C2894943-19 Input   
+R6-1 Res_0603-1 Input   
+)
+(
+OSC_32_IN_PC14 
+U1-3 STM32F103C8T6-PC14-OSC32_IN Input   
+H3-18 PZ254-1-20-Z-8.5_C2894943-18 Input   
+C7-2 CC0603JRNPO9BN220-2 Input   
+X3-2 X321532768KGD2SI-2 Input   
+)
+(
+OSC_32_OUT_PC15 
+U1-4 STM32F103C8T6-PC15-OSC32_OUT Input   
+H3-17 PZ254-1-20-Z-8.5_C2894943-17 Input   
+C8-2 CC0603JRNPO9BN220-2 Input   
+X3-1 X321532768KGD2SI-1 Input   
+)
+(
+OSC_IN 
+U1-5 STM32F103C8T6-PD0-OSC_IN Input   
+X2-2 S1C80000ZWGAC-2 Input   
+C5-2 CC0603JRNPO9BN220-2 Input   
+)
+(
+OSC_OUT 
+U1-6 STM32F103C8T6-PD1-OSC_OUT Input   
+X2-1 S1C80000ZWGAC-1 Input   
+C6-2 CC0603JRNPO9BN220-2 Input   
+)
+(
+NRST 
+U1-7 STM32F103C8T6-NRST Input   
+H3-4 PZ254-1-20-Z-8.5_C2894943-4 Input   
+SW3-4 K2-1808SN-A3SW-01-4 Input   
+R3-1 Res_0603-1 Input   
+C13-2 CAP_0603-2 Input   
+)
+(
+GND 
+U1-8 STM32F103C8T6-VSSA Input   
+U1-23 STM32F103C8T6-VSS_1 Input   
+U1-35 STM32F103C8T6-VSS_2 Input   
+U1-47 STM32F103C8T6-VSS_3 Input   
+U3-1 AMS1117-3.3_C347222-ADJ(GND) Input   
+H3-1 PZ254-1-20-Z-8.5_C2894943-1 Input   
+H3-2 PZ254-1-20-Z-8.5_C2894943-2 Input   
+H4-2 PZ254-1-20-Z-8.5_C2894943-2 Input   
+USB1-A12 KH-TYPE-C-16P-GND Input   
+USB1-A1 KH-TYPE-C-16P-GND Input   
+USB1-B12 KH-TYPE-C-16P-GND Input   
+USB1-B1 KH-TYPE-C-16P-GND Input   
+LED1-1 NCD0805R1-- Input   
+LED2-1 NCD0805R1-- Input   
+U4-3 CH340N-GND Input   
+C1-2 CAP_0603-2 Input   
+C2-2 CAP_0603-2 Input   
+C3-1 CAP_0603-1 Input   
+C4-1 CAP_0603-1 Input   
+C5-1 CC0603JRNPO9BN220-1 Input   
+C6-1 CC0603JRNPO9BN220-1 Input   
+C7-1 CC0603JRNPO9BN220-1 Input   
+C8-1 CC0603JRNPO9BN220-1 Input   
+R1-1 Res_0603-1 Input   
+R2-1 Res_0603-1 Input   
+C9-1 CL10A106KP8NNNC-1 Input   
+C10-1 CL10A106KP8NNNC-1 Input   
+C11-1 0603B104K500NT-1 Input   
+C12-1 0603B104K500NT-1 Input   
+SW3-1 K2-1808SN-A3SW-01-1 Input   
+C13-1 CAP_0603-1 Input   
+C14-1 0603B104K500NT-1 Input   
+H5-4 PZ254V-11-04P-4 Input   
+C15-1 CL10A106KP8NNNC-1 Input   
+)
+(
++3.3V 
+U1-9 STM32F103C8T6-VDDA Input   
+U1-24 STM32F103C8T6-VDD_1 Input   
+U1-36 STM32F103C8T6-VDD_2 Input   
+U1-48 STM32F103C8T6-VDD_3 Input   
+U3-4 AMS1117-3.3_C347222-TAB Input   
+H3-3 PZ254-1-20-Z-8.5_C2894943-3 Input   
+H4-1 PZ254-1-20-Z-8.5_C2894943-1 Input   
+U4-8 CH340N-V3 Input   
+U4-5 CH340N-VCC Input   
+SW2-2 K2-1808SN-A3SW-01-2 Input   
+C1-1 CAP_0603-1 Input   
+C2-1 CAP_0603-1 Input   
+C3-2 CAP_0603-2 Input   
+C4-2 CAP_0603-2 Input   
+C10-2 CL10A106KP8NNNC-2 Input   
+C12-2 0603B104K500NT-2 Input   
+R3-2 Res_0603-2 Input   
+C14-2 0603B104K500NT-2 Input   
+R5-2 Res_0603-2 Input   
+H5-1 PZ254V-11-04P-1 Input   
+C15-2 CL10A106KP8NNNC-2 Input   
+)
+(
+PA0 
+U1-10 STM32F103C8T6-PA0-WKUP Input   
+H3-16 PZ254-1-20-Z-8.5_C2894943-16 Input   
+)
+(
+PA1 
+U1-11 STM32F103C8T6-PA1 Input   
+H3-15 PZ254-1-20-Z-8.5_C2894943-15 Input   
+)
+(
+PA2 
+U1-12 STM32F103C8T6-PA2 Input   
+H3-14 PZ254-1-20-Z-8.5_C2894943-14 Input   
+)
+(
+PA3 
+U1-13 STM32F103C8T6-PA3 Input   
+H3-13 PZ254-1-20-Z-8.5_C2894943-13 Input   
+)
+(
+PA4 
+U1-14 STM32F103C8T6-PA4 Input   
+H3-12 PZ254-1-20-Z-8.5_C2894943-12 Input   
+)
+(
+PA5 
+U1-15 STM32F103C8T6-PA5 Input   
+H3-11 PZ254-1-20-Z-8.5_C2894943-11 Input   
+)
+(
+PA6 
+U1-16 STM32F103C8T6-PA6 Input   
+H3-10 PZ254-1-20-Z-8.5_C2894943-10 Input   
+)
+(
+PA7 
+U1-17 STM32F103C8T6-PA7 Input   
+H3-9 PZ254-1-20-Z-8.5_C2894943-9 Input   
+)
+(
+PB0 
+U1-18 STM32F103C8T6-PB0 Input   
+H3-8 PZ254-1-20-Z-8.5_C2894943-8 Input   
+)
+(
+PB1 
+U1-19 STM32F103C8T6-PB1 Input   
+H3-7 PZ254-1-20-Z-8.5_C2894943-7 Input   
+)
+(
+BOOT1 
+U1-20 STM32F103C8T6-PB2 Input   
+R1-2 Res_0603-2 Input   
+)
+(
+PB10 
+U1-21 STM32F103C8T6-PB10 Input   
+H3-6 PZ254-1-20-Z-8.5_C2894943-6 Input   
+)
+(
+PB11 
+U1-22 STM32F103C8T6-PB11 Input   
+H3-5 PZ254-1-20-Z-8.5_C2894943-5 Input   
+)
+(
+PB12 
+U1-25 STM32F103C8T6-PB12 Input   
+H4-20 PZ254-1-20-Z-8.5_C2894943-20 Input   
+)
+(
+PB13 
+U1-26 STM32F103C8T6-PB13 Input   
+H4-19 PZ254-1-20-Z-8.5_C2894943-19 Input   
+)
+(
+PB14 
+U1-27 STM32F103C8T6-PB14 Input   
+H4-18 PZ254-1-20-Z-8.5_C2894943-18 Input   
+)
+(
+PB15 
+U1-28 STM32F103C8T6-PB15 Input   
+H4-17 PZ254-1-20-Z-8.5_C2894943-17 Input   
+)
+(
+PA8 
+U1-29 STM32F103C8T6-PA8 Input   
+H4-16 PZ254-1-20-Z-8.5_C2894943-16 Input   
+)
+(
+PA9_TX 
+U1-30 STM32F103C8T6-PA9 Input   
+H4-15 PZ254-1-20-Z-8.5_C2894943-15 Input   
+U4-7 CH340N-RXD Input   
+)
+(
+PA10_RX 
+U1-31 STM32F103C8T6-PA10 Input   
+H4-14 PZ254-1-20-Z-8.5_C2894943-14 Input   
+U4-6 CH340N-TXD Input   
+)
+(
+PA11 
+U1-32 STM32F103C8T6-PA11 Input   
+H4-13 PZ254-1-20-Z-8.5_C2894943-13 Input   
+)
+(
+PA12 
+U1-33 STM32F103C8T6-PA12 Input   
+H4-12 PZ254-1-20-Z-8.5_C2894943-12 Input   
+)
+(
+SWDIO 
+U1-34 STM32F103C8T6-PA13 Input   
+H5-2 PZ254V-11-04P-2 Input   
+)
+(
+SWCLK 
+U1-37 STM32F103C8T6-PA14 Input   
+H5-3 PZ254V-11-04P-3 Input   
+)
+(
+PA15 
+U1-38 STM32F103C8T6-PA15 Input   
+H4-11 PZ254-1-20-Z-8.5_C2894943-11 Input   
+)
+(
+PB3 
+U1-39 STM32F103C8T6-PB3 Input   
+H4-10 PZ254-1-20-Z-8.5_C2894943-10 Input   
+)
+(
+PB4 
+U1-40 STM32F103C8T6-PB4 Input   
+H4-9 PZ254-1-20-Z-8.5_C2894943-9 Input   
+)
+(
+PB5 
+U1-41 STM32F103C8T6-PB5 Input   
+H4-8 PZ254-1-20-Z-8.5_C2894943-8 Input   
+)
+(
+PB6 
+U1-42 STM32F103C8T6-PB6 Input   
+H4-7 PZ254-1-20-Z-8.5_C2894943-7 Input   
+)
+(
+PB7 
+U1-43 STM32F103C8T6-PB7 Input   
+H4-6 PZ254-1-20-Z-8.5_C2894943-6 Input   
+)
+(
+BOOT0 
+U1-44 STM32F103C8T6-BOOT0 Input   
+SW2-3 K2-1808SN-A3SW-01-3 Input   
+R2-2 Res_0603-2 Input   
+)
+(
+PB8 
+U1-45 STM32F103C8T6-PB8 Input   
+H4-5 PZ254-1-20-Z-8.5_C2894943-5 Input   
+)
+(
+PB9 
+U1-46 STM32F103C8T6-PB9 Input   
+H4-4 PZ254-1-20-Z-8.5_C2894943-4 Input   
+)
+(
++5V 
+U3-3 AMS1117-3.3_C347222-VIN Input   
+H4-3 PZ254-1-20-Z-8.5_C2894943-3 Input   
+USB1-A9 KH-TYPE-C-16P-VBUS Input   
+USB1-A4 KH-TYPE-C-16P-VBUS Input   
+USB1-B9 KH-TYPE-C-16P-VBUS Input   
+USB1-B4 KH-TYPE-C-16P-VBUS Input   
+C9-2 CL10A106KP8NNNC-2 Input   
+C11-2 0603B104K500NT-2 Input   
+)
+(
+UD- 
+USB1-A7 KH-TYPE-C-16P-DN1 Input   
+USB1-B7 KH-TYPE-C-16P-DN2 Input   
+U4-2 CH340N-UD- Input   
+)
+(
+UD+ 
+USB1-A6 KH-TYPE-C-16P-DP1 Input   
+USB1-B6 KH-TYPE-C-16P-DP2 Input   
+U4-1 CH340N-UD+ Input   
+)
+(
+$1N15005 
+LED1-2 NCD0805R1-+ Input   
+R6-2 Res_0603-2 Input   
+)
+(
+$1N14787 
+LED2-2 NCD0805R1-+ Input   
+R5-1 Res_0603-1 Input   
+)

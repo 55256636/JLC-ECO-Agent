@@ -9,7 +9,7 @@
 - 嘉立创EDA专业版桌面客户端。
 - Python 3.11 或更高版本。
 - Node.js，可在终端执行 `node --version`。
-- 一个由参赛期间新建并保存的真实 `.eprj3` 工程。当前开发机上尚未找到此格式的工程文件。
+- 一个真实 `.eprj3` 工程。当前已接入本地 STM32F103C8T6 最小系统板工程，完整基线证据见 [`reports/baseline/README.md`](reports/baseline/README.md)。
 
 在项目根目录初始化Python环境并安装开发测试依赖。
 
@@ -56,8 +56,10 @@ python -m pytest
 
 ## 当前阶段
 
-开发机已安装嘉立创EDA专业版 `4.1.128`，并找到其随附的 `.eprj3` 格式CLI。本项目的真实 `.eprj3` 测试样本尚未选定，因此当前未声称已经解析工程、映射真实芯片、改版或通过ERC/DRC。
+开发机已安装嘉立创EDA专业版 `4.1.128.eafc08c8`。真实工程已由桌面 CLI 打开，并导出原理图/PCB 网表、BOM、PCB 层信息和改版前原理图/PCB DRC 原始报告。当前基线结果不是全通过：原理图检查报告有两类 warning，PCB DRC 报告有一条原理图与 PCB 网表不一致错误。
 
-下一步是新建并保存本项目的真实 `.eprj3` 测试工程，运行 `preflight --project`，保存工程原始哈希、CLI标准输出和格式报告。接着接入EDA会话完成工程拓扑导出和实际ERC，之后再实现器件替换与PCB同步。
+此阶段尚未实现工程拓扑解析器、芯片映射、工程修改或模型服务接入，也未完成芯片替换。用户指定的 STM32F103C8T6 与 GD32F103C8T6 Datasheet PDF 在当前仓库指定目录中均未找到，因此不得生成或宣称已验证两者的引脚兼容性。格式检查器对 `.eprj3` 文件本身返回 `UNSUPPORTED_FORMAT`（该文件是工程目录索引）；对工程内旧版 `.esch2`/`.epcb2` 报告当前 schema 字段缺失，详见 [`reports/baseline/README.md`](reports/baseline/README.md)。
+
+下一步是在真实导出网表和 BOM 上实现确定性拓扑解析，生成并重复校验 `reports/baseline/project_topology.json`。之后再补齐官方 Datasheet 证据，设计映射审批门禁，并逐步实现经人工批准的 ECO 执行与闭环验证。
 
 赛事面向提交的要求以[嘉立创EDA官方赛事页](https://oshwhub.com/activities/ai-hardware-tool-ecosystem)及最新官方通知为准。公开FAQ现时说明，最终提交须包含可访问的GitHub开源仓库、中文说明、真实可运行案例和实际功能演示，开发记录须对应真实工作。

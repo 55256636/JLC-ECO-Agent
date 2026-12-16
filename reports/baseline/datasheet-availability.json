@@ -1,0 +1,14 @@
+[
+  {
+    "path": "D:\\JLC-ECO-Agent\\data\\datasheets\\STM32F103C8T6.pdf",
+    "exists": false,
+    "bytes": null,
+    "sha256": null
+  },
+  {
+    "path": "D:\\JLC-ECO-Agent\\data\\datasheets\\GD32F103C8T6.pdf",
+    "exists": false,
+    "bytes": null,
+    "sha256": null
+  }
+]

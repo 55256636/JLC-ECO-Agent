@@ -1,0 +1,151 @@
+[
+  {
+    "log": "format-validate-entry-eprj3.log",
+    "cliExitCode": 0,
+    "cliOk": true,
+    "validationOk": false,
+    "summary": {
+      "error": 1,
+      "warning": 0,
+      "info": 0,
+      "byCode": {
+        "UNSUPPORTED_FORMAT": 1
+      }
+    },
+    "problems": [
+      {
+        "severity": "error",
+        "code": "UNSUPPORTED_FORMAT",
+        "message": "输入不是 eprj3 记录流：整份内容是单个 JSON（folder 清单等）",
+        "hint": "本校验器只处理 DOCHEAD 记录流（整工程/整文件导出，或工程目录下的 .esch2 / .epcb2 / .epan2 / .ecfg）。2.x 的 JSON 行格式，以及 .eprj3 这种 folder 清单（它只是索引，不含记录）不在校验范围内。",
+        "fileLine": 1,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "log": "format-validate-schematic-esch2.log",
+    "cliExitCode": 0,
+    "cliOk": true,
+    "validationOk": false,
+    "summary": {
+      "error": 13,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "SCHEMA_REQUIRED": 12,
+        "REF_DANGLING": 1,
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "problems": [
+      {
+        "severity": "error",
+        "code": "SCHEMA_REQUIRED",
+        "message": "缺少必填字段 \"snapXSize\"",
+        "expected": "该字段必填（类型里没有 ? 或 | undefined）",
+        "field": "snapXSize",
+        "docIndex": 21,
+        "docUuid": "668161a7abd1498b91717398f5891bdc",
+        "docType": "FOOTPRINT",
+        "recordIndex": 1229,
+        "fileLine": 1230,
+        "offset": 357138,
+        "type": "CANVAS",
+        "id": "CANVAS"
+      },
+      {
+        "severity": "error",
+        "code": "SCHEMA_REQUIRED",
+        "message": "缺少必填字段 \"snapYSize\"",
+        "expected": "该字段必填（类型里没有 ? 或 | undefined）",
+        "field": "snapYSize",
+        "docIndex": 21,
+        "docUuid": "668161a7abd1498b91717398f5891bdc",
+        "docType": "FOOTPRINT",
+        "recordIndex": 1229,
+        "fileLine": 1230,
+        "offset": 357138,
+        "type": "CANVAS",
+        "id": "CANVAS"
+      },
+      {
+        "severity": "error",
+        "code": "SCHEMA_REQUIRED",
+        "message": "缺少必填字段 \"snapXSize\"",
+        "expected": "该字段必填（类型里没有 ? 或 | undefined）",
+        "field": "snapXSize",
+        "docIndex": 26,
+        "docUuid": "b54faa56988440b3bc8f4ec657d1dca3",
+        "docType": "FOOTPRINT",
+        "recordIndex": 1601,
+        "fileLine": 1602,
+        "offset": 455202,
+        "type": "CANVAS",
+        "id": "CANVAS"
+      }
+    ]
+  },
+  {
+    "log": "format-validate-pcb-epcb2.log",
+    "cliExitCode": 0,
+    "cliOk": true,
+    "validationOk": false,
+    "summary": {
+      "error": 14,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "SCHEMA_REQUIRED": 14,
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "problems": [
+      {
+        "severity": "error",
+        "code": "SCHEMA_REQUIRED",
+        "message": "缺少必填字段 \"snapXSize\"",
+        "expected": "该字段必填（类型里没有 ? 或 | undefined）",
+        "field": "snapXSize",
+        "docIndex": 15,
+        "docUuid": "668161a7abd1498b91717398f5891bdc",
+        "docType": "FOOTPRINT",
+        "recordIndex": 931,
+        "fileLine": 932,
+        "offset": 278093,
+        "type": "CANVAS",
+        "id": "CANVAS"
+      },
+      {
+        "severity": "error",
+        "code": "SCHEMA_REQUIRED",
+        "message": "缺少必填字段 \"snapYSize\"",
+        "expected": "该字段必填（类型里没有 ? 或 | undefined）",
+        "field": "snapYSize",
+        "docIndex": 15,
+        "docUuid": "668161a7abd1498b91717398f5891bdc",
+        "docType": "FOOTPRINT",
+        "recordIndex": 931,
+        "fileLine": 932,
+        "offset": 278093,
+        "type": "CANVAS",
+        "id": "CANVAS"
+      },
+      {
+        "severity": "error",
+        "code": "SCHEMA_REQUIRED",
+        "message": "缺少必填字段 \"snapXSize\"",
+        "expected": "该字段必填（类型里没有 ? 或 | undefined）",
+        "field": "snapXSize",
+        "docIndex": 20,
+        "docUuid": "b54faa56988440b3bc8f4ec657d1dca3",
+        "docType": "FOOTPRINT",
+        "recordIndex": 1303,
+        "fileLine": 1304,
+        "offset": 376157,
+        "type": "CANVAS",
+        "id": "CANVAS"
+      }
+    ]
+  }
+]

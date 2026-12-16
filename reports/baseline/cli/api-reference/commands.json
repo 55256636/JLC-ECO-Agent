@@ -1,0 +1,92 @@
+[
+  {
+    "command": "C:\\Program Files\\lceda-pro\\lceda-pro.exe doc api --class-name DMT_Project --method-name getCurrentProjectInfo",
+    "exitCode": 0,
+    "ok": true,
+    "log": "dmt-project-current-info.json"
+  },
+  {
+    "command": "C:\\Program Files\\lceda-pro\\lceda-pro.exe doc api --class-name DMT_Project --method-name waitForReady",
+    "exitCode": 0,
+    "ok": true,
+    "log": "dmt-project-wait-for-ready.json"
+  },
+  {
+    "command": "C:\\Program Files\\lceda-pro\\lceda-pro.exe doc api --class-name DMT_Schematic --method-name getAllSchematicPagesInfo",
+    "exitCode": 0,
+    "ok": true,
+    "log": "dmt-schematic-pages.json"
+  },
+  {
+    "command": "C:\\Program Files\\lceda-pro\\lceda-pro.exe doc api --class-name DMT_Pcb --method-name getAllPcbsInfo",
+    "exitCode": 0,
+    "ok": true,
+    "log": "dmt-pcb-list.json"
+  },
+  {
+    "command": "C:\\Program Files\\lceda-pro\\lceda-pro.exe doc api --class-name DMT_EditorControl --method-name openDocument",
+    "exitCode": 0,
+    "ok": true,
+    "log": "dmt-editor-open-document.json"
+  },
+  {
+    "command": "C:\\Program Files\\lceda-pro\\lceda-pro.exe doc api --class-name DMT_EditorControl --method-name waitForDocumentReady",
+    "exitCode": 0,
+    "ok": true,
+    "log": "dmt-editor-wait-document-ready.json"
+  },
+  {
+    "command": "C:\\Program Files\\lceda-pro\\lceda-pro.exe doc api --class-name SCH_Netlist --method-name getNetlist",
+    "exitCode": 0,
+    "ok": true,
+    "log": "sch-netlist-get-netlist.json"
+  },
+  {
+    "command": "C:\\Program Files\\lceda-pro\\lceda-pro.exe doc api --class-name SCH_ManufactureData --method-name getNetlistFile",
+    "exitCode": 0,
+    "ok": true,
+    "log": "sch-manufacture-netlist-file.json"
+  },
+  {
+    "command": "C:\\Program Files\\lceda-pro\\lceda-pro.exe doc api --class-name SCH_ManufactureData --method-name getBomFile",
+    "exitCode": 0,
+    "ok": true,
+    "log": "sch-manufacture-bom.json"
+  },
+  {
+    "command": "C:\\Program Files\\lceda-pro\\lceda-pro.exe doc api --class-name SCH_Drc --method-name check",
+    "exitCode": 0,
+    "ok": true,
+    "log": "sch-drc-check.json"
+  },
+  {
+    "command": "C:\\Program Files\\lceda-pro\\lceda-pro.exe doc api --class-name PCB_ManufactureData --method-name getNetlistFile",
+    "exitCode": 0,
+    "ok": true,
+    "log": "pcb-manufacture-netlist-file.json"
+  },
+  {
+    "command": "C:\\Program Files\\lceda-pro\\lceda-pro.exe doc api --class-name PCB_ManufactureData --method-name getBomFile",
+    "exitCode": 0,
+    "ok": true,
+    "log": "pcb-manufacture-bom.json"
+  },
+  {
+    "command": "C:\\Program Files\\lceda-pro\\lceda-pro.exe doc api --class-name PCB_Drc --method-name check",
+    "exitCode": 0,
+    "ok": true,
+    "log": "pcb-drc-check.json"
+  },
+  {
+    "command": "C:\\Program Files\\lceda-pro\\lceda-pro.exe doc api --class-name PCB_Drc --method-name checkDetailed",
+    "exitCode": 0,
+    "ok": true,
+    "log": "pcb-drc-check-detailed.json"
+  },
+  {
+    "command": "C:\\Program Files\\lceda-pro\\lceda-pro.exe doc api --class-name PCB_Layer --method-name getAllLayers",
+    "exitCode": 0,
+    "ok": true,
+    "log": "pcb-layer-get-all.json"
+  }
+]

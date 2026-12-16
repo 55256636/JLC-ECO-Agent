@@ -1,0 +1,33 @@
+[
+  {
+    "command": "C:\\Program Files\\lceda-pro\\lceda-pro.exe open --path \"D:/JLC-ECO-Agent/data/baseline/STM32f103c8t6最小系统板/STM32f103c8t6最小系统板.eprj3\" --headless true",
+    "exitCode": 0,
+    "cliOk": true,
+    "sessionId": "82c8dff7-8166-4d9b-9f6f-eafdd770d634",
+    "log": "export-session-open.log"
+  },
+  {
+    "command": "C:\\Program Files\\lceda-pro\\lceda-pro.exe invoke --session 82c8dff7-8166-4d9b-9f6f-eafdd770d634 --code-file reports/baseline/cli/probe-project.js",
+    "exitCode": 0,
+    "cliOk": true,
+    "log": "probe-project.log"
+  },
+  {
+    "command": "C:\\Program Files\\lceda-pro\\lceda-pro.exe invoke --session 82c8dff7-8166-4d9b-9f6f-eafdd770d634 --code-file reports/baseline/cli/export-baseline.js",
+    "exitCode": 0,
+    "cliOk": true,
+    "log": "export-baseline.log"
+  },
+  {
+    "command": "C:\\Program Files\\lceda-pro\\lceda-pro.exe invoke --session 82c8dff7-8166-4d9b-9f6f-eafdd770d634 --code-file reports/baseline/cli/export-pcb-files.js",
+    "exitCode": 0,
+    "cliOk": true,
+    "log": "export-pcb-files.log"
+  },
+  {
+    "command": "C:\\Program Files\\lceda-pro\\lceda-pro.exe session close --session 82c8dff7-8166-4d9b-9f6f-eafdd770d634 --destroy",
+    "exitCode": 0,
+    "cliOk": true,
+    "log": "export-session-close.log"
+  }
+]
