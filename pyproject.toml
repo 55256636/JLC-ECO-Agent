@@ -12,6 +12,7 @@ dependencies = ["jsonschema>=4.22,<5"]
 
 [project.optional-dependencies]
 test = ["pytest>=8,<10"]
+pdf = ["pdfplumber>=0.11,<0.12"]
 
 [project.scripts]
 eco-agent = "eco_agent.cli:main"

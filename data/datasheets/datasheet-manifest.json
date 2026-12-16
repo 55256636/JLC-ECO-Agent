@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "datasheet-manifest.v1",
+  "documents": [
+    {
+      "file": "STM32F103C8T6.pdf",
+      "bytes": 1965230,
+      "sha256": "1e54ce18e6c34c5b4a78986f26e245e143748c721009fc9af5953795c30686bc",
+      "partNumber": "STM32F103C8T6",
+      "package": "LQFP48",
+      "revision": "20",
+      "pageCount": 114,
+      "sourceUrl": "https://www.st.com/resource/en/datasheet/stm32f103c8.pdf",
+      "pinCount": 48,
+      "pendingReviewCount": 35
+    },
+    {
+      "file": "GD32F103C8T6.pdf",
+      "bytes": 1130245,
+      "sha256": "e541b41a8fd94c6cd3a7ab025a8afc0dfa0e2ee6da1713cff5a6bd9e4ae76b3c",
+      "partNumber": "GD32F103C8T6",
+      "package": "LQFP48",
+      "revision": "3.4",
+      "pageCount": 111,
+      "sourceUrl": "https://www.gd32mcu.com/download/down/document_id/237/path_type/1",
+      "pinCount": 48,
+      "pendingReviewCount": 34
+    }
+  ],
+  "evidenceFiles": [
+    {
+      "file": "stm32f103c8t6_pins.json",
+      "bytes": 43459,
+      "sha256": "171dbfc7e8b3d0aa5a5ab4f84e13f4b29c809651807055d7dfabb89f3727cbc8",
+      "pinCount": 48
+    },
+    {
+      "file": "gd32f103c8t6_pins.json",
+      "bytes": 41673,
+      "sha256": "73ee40bae02073004dba272f3cb04d456115886d28f35227f3a80761f0111338",
+      "pinCount": 48
+    }
+  ]
+}

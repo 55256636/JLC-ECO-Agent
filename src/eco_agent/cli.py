@@ -9,6 +9,7 @@ from pathlib import Path
 from typing import Any
 
 from .eda import discover_installation, run_cli_help, validate_project_file
+from .datasheet import write_lqfp48_evidence
 from .topology import parse_topology_files, write_topology
 from .validation import validate_plan, validate_project_artifact
 
@@ -121,6 +122,13 @@ def build_parser() -> argparse.ArgumentParser:
     topology.add_argument("--pcb-netlist", type=Path, help="PCB JLCEDA JSON 网表（与 --pcb-bom 同时提供）")
     topology.add_argument("--pcb-bom", type=Path, help="PCB BOM 导出（与 --pcb-netlist 同时提供）")
     topology.add_argument("--output", type=Path, required=True, help="拓扑 JSON 输出路径")
+
+    datasheet = commands.add_parser(
+        "parse-datasheet", help="从厂商 PDF 表格提取带页码与片段哈希的 LQFP48 引脚证据"
+    )
+    datasheet.add_argument("--pdf", type=Path, required=True, help="官方 Datasheet PDF")
+    datasheet.add_argument("--part", required=True, choices=["STM32F103C8T6", "GD32F103C8T6"])
+    datasheet.add_argument("--output", type=Path, required=True, help="证据 JSON 输出路径")
     return parser
 
 
@@ -143,6 +151,17 @@ def main() -> int:
                 args.pcb_bom,
                 args.output,
             )
+        if args.command == "parse-datasheet":
+            evidence = write_lqfp48_evidence(args.pdf, args.part, args.output)
+            _print_json(
+                {
+                    "ok": True,
+                    "output": str(args.output.resolve()),
+                    "datasheet_sha256": evidence["datasheet"]["sha256"],
+                    "summary": evidence["summary"],
+                }
+            )
+            return 0
     except (OSError, RuntimeError, ValueError, json.JSONDecodeError) as error:
         _print_json({"ok": False, "blockers": [str(error)]})
         return 2
