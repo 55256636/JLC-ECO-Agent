@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import sys
 from pathlib import Path
@@ -11,6 +12,7 @@ from typing import Any
 from .eda import discover_installation, run_cli_help, validate_project_file
 from .datasheet import write_lqfp48_evidence
 from .topology import parse_topology_files, write_topology
+from .rules import evaluate_real_topology
 from .validation import validate_plan, validate_project_artifact
 
 
@@ -129,6 +131,19 @@ def build_parser() -> argparse.ArgumentParser:
     datasheet.add_argument("--pdf", type=Path, required=True, help="官方 Datasheet PDF")
     datasheet.add_argument("--part", required=True, choices=["STM32F103C8T6", "GD32F103C8T6"])
     datasheet.add_argument("--output", type=Path, required=True, help="证据 JSON 输出路径")
+
+    rules = commands.add_parser(
+        "evaluate-eco", help="用真实工程拓扑、Datasheet 证据与校准 ERC/DRC 基线执行 ECO 安全规则"
+    )
+    rules.add_argument("--topology", type=Path, required=True, help="真实 EDA 导出生成的拓扑 JSON")
+    rules.add_argument("--source-pins", type=Path, required=True, help="源 MCU Datasheet 引脚证据 JSON")
+    rules.add_argument("--target-pins", type=Path, required=True, help="目标 MCU Datasheet 引脚证据 JSON")
+    rules.add_argument("--nc-classification", type=Path, required=True, help="18 个真实空网引脚分类 JSON")
+    rules.add_argument("--baseline-erc", type=Path, required=True, help="校准基线真实 SCH_Drc/ERC 报告")
+    rules.add_argument("--baseline-pcb-drc", type=Path, required=True, help="校准基线真实 PCB_Drc 报告")
+    rules.add_argument("--candidate-erc", type=Path, help="改版后真实 ERC 报告；缺失时保持 BLOCKED")
+    rules.add_argument("--candidate-pcb-drc", type=Path, help="改版后真实 PCB DRC 报告；缺失时保持 BLOCKED")
+    rules.add_argument("--output", type=Path, required=True, help="规则评估结果 JSON")
     return parser
 
 
@@ -159,6 +174,33 @@ def main() -> int:
                     "output": str(args.output.resolve()),
                     "datasheet_sha256": evidence["datasheet"]["sha256"],
                     "summary": evidence["summary"],
+                }
+            )
+            return 0
+        if args.command == "evaluate-eco":
+            report = evaluate_real_topology(
+                topology_path=args.topology,
+                source_pins_path=args.source_pins,
+                target_pins_path=args.target_pins,
+                nc_classification_path=args.nc_classification,
+                baseline_erc_path=args.baseline_erc,
+                baseline_pcb_drc_path=args.baseline_pcb_drc,
+                candidate_erc_path=args.candidate_erc,
+                candidate_pcb_drc_path=args.candidate_pcb_drc,
+            )
+            args.output.parent.mkdir(parents=True, exist_ok=True)
+            args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            encoded = args.output.read_bytes()
+            _print_json(
+                {
+                    "ok": True,
+                    "output": str(args.output.resolve()),
+                    "sha256": hashlib.sha256(encoded).hexdigest(),
+                    "verdict": report["verdict"],
+                    "schematic": report["inputEvidence"]["schematicSummary"],
+                    "criticalPinBlockCount": sum(item["status"] == "BLOCKED" for item in report["criticalPinChecks"]),
+                    "unconnectedPinCount": report["ncClassification"]["actualUnconnectedPinCount"],
+                    "baselineDrcDiff": report["baseline_drc_diff"]["comparisonState"],
                 }
             )
             return 0

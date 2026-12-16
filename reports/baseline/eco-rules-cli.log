@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "output": "D:\\JLC-ECO-Agent\\reports\\baseline\\eco-rules-real-topology.json",
+  "sha256": "266643295a2b3ff4daefd13c5e21ee3915e9e6a2755fd0901308681d49abef64",
+  "verdict": "BLOCKED",
+  "schematic": {
+    "bomItemCount": 16,
+    "bomQuantityTotal": 37,
+    "componentCount": 37,
+    "connectedPinCount": 166,
+    "netCount": 47,
+    "pinCount": 184,
+    "unconnectedPinCount": 18
+  },
+  "criticalPinBlockCount": 2,
+  "unconnectedPinCount": 18,
+  "baselineDrcDiff": "not_run"
+}

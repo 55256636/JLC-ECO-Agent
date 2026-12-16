@@ -1,0 +1,18 @@
+{
+  "command": "eco-agent evaluate-eco --topology reports/baseline/project_topology.json --source-pins data/datasheets/stm32f103c8t6_pins.json --target-pins data/datasheets/gd32f103c8t6_pins.json --nc-classification reports/baseline/calibration/unconnected-pin-classification.json --baseline-erc reports/baseline/calibration/exports/after/schematic-drc-result.json --baseline-pcb-drc reports/baseline/calibration/exports/after/pcb-drc-result.json --output reports/baseline/eco-rules-real-topology.json",
+  "processExitCode": 0,
+  "outputSha256": "266643295a2b3ff4daefd13c5e21ee3915e9e6a2755fd0901308681d49abef64",
+  "outputFile": "reports/baseline/eco-rules-real-topology.json",
+  "cliOutputFile": "reports/baseline/eco-rules-cli.log",
+  "verdict": "BLOCKED",
+  "schematicSummary": {
+    "bomItemCount": 16,
+    "bomQuantityTotal": 37,
+    "componentCount": 37,
+    "connectedPinCount": 166,
+    "netCount": 47,
+    "pinCount": 184,
+    "unconnectedPinCount": 18
+  },
+  "baselineDrcDiffState": "not_run"
+}
