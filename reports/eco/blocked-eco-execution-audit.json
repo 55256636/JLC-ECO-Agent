@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "eco-execution-blocker-audit.v1",
+  "generatedAtUtc": "2026-12-16T05:55:03.148480+00:00",
+  "verdict": "BLOCKED_BEFORE_ECO",
+  "project": {
+    "calibratedProjectDirectory": "data/baseline/calibrated/STM32f103c8t6最小系统板",
+    "entryFile": "data/baseline/calibrated/STM32f103c8t6最小系统板/STM32f103c8t6最小系统板.eprj3",
+    "entrySha256": "3339813e9ce41d93caef4765106d806a3d98350df942784a060fc0b9f29017d3",
+    "directoryFingerprint": {
+      "root": "data/baseline/calibrated/STM32f103c8t6最小系统板",
+      "fileCount": 5,
+      "sizeBytes": 3074687,
+      "treeSha256": "4984f756a255b68998a9493aee1493a5e7c2b6bc5c1875bb23ab0fff3a129b7a",
+      "files": [
+        {
+          "path": "eprj3-intro.md",
+          "sizeBytes": 5831,
+          "sha256": "562c143f175d6d8f86f9566f28444a5154caa9d4c01ee4d57eea092910486c5f"
+        },
+        {
+          "path": "pcb/PCB1.epcb2",
+          "sizeBytes": 1975560,
+          "sha256": "57b650514c985f5c84744b9749ce0f290dde6281b35ad05366ce36d95f9a0f39"
+        },
+        {
+          "path": "sch/Schematic1/P1.esch2",
+          "sizeBytes": 1090927,
+          "sha256": "c175a59c1be61346adafa0f93af8af8c2a52cd50cc2d312e8983dd05bea5a050"
+        },
+        {
+          "path": "sch/Schematic1/Schematic1.ecfg",
+          "sizeBytes": 440,
+          "sha256": "d9243ea7cbd372550809ccadfbc2f840fa3868aa41c27ae01114bd3c87b461cf"
+        },
+        {
+          "path": "STM32f103c8t6最小系统板.eprj3",
+          "sizeBytes": 1929,
+          "sha256": "3339813e9ce41d93caef4765106d806a3d98350df942784a060fc0b9f29017d3"
+        }
+      ]
+    },
+    "realTopologySha256": "4c6fb9d5c6e92c2f888b96bbbb007491a996f2b91917605b1028002f9c25bcf6"
+  },
+  "blockingGates": [
+    {
+      "gate": "SWDIO",
+      "pin": "U1.34",
+      "status": "BLOCKED",
+      "sourceAndTargetReviewStatus": "pending_review",
+      "reason": "两份手册明确列出 JTMS/SWDIO，但该脚与 JTAG/复用 GPIO 共用；现有资料不能证明固件调试配置。",
+      "evidenceSha256": {
+        "source": "3c52ef02f0963c7e68c60eadd85b588c9099ab16b06bbfed1621ce503305e34c",
+        "target": "5804cf0f5ffe7c0bad0a58f655b8bb1ea859f650f718f19b3dc11b2553822aa9"
+      }
+    },
+    {
+      "gate": "SWCLK",
+      "pin": "U1.37",
+      "status": "BLOCKED",
+      "sourceAndTargetReviewStatus": "pending_review",
+      "reason": "两份手册明确列出 JTCK/SWCLK，但该脚与 JTAG/复用 GPIO 共用；现有资料不能证明固件调试配置。",
+      "evidenceSha256": {
+        "source": "d94171a4e2fbba63dc4dc90aa296a8c10cdafd6d28eeec664220158b87eb0257",
+        "target": "6e49b0dc2d273f1fcd30c2879698b18ce4d8e4dd54a2e1151a6347e44553d47f"
+      }
+    },
+    {
+      "gate": "MCU substitution approval",
+      "status": "BLOCKED",
+      "reason": "没有针对完整器件替换、电气兼容和固件外设迁移的人工审批。"
+    },
+    {
+      "gate": "real post-ECO regression",
+      "status": "BLOCKED",
+      "reason": "未执行器件替换，改版后真实 ERC/DRC 报告不存在。"
+    }
+  ],
+  "baseline": {
+    "erc": {
+      "path": "reports/baseline/calibration/exports/after/schematic-drc-result.json",
+      "sha256": "d2bca7cc7e66d5abf4027ee475479e3ede84b7b738ce26ad7e234b43926df0b2",
+      "errorCount": 0,
+      "warningCount": 2,
+      "warningRules": [
+        "ATTRMATCHCODE",
+        "CHECKFLOATPIN"
+      ]
+    },
+    "pcbDrc": {
+      "path": "reports/baseline/calibration/exports/after/pcb-drc-result.json",
+      "sha256": "ffc889b88e9c501b5eca7ffc3a0f6a136cc0a190294738ea27166871494e53a1",
+      "violationCount": 0,
+      "state": "passed"
+    },
+    "baselineDrcDiffState": "not_run",
+    "candidateErcPresent": false,
+    "candidatePcbDrcPresent": false
+  },
+  "execution": {
+    "attempted": false,
+    "edaMutationCommandsIssued": 0,
+    "modifiedObjects": [],
+    "postEcoReportsCreated": false,
+    "reason": "关键引脚规则仍 BLOCKED；没有调用任何 EDA 修改命令。"
+  },
+  "rollback": {
+    "failureInjectionState": "NOT_RUN",
+    "rollbackState": "NOT_APPLICABLE_NO_MUTATION",
+    "reason": "没有进入执行层或产生可回滚修改；声称注入失败或完成回滚将不真实。"
+  },
+  "repeatability": {
+    "scope": "只读真实拓扑规则评估，不是 ECO/EDA 重复执行",
+    "runCount": 3,
+    "processExitCodes": [
+      0,
+      0,
+      0
+    ],
+    "outputSha256": [
+      "c0b5e3ea981f7ba91998843e43af6ba4e856ba7bc60fa9852df83d1b6c1a9eda",
+      "c0b5e3ea981f7ba91998843e43af6ba4e856ba7bc60fa9852df83d1b6c1a9eda",
+      "c0b5e3ea981f7ba91998843e43af6ba4e856ba7bc60fa9852df83d1b6c1a9eda"
+    ],
+    "identical": true,
+    "verdict": "BLOCKED"
+  },
+  "ruleOutput": {
+    "path": "reports/baseline/eco-rules-real-topology.json",
+    "sha256": "c0b5e3ea981f7ba91998843e43af6ba4e856ba7bc60fa9852df83d1b6c1a9eda",
+    "verdict": "BLOCKED",
+    "criticalPinBlockCount": 2,
+    "baselineDrcDiff": {
+      "policy": {
+        "newErrorsAllowed": 0,
+        "existingWarningsRequireClassification": true,
+        "comparisonBasis": "actual post-ECO ERC and PCB DRC exports from the EDA CLI, compared to the calibrated baseline"
+      },
+      "baseline": {
+        "erc": {
+          "passed": false,
+          "errorCount": 0,
+          "warningCount": 2,
+          "errors": [],
+          "warnings": [
+            {
+              "rule": "ATTRMATCHCODE",
+              "severity": "warning",
+              "signature": "ATTRMATCHCODE|LED1,LED2,U3,U4",
+              "designators": [
+                "LED1",
+                "LED2",
+                "U3",
+                "U4"
+              ]
+            },
+            {
+              "rule": "CHECKFLOATPIN",
+              "severity": "warning",
+              "signature": "CHECKFLOATPIN|TP1,TP2,TP3,TP4",
+              "designators": [
+                "TP1",
+                "TP2",
+                "TP3",
+                "TP4"
+              ]
+            }
+          ]
+        },
+        "pcb_drc": {
+          "passed": true,
+          "errorCount": 0,
+          "warningCount": 0,
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "candidate": {
+        "available": false
+      },
+      "existingWarningsExplained": [
+        {
+          "rule": "ATTRMATCHCODE",
+          "severity": "warning",
+          "signature": "ATTRMATCHCODE|LED1,LED2,U3,U4",
+          "designators": [
+            "U3",
+            "LED1",
+            "LED2",
+            "U4"
+          ],
+          "report": "erc",
+          "classification": "existing_component_attribute_match_warning",
+          "explanation": "The calibrated schematic ERC still reports a component attribute match-code warning; preserve and review the referenced library/device attributes."
+        },
+        {
+          "rule": "CHECKFLOATPIN",
+          "severity": "warning",
+          "signature": "CHECKFLOATPIN|TP1,TP2,TP3,TP4",
+          "designators": [
+            "TP1",
+            "TP2",
+            "TP3",
+            "TP4"
+          ],
+          "report": "erc",
+          "classification": "unconnected_m3_screw_symbol_pin_warning",
+          "explanation": "The source project identifies TP1-TP4 as M3 screw devices with one unconnected pin each; the calibrated ERC still reports the floating-pin warnings and they remain pending design-owner confirmation."
+        }
+      ],
+      "unexplainedBaselineWarnings": [],
+      "comparisonState": "not_run",
+      "verdict": "BLOCKED",
+      "newErrors": null,
+      "newWarnings": null,
+      "blockers": [
+        "No post-ECO live ERC and PCB DRC reports were supplied; regression status is not evaluated."
+      ]
+    }
+  }
+}
