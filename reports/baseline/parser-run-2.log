@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "output": "D:\\JLC-ECO-Agent\\reports\\baseline\\project_topology.json",
+  "sha256": "4c6fb9d5c6e92c2f888b96bbbb007491a996f2b91917605b1028002f9c25bcf6",
+  "schematic": {
+    "componentCount": 37,
+    "pinCount": 184,
+    "connectedPinCount": 166,
+    "unconnectedPinCount": 18,
+    "netCount": 47,
+    "bomItemCount": 16,
+    "bomQuantityTotal": 37
+  },
+  "pcb": {
+    "componentCount": 33,
+    "pinCount": 180,
+    "connectedPinCount": 166,
+    "unconnectedPinCount": 14,
+    "netCount": 47,
+    "bomItemCount": 15,
+    "bomQuantityTotal": 33
+  }
+}

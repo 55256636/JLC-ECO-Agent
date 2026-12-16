@@ -1,0 +1,30 @@
+{
+  "command": "D:\\JLC-ECO-Agent\\.venv\\Scripts\\python.exe -m eco_agent parse-topology --schematic-netlist reports/baseline/exports/schematic-netlist-jlceda.json --schematic-bom reports/baseline/exports/schematic-bom.csv --pcb-netlist reports/baseline/exports/pcb-netlist-jlceda.json --pcb-bom reports/baseline/exports/pcb-bom.csv --output reports/baseline/project_topology.json",
+  "source": "committed real EDA API exports",
+  "runs": [
+    {
+      "run": 1,
+      "exitCode": 0,
+      "cliOk": true,
+      "sha256": "4c6fb9d5c6e92c2f888b96bbbb007491a996f2b91917605b1028002f9c25bcf6",
+      "log": "parser-run-1.log"
+    },
+    {
+      "run": 2,
+      "exitCode": 0,
+      "cliOk": true,
+      "sha256": "4c6fb9d5c6e92c2f888b96bbbb007491a996f2b91917605b1028002f9c25bcf6",
+      "log": "parser-run-2.log"
+    }
+  ],
+  "identical": true,
+  "summary": {
+    "componentCount": 37,
+    "pinCount": 184,
+    "connectedPinCount": 166,
+    "unconnectedPinCount": 18,
+    "netCount": 47,
+    "bomItemCount": 16,
+    "bomQuantityTotal": 37
+  }
+}

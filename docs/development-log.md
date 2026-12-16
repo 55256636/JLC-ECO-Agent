@@ -18,3 +18,11 @@
 - 格式校验边界：当前 CLI `format validate` 不将 `.eprj3` 工程索引视作设计记录流；工程内 `.esch2`/`.epcb2` 由当前 schema 校验时也报告旧版字段缺失。实时 EDA 打开与 DRC 的结果分别保留，不混作同一种验证。
 - 资料缺口：用户指定目录中的 STM32 与 GD32 Datasheet PDF 均缺失；本阶段未生成芯片兼容性结论或引脚映射。
 - 下一步：基于上述真实网表和 BOM 实现确定性拓扑解析，连续两次生成相同 SHA-256 的 `project_topology.json`。
+
+## 2026-12-16：真实工程拓扑解析器
+
+- 实现：新增 `eco-agent parse-topology`，读取 EDA 实际导出的 JLCEDA JSON 网表与 BOM；提取元件位号、型号、封装、引脚、网络和 BOM 项目，并对原理图与 PCB 位号做差异对照。
+- 输入：`reports/baseline/exports/` 下的原理图/PCB 网表和 BOM，所有来源 SHA-256 写入拓扑 JSON。BOM 按实际导出内容识别为 TSV，而非根据 `.csv` 后缀假设逗号分隔。
+- 结果：原理图 37 个元件、184 个引脚（166 已分配网络、18 未连接）、47 个网络、16 条 BOM 项目；PCB 33 个元件、180 个引脚、47 个网络、15 条 BOM 项目。解析报告 SHA-256 连续两次均为 `4c6fb9d5c6e92c2f888b96bbbb007491a996f2b91917605b1028002f9c25bcf6`。
+- 验证：Windows Python 3.12.10 环境运行 `python -m pytest`，9 passed；使用真实工程导出作回归数据，不使用手写拓扑样本。
+- 未完成：芯片替换映射、执行原理图/PCB修改和改版后 ERC/DRC 尚未实现；两颗芯片的指定 Datasheet 仍不在仓库路径中。

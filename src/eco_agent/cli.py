@@ -9,6 +9,7 @@ from pathlib import Path
 from typing import Any
 
 from .eda import discover_installation, run_cli_help, validate_project_file
+from .topology import parse_topology_files, write_topology
 from .validation import validate_plan, validate_project_artifact
 
 
@@ -74,6 +75,31 @@ def _validate_plan(plan_path: Path) -> int:
     return 0 if not blockers else 2
 
 
+def _parse_topology(
+    schematic_netlist: Path,
+    schematic_bom: Path,
+    pcb_netlist: Path | None,
+    pcb_bom: Path | None,
+    output_path: Path,
+) -> int:
+    topology = parse_topology_files(
+        schematic_netlist_path=schematic_netlist,
+        schematic_bom_path=schematic_bom,
+        pcb_netlist_path=pcb_netlist,
+        pcb_bom_path=pcb_bom,
+    )
+    report_sha256 = write_topology(topology, output_path)
+    response: dict[str, Any] = {
+        "ok": True,
+        "output": str(output_path.resolve()),
+        "sha256": report_sha256,
+        "schematic": topology["schematic"]["summary"],
+        "pcb": topology["pcb"]["summary"] if topology["pcb"] is not None else None,
+    }
+    _print_json(response)
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="eco-agent",
@@ -86,6 +112,15 @@ def build_parser() -> argparse.ArgumentParser:
 
     plan = commands.add_parser("validate-plan", help="按ECO安全门检查JSON改版计划")
     plan.add_argument("plan", type=Path, help="符合eco-plan.v1的JSON计划")
+
+    topology = commands.add_parser(
+        "parse-topology", help="解析嘉立创EDA真实 JLCEDA 网表与 BOM 导出"
+    )
+    topology.add_argument("--schematic-netlist", type=Path, required=True, help="原理图 JLCEDA JSON 网表")
+    topology.add_argument("--schematic-bom", type=Path, required=True, help="原理图 BOM 导出")
+    topology.add_argument("--pcb-netlist", type=Path, help="PCB JLCEDA JSON 网表（与 --pcb-bom 同时提供）")
+    topology.add_argument("--pcb-bom", type=Path, help="PCB BOM 导出（与 --pcb-netlist 同时提供）")
+    topology.add_argument("--output", type=Path, required=True, help="拓扑 JSON 输出路径")
     return parser
 
 
@@ -100,7 +135,15 @@ def main() -> int:
             return _preflight(args.project)
         if args.command == "validate-plan":
             return _validate_plan(args.plan)
-    except (OSError, RuntimeError, json.JSONDecodeError) as error:
+        if args.command == "parse-topology":
+            return _parse_topology(
+                args.schematic_netlist,
+                args.schematic_bom,
+                args.pcb_netlist,
+                args.pcb_bom,
+                args.output,
+            )
+    except (OSError, RuntimeError, ValueError, json.JSONDecodeError) as error:
         _print_json({"ok": False, "blockers": [str(error)]})
         return 2
     print("不支持的命令。", file=sys.stderr)

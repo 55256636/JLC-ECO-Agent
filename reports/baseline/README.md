@@ -57,6 +57,15 @@ EDA 的 JLCEDA JSON 网表将连接关系保存在 `components[*].pinInfoMap[*].
 - PCB DRC 门禁结果为 **false**；有 1 条 `Netlist Error / Import Changes`，报告原文为 PCB 与原理图网表不匹配。不是通过结果。
 - 本机安装版 API 实际执行的是原理图 `SCH_Drc` 检查，报告按该 API 名称记录；不把格式校验、单元测试或格式 CLI 返回值冒充 ERC/DRC。
 
+## 真实拓扑解析复现
+
+[`project_topology.json`](project_topology.json) 由 `eco-agent parse-topology` 从上述四份真实 EDA 导出生成。该文件保留每个元件的位号、型号/制造商料号、封装、引脚号/名称/网络，按网络聚合引脚，并分别保留原理图与 PCB BOM。源文件名和 SHA-256 一并写入 JSON；解析器也报告原理图/PCB 位号集合差异，不将差异自动修正。
+
+- 原理图：37 个元件、184 个引脚（166 个有网络，18 个未连接）、47 个有连接网络、16 条 BOM 项目。
+- PCB：33 个元件、180 个引脚、47 个有连接网络、15 条 BOM 项目。
+- 连续两次执行命令且读取相同导出文件，输出 SHA-256 均为 `4c6fb9d5c6e92c2f888b96bbbb007491a996f2b91917605b1028002f9c25bcf6`；命令输出及哈希记录见 [`parser-runs.json`](parser-runs.json)。
+- 本解析只整理设计数据，不判断 STM32 与 GD32 的兼容性，也不更改 EDA 工程。
+
 ## CLI 格式检查边界和素材缺口
 
 `lceda-pro format validate` 对入口 `.eprj3` 返回内层 `UNSUPPORTED_FORMAT`：此文件是 JSON 工程目录索引，不是该命令要求的 DOCHEAD 设计源记录流。对 `.esch2` 与 `.epcb2` 的当前 schema 检查分别报告 13、14 个错误，主要是旧工程数据中缺少当前 schema 要求的 `snapXSize`/`snapYSize`、`source`、`display` 等字段；这与真实桌面客户端已打开工程及上述实时 DRC 是不同检查，原始输出和摘要见 `cli/format-validation-results.json`。不能用该格式校验结果替代真实 EDA 检查，也不能仅凭 schema 字段缺失断言工程打不开。
