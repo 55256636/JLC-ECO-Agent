@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "eco-clock-load-preflight.v1",
+  "generatedAtUtc": "2026-12-16T13:21:41.688096+00:00",
+  "status": "UNRESOLVED_BLOCKING",
+  "topology": {
+    "path": "reports/baseline/project_topology.json",
+    "sha256": "4c6fb9d5c6e92c2f888b96bbbb007491a996f2b91917605b1028002f9c25bcf6",
+    "crystalAndCapacitorNets": {
+      "HSE": {
+        "crystal": "X2",
+        "pins": {
+          "1": "OSC_OUT",
+          "2": "OSC_IN"
+        },
+        "capacitors": {
+          "C5": "22pF to GND from OSC_IN",
+          "C6": "22pF to GND from OSC_OUT"
+        }
+      },
+      "LSE": {
+        "crystal": "X3",
+        "pins": {
+          "1": "OSC_32_OUT_PC15",
+          "2": "OSC_32_IN_PC14"
+        },
+        "capacitors": {
+          "C7": "22pF to GND from OSC_32_IN_PC14",
+          "C8": "22pF to GND from OSC_32_OUT_PC15"
+        }
+      }
+    }
+  },
+  "evidence": [
+    {
+      "part": "S1C80000ZWGAC",
+      "document": "data/datasheets/clock_references/S1C80000ZWGAC-manufacturer-datasheet.pdf",
+      "manufacturer": "Shenzhen Jingyoujia Electronic Co., Ltd. (JYJE)",
+      "sourceUrl": "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8589042214013558785",
+      "page": 2,
+      "documentSha256": "5fccaf6a82aa84c99c8fedaf7670f74a3a08df8eaf9c4848617ca4dfd0439cce",
+      "excerpt": "7 Load Capacitance CL 20 PF",
+      "excerptSha256": "bd3384a236dc708c95c936dfb8e1241137800dcdb800702c5b424a914750df45",
+      "interpretedLoadCapacitancePf": 20.0
+    },
+    {
+      "part": "X321532768KGD2SI",
+      "document": "data/datasheets/clock_references/X321532768KGD2SI-YXC-datasheet.pdf",
+      "manufacturer": "YXC / Shenzhen YangXing Technology Co., Ltd.",
+      "sourceUrl": "https://elektronik.ropla.eu/pdf/stock/yxc/x321532768kgd2si.pdf",
+      "page": 3,
+      "documentSha256": "b1d6e29d568445f89c82aec3daed82ee906852195e209afad0ade72a27b73e6c",
+      "excerpt": "Product Number /Orderingcode 产品料号 X321532768KGD2SI\nLoadcapacitance(负载电容) CL - 12.5 - pF",
+      "excerptSha256": "2cdad959faccf2cda584d61859b0aabf91c5882a15e9d538d0dcab331d9f6df5",
+      "interpretedLoadCapacitancePf": 12.5,
+      "esrKohm": 70
+    },
+    {
+      "part": "GD32F103C8T6",
+      "document": "data/datasheets/GD32F103C8T6.pdf",
+      "sourceUrl": "https://www.gd32mcu.com/download/down/document_id/237/path_type/1",
+      "page": 71,
+      "printedPage": 70,
+      "table": "4-16 (GD32F103x4/6/8/B)",
+      "documentSha256": "e541b41a8fd94c6cd3a7ab025a8afc0dfa0e2ee6da1713cff5a6bd9e4ae76b3c",
+      "excerpt": "Table 4-16. High speed external clock (HXTAL) generated from a crystal/ceramic\ncharacteristics(For GD32F103x4/6/8/B devices)\nSymbol Parameter Conditions Min Typ Max Unit\nf (1) Crystal or ceramic frequency 2.6 V <= V <= 3.6 V 4 8 16 MHz\nHXTAL DD\nR (2) Feedback resistor V = 3.3 V - 400 - kΩ\nF DD\nRecommended matching\nC (2) (3) capacitance on OSCIN and - - 20 30 pF\nHXTAL\nOSCOUT\nDucy (2) Crystal or ceramic duty cycle - 30 50 70 %\n(HXTAL)\ng (2) Oscillator transconductance Startup - 35 - mA/V\nm\nCrystal or ceramic operating V = 3.3 V,\nDD\nI (1) - 1.3 - mA\nDDHXTAL\ncurrent T = 25 °C\nA\nCrystal or ceramic startup V = 3.3 V,\nDD\nt (1) - 3.9 - ms\nSUHXTAL\ntime T = 25 °C\nA\n(1) Based on characterization, not tested in production.\n(2) Guaranteed by design, not tested in production.\n(3) CHXTAL1 = CHXTAL2 = 2*(CLOAD - CS), For CHXTAL1 and CHXTAL2, it is recommended matching capacitance on OSCIN\nand OSCOUT. For CLOAD, it is crystal/ceramic load capacitance, provided by the crystal or ceramic manufacturer.\nFor CS, it is PCB and MCU pin stray capacitance.",
+      "excerptSha256": "2f9e7c84031c238f4e88abd7a25116317b003298c1af638630f3fc664a1ad4b2",
+      "recommendedMatchingCapacitancePf": {
+        "min": 20,
+        "max": 30
+      }
+    },
+    {
+      "part": "GD32F103C8T6",
+      "document": "data/datasheets/GD32F103C8T6.pdf",
+      "sourceUrl": "https://www.gd32mcu.com/download/down/document_id/237/path_type/1",
+      "page": 72,
+      "printedPage": 71,
+      "table": "4-19 (GD32F103x4/6/8/B)",
+      "documentSha256": "e541b41a8fd94c6cd3a7ab025a8afc0dfa0e2ee6da1713cff5a6bd9e4ae76b3c",
+      "excerpt": "Table 4-19. Low speed external clock (LXTAL) generated from a crystal/ceramic\ncharacteristics(For GD32F103x4/6/8/B devices)\nSymbol Parameter Conditions Min Typ Max Unit\nCrystal or ceramic\nf (1) V = 3.3 V - 32.768 - kHz\nLXTAL DD\nfrequency\nRecommended matching\nC (2) (3) capacitance on OSC32IN - - 10 - pF\nLXTAL\nand OSC32OUT\nCrystal or ceramic duty\nDucy (2) - 30 - 70 %\n(LXTAL)\ncycle\ng (2) Oscillator transconductance - - 23 - μA/V\nm\nCrystal or ceramic operating\nI - - 12 - μA\nDDLXTAL\ncurrent\nCrystal or ceramic startup\nt (1) (4) - - 0.28 - s\nSULXTAL\ntime\n(1) Based on characterization, not tested in production.\n(2) Guaranteed by design, not tested in production.\n(3) CLXTAL1 = CLXTAL2 = 2*(CLOAD - CS), For CLXTAL1 and CLXTAL2, it is recommended matching capacitance on OSC32IN\nand OSC32OUT. For CLOAD, it is crystal/ceramic load capacitance, provided by the crystal or ceramic\nmanufacturer. For CS, it is PCB and MCU pin stray capacitance.\n(4) t SULXTAL is the startup time measured from the moment it is enabled (by software) to the 32.768 kHz oscillator\nstabilization flags is SET. This value varies significantly with the crystal manufacturer.",
+      "excerptSha256": "edb484cdda3cda0b069896d43642924831bf5b3caeebdba1a9cb8852952c2df4",
+      "recommendedMatchingCapacitancePf": {
+        "typ": 10
+      }
+    }
+  ],
+  "calculation": {
+    "model": "C_load = C1*C2/(C1+C2) + C_stray; paired capacitor values are equal.",
+    "hse": {
+      "externalCapacitorsPf": [
+        22,
+        22
+      ],
+      "equivalentWithoutStrayPf": 11.0,
+      "crystalLoadPf": 20,
+      "strayRequiredForCrystalLoadPf": 9.0,
+      "targetRecommendedMatchingCapRangePf": [
+        20,
+        30
+      ],
+      "existingCapacitanceWithinTargetRecommendedRange": true,
+      "strayMeasuredOrValidated": false
+    },
+    "lse": {
+      "externalCapacitorsPf": [
+        22,
+        22
+      ],
+      "equivalentWithoutStrayPf": 11.0,
+      "crystalLoadPf": 12.5,
+      "strayRequiredForCrystalLoadPf": 1.5,
+      "targetRecommendedMatchingCapTypicalPf": 10,
+      "strayRequiredForTargetRecommendedMatchPf": 7.5,
+      "existingCapacitanceMatchesTargetRecommendation": false,
+      "strayMeasuredOrValidated": false
+    }
+  },
+  "blockers": [
+    "HSE PCB-plus-MCU stray capacitance has not been measured or validated; the simple load model requires 9 pF with the current 22 pF capacitors.",
+    "LSE uses 22 pF capacitors while the GD32F103x8 table recommends 10 pF matching capacitance; the datasheet load equation also requires a validated stray-capacitance value. No capacitor change or risk waiver is included in this approval."
+  ],
+  "measurementPerformed": false,
+  "oscillatorStartupTestPerformed": false,
+  "edaProjectModified": false
+}

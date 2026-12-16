@@ -1,15 +1,18 @@
 {
   "schemaVersion": "eco-human-review-audit.v1",
-  "checkedAtUtc": "2026-12-16T13:13:55.669100+00:00",
+  "checkedAtUtc": "2026-12-16T13:21:56.831957+00:00",
   "packetSha256": "53a69390bc9c413802695216c4a459e3a830a9da64908654b6ce0f804826ca7d",
   "decisionFileSha256": "1a64aa8a0bd3d224010bd787b2c49510c82b5376156d467d531ba2f0d6179fe8",
-  "preflightFileSha256": null,
+  "preflightFileSha256": "5967592c59365e8fa69d46bb27e1517e038bc16161bd0d5dc405f47fb7445bff",
   "reviewer": "55256636（项目负责人/硬件工程师，GitHub 账号 55256636）",
-  "verdict": "APPROVED_WITH_CONDITIONS_PENDING_PREFLIGHT",
+  "verdict": "BLOCKED",
   "reviewApproved": true,
   "executionAuthorized": false,
   "automaticExecutionStarted": false,
   "blockers": [
-    "A hash-bound execution preflight report is required before conditional ECO execution."
+    "Unresolved execution conditions: hse_lse_load_match.",
+    "HSE PCB-plus-MCU stray capacitance has not been measured or validated; the simple load model requires 9 pF with the current 22 pF capacitors.",
+    "LSE uses 22 pF capacitors while the GD32F103x8 table recommends 10 pF matching capacitance; the datasheet load equation also requires a validated stray-capacitance value. No capacitor change or risk waiver is included in this approval.",
+    "EDA write path is documented but not live-tested for this MCU replacement: no CLI session is open, and PCB synchronization after component replacement has not been exercised."
   ]
 }

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "eco-execution-preflight.v1",
+  "generatedAtUtc": "2026-12-16T13:21:41.693424+00:00",
+  "packetSha256": "53a69390bc9c413802695216c4a459e3a830a9da64908654b6ce0f804826ca7d",
+  "approvalSha256": "1a64aa8a0bd3d224010bd787b2c49510c82b5376156d467d531ba2f0d6179fe8",
+  "status": "BLOCKED",
+  "conditionResults": [
+    {
+      "id": "boot0_pull_down",
+      "status": "satisfied",
+      "evidence": [
+        "topologySha256:4c6fb9d5c6e92c2f888b96bbbb007491a996f2b91917605b1028002f9c25bcf6",
+        "R2=10K; R2.1=GND; R2.2=BOOT0"
+      ]
+    },
+    {
+      "id": "uart_migration_report",
+      "status": "satisfied",
+      "evidence": [
+        "reportSha256:469e10b3791e419fcd05013522922f5e2d3019e2a628b008f8f758975283b23b"
+      ]
+    },
+    {
+      "id": "hse_lse_load_match",
+      "status": "unresolved",
+      "evidence": [
+        "reportSha256:e8bd3464a173557ec2e965db8e794479e2d450981bda667fe76b92a81a2387e4"
+      ]
+    },
+    {
+      "id": "pending_pin_exclusion",
+      "status": "satisfied",
+      "evidence": [
+        "approvalSha256:1a64aa8a0bd3d224010bd787b2c49510c82b5376156d467d531ba2f0d6179fe8",
+        "excludedPins:10,2,20,38,39,40"
+      ]
+    }
+  ],
+  "blockers": [
+    "HSE PCB-plus-MCU stray capacitance has not been measured or validated; the simple load model requires 9 pF with the current 22 pF capacitors.",
+    "LSE uses 22 pF capacitors while the GD32F103x8 table recommends 10 pF matching capacitance; the datasheet load equation also requires a validated stray-capacitance value. No capacitor change or risk waiver is included in this approval.",
+    "EDA write path is documented but not live-tested for this MCU replacement: no CLI session is open, and PCB synchronization after component replacement has not been exercised."
+  ],
+  "readiness": {
+    "projectSnapshotCreated": false,
+    "edaProjectModified": false,
+    "edaWriteApiInvoked": false,
+    "postEcoErcDrcRun": false,
+    "bomDiffGenerated": false,
+    "rollbackTestRun": false,
+    "threeRunDeterminismCheckRun": false,
+    "automaticPinReviewLogsModified": false
+  },
+  "supportingReports": {
+    "clockLoadPreflight": {
+      "path": "reports/eco/crystal-load-preflight.json",
+      "sha256": "e8bd3464a173557ec2e965db8e794479e2d450981bda667fe76b92a81a2387e4"
+    },
+    "uartFirmwareRisk": {
+      "path": "reports/eco/uart-firmware-migration-risk.json",
+      "sha256": "469e10b3791e419fcd05013522922f5e2d3019e2a628b008f8f758975283b23b"
+    },
+    "edaWriteCapabilityProbe": {
+      "path": "reports/eco/eda-write-capability-probe.json",
+      "sha256": "07deaa29ee4da734d6e41fde36ede0838cccb1b9e7f8da24ac449c9dcc1ef5aa"
+    }
+  }
+}

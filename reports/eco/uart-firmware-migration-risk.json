@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "eco-uart-migration-risk.v1",
+  "generatedAtUtc": "2026-12-16T13:21:41.691836+00:00",
+  "status": "RISK_REPORTED_FIRMWARE_NOT_VERIFIED",
+  "topology": {
+    "path": "reports/baseline/project_topology.json",
+    "sha256": "4c6fb9d5c6e92c2f888b96bbbb007491a996f2b91917605b1028002f9c25bcf6"
+  },
+  "signals": [
+    {
+      "mcuPin": 30,
+      "net": "PA9_TX",
+      "mcuSourceFunction": [
+        "USART1_TX(9)/ TIM1_CH2(9)"
+      ],
+      "mcuTargetFunction": [
+        "USART0_TX, TIMER0_CH1"
+      ],
+      "ch340nConnection": "U4 CH340N pin 7 RXD",
+      "sourceExcerptSha256": "5e5a26c09a2f1ac98c618d07c8e5890cbc2654000e0ea54ab0373a1d2da4d7d0",
+      "targetExcerptSha256": "308f2e168c1adc7dcc6c3839aa648cfa40b200eee537e41619e3b22aee5e4b61"
+    },
+    {
+      "mcuPin": 31,
+      "net": "PA10_RX",
+      "mcuSourceFunction": [
+        "USART1_RX(9)/ TIM1_CH3(9)"
+      ],
+      "mcuTargetFunction": [
+        "USART0_RX, TIMER0_CH2"
+      ],
+      "ch340nConnection": "U4 CH340N pin 6 TXD",
+      "sourceExcerptSha256": "b90fd62e8fc967eec013d22fcb3be8b2f6dbd7290d1f4df092073515d9c4c92b",
+      "targetExcerptSha256": "3340d856b13e2cdd3e794a785796e7f13ff60497a01df2ed3bb935c4b4f3ccec"
+    }
+  ],
+  "risk": "Firmware using STM32 USART1 must be reviewed for migration to GD32 USART0 on the same PA9/PA10 pins.",
+  "firmwareChanged": false,
+  "firmwareBuildOrRuntimeVerificationPerformed": false,
+  "scope": "Hardware ECO only; this report fulfills the approval condition to disclose the migration risk, not firmware verification.",
+  "automaticPinReviewDispositionChanged": false
+}
