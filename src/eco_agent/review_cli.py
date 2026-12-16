@@ -31,6 +31,7 @@ def main() -> int:
     decision_parser = commands.add_parser("validate", help="validate a human decision without running EDA")
     decision_parser.add_argument("--packet", type=Path, required=True)
     decision_parser.add_argument("--decision", type=Path, required=True)
+    decision_parser.add_argument("--preflight", type=Path)
     decision_parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
 
@@ -52,10 +53,10 @@ def main() -> int:
         _print({"ok": True, "status": packet["status"], "executionGate": packet["executionGate"], "pinCount": len(packet["pinReviews"]), "packetSha256": packet_digest, "packet": str(args.packet_output.resolve()), "decisionTemplate": str(args.decision_template_output.resolve())})
         return 0
 
-    audit = validate_human_decision(args.packet, args.decision)
+    audit = validate_human_decision(args.packet, args.decision, args.preflight)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(audit, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    _print({"ok": audit["executionAuthorized"], "verdict": audit["verdict"], "executionAuthorized": audit["executionAuthorized"], "automaticExecutionStarted": False, "blockerCount": len(audit["blockers"]), "output": str(args.output.resolve())})
+    _print({"ok": audit["executionAuthorized"], "verdict": audit["verdict"], "reviewApproved": audit["reviewApproved"], "executionAuthorized": audit["executionAuthorized"], "automaticExecutionStarted": False, "blockerCount": len(audit["blockers"]), "output": str(args.output.resolve())})
     return 0 if audit["executionAuthorized"] else 2
 
 

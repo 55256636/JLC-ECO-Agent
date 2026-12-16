@@ -229,14 +229,24 @@ def build_decision_template(packet: dict[str, Any], packet_sha256: str) -> dict[
     }
 
 
-def validate_human_decision(packet_path: Path, decision_path: Path) -> dict[str, Any]:
+def _debug_evidence_refs(packet: dict[str, Any]) -> dict[str, str]:
+    evidence = (packet.get("supportingEvidence") or {}).get("gd32DebugState") or {}
+    return {
+        item["id"]: f"debugEvidence:{document['documentId']}:page{item['page']}:sha256:{item['excerptSha256']}"
+        for document in evidence.get("documents", [])
+        for item in document.get("evidence", [])
+    }
+
+
+def validate_human_decision(packet_path: Path, decision_path: Path, preflight_path: Path | None = None) -> dict[str, Any]:
     packet_path, decision_path = Path(packet_path), Path(decision_path)
     packet, decision = _read(packet_path), _read(decision_path)
     blockers: list[str] = []
     packet_sha = _sha256(packet_path)
+    preflight = _read(Path(preflight_path)) if preflight_path is not None else None
     if packet.get("schemaVersion") != "eco-human-review-packet.v1":
         blockers.append("Unsupported human review packet schema.")
-    if decision.get("schemaVersion") != "eco-human-review-decision.v1":
+    if decision.get("schemaVersion") not in {"eco-human-review-decision.v1", "eco-human-review-decision.v2"}:
         blockers.append("Unsupported human review decision schema.")
     if decision.get("packetSha256") != packet_sha:
         blockers.append("Decision file is not bound to the current review packet SHA-256.")
@@ -252,8 +262,20 @@ def validate_human_decision(packet_path: Path, decision_path: Path) -> dict[str,
     submitted = {str(item.get("sourcePinNumber")): item for item in decisions if isinstance(item, dict)} if isinstance(decisions, list) else {}
     if set(submitted) != set(expected) or len(decisions or []) != 48:
         blockers.append("Exactly one human decision for each of the 48 source pins is required.")
-    if decision.get("decision") not in {"approve", "reject"}:
-        blockers.append("Decision must be approve or reject; pending templates cannot authorize execution.")
+    root_decision = decision.get("decision")
+    if root_decision not in {"approve", "approved_with_conditions", "reject"}:
+        blockers.append("Decision must be approve, approved_with_conditions, or reject; pending templates cannot authorize execution.")
+    is_conditional = root_decision == "approved_with_conditions"
+    debug_ref_by_id = _debug_evidence_refs(packet)
+    required_debug_ids = {"an076_reset_modes", "an076_swd_assignment", "user_manual_reset_swj"}
+    required_debug_refs = {debug_ref_by_id[key] for key in required_debug_ids if key in debug_ref_by_id}
+    condition_ids = {
+        str(item.get("id"))
+        for item in decision.get("executionConditions", [])
+        if isinstance(item, dict) and item.get("id")
+    }
+    if is_conditional and (not condition_ids or len(condition_ids) != len(decision.get("executionConditions", []))):
+        blockers.append("Conditional approval requires uniquely identified executionConditions.")
     for number, packet_item in expected.items():
         item = submitted.get(number)
         if not item:
@@ -261,7 +283,11 @@ def validate_human_decision(packet_path: Path, decision_path: Path) -> dict[str,
         pin_reviewer = str(item.get("reviewer", "")).strip()
         if not pin_reviewer:
             blockers.append(f"Pin {number}: reviewer identity is required.")
-        if item.get("decision") not in {"confirmed", "blocked", "pending_review"}:
+        pin_decision = item.get("decision")
+        accepted_pin_decisions = {"confirmed", "blocked", "pending_review"}
+        if decision.get("schemaVersion") == "eco-human-review-decision.v2":
+            accepted_pin_decisions |= {"approved_for_execution", "approved_with_conditions"}
+        if pin_decision not in accepted_pin_decisions:
             blockers.append(f"Pin {number}: invalid decision.")
         if not str(item.get("rationale", "")).strip():
             blockers.append(f"Pin {number}: written rationale is required.")
@@ -272,15 +298,15 @@ def validate_human_decision(packet_path: Path, decision_path: Path) -> dict[str,
         }
         if not required_refs.issubset(refs):
             blockers.append(f"Pin {number}: exact source and target Datasheet excerpt hashes must be cited.")
-        if number in {"34", "37"} and item.get("decision") == "confirmed":
-            debug_evidence = (packet.get("supportingEvidence") or {}).get("gd32DebugState") or {}
-            debug_ref_by_id = {
-                evidence["id"]: f"debugEvidence:{document['documentId']}:page{evidence['page']}:sha256:{evidence['excerptSha256']}"
-                for document in debug_evidence.get("documents", [])
-                for evidence in document.get("evidence", [])
-            }
-            required_debug_ids = {"an076_reset_modes", "an076_swd_assignment", "user_manual_reset_swj"}
-            required_debug_refs = {debug_ref_by_id[key] for key in required_debug_ids if key in debug_ref_by_id}
+        if pin_decision == "approved_with_conditions":
+            pin_conditions = item.get("conditions")
+            if not isinstance(pin_conditions, list) or not pin_conditions:
+                blockers.append(f"Pin {number}: conditional approval requires at least one condition id.")
+            elif any(str(condition_id) not in condition_ids for condition_id in pin_conditions):
+                blockers.append(f"Pin {number}: conditional approval references an unknown condition id.")
+        if is_conditional and pin_decision == "pending_review" and item.get("executionDisposition") != "no_pin_specific_action_pending_review":
+            blockers.append(f"Pin {number}: pending pin must be explicitly excluded from pin-specific execution.")
+        if number in {"34", "37"} and pin_decision in {"confirmed", "approved_for_execution", "approved_with_conditions"}:
             submitted_debug_refs = set(item.get("debugStateEvidenceRefs", [])) if isinstance(item.get("debugStateEvidenceRefs"), list) else set()
             if len(required_debug_refs) == len(required_debug_ids) and required_debug_refs.issubset(submitted_debug_refs):
                 pass
@@ -298,17 +324,69 @@ def validate_human_decision(packet_path: Path, decision_path: Path) -> dict[str,
                         blockers.append(f"Pin {number}: firmware evidence file is missing or its SHA-256 does not match.")
                     if not str(firmware.get("description", "")).strip():
                         blockers.append(f"Pin {number}: firmware evidence description is required.")
-    if decision.get("decision") == "approve" and any(item.get("decision") != "confirmed" for item in submitted.values()):
+    if root_decision == "approve" and any(item.get("decision") != "confirmed" for item in submitted.values()):
         blockers.append("Every pin must be explicitly confirmed before approving ECO review.")
-    approved = not blockers and decision.get("decision") == "approve"
+    if is_conditional:
+        scope = decision.get("executionScope")
+        pending_numbers = sorted(number for number, item in submitted.items() if item.get("decision") == "pending_review")
+        if not isinstance(scope, dict):
+            blockers.append("Conditional approval requires an explicit executionScope.")
+        else:
+            if sorted(str(number) for number in scope.get("excludedPinNumbers", [])) != pending_numbers:
+                blockers.append("executionScope excludedPinNumbers must exactly match pins left pending_review.")
+            for required_true in ("preservePhysicalPinNumbers", "preserveNetAssociations"):
+                if scope.get(required_true) is not True:
+                    blockers.append(f"Conditional executionScope must set {required_true}=true.")
+            for required_false in ("allowPinRemap", "allowNetRewire", "allowFirmwareChanges", "allowPcbGeometryChange"):
+                if scope.get(required_false) is not False:
+                    blockers.append(f"Conditional executionScope must set {required_false}=false.")
+    review_approved = not blockers and root_decision in {"approve", "approved_with_conditions"}
+    execution_authorized = review_approved and root_decision == "approve"
+    verdict = "APPROVED_FOR_SEPARATE_ECO_EXECUTION_REVIEW" if execution_authorized else "BLOCKED"
+    if review_approved and is_conditional:
+        verdict = "APPROVED_WITH_CONDITIONS_PENDING_PREFLIGHT"
+        if preflight is None:
+            blockers.append("A hash-bound execution preflight report is required before conditional ECO execution.")
+        else:
+            verdict = "BLOCKED"
+            if preflight.get("schemaVersion") != "eco-execution-preflight.v1":
+                blockers.append("Unsupported execution preflight schema.")
+            if preflight.get("packetSha256") != packet_sha:
+                blockers.append("Execution preflight is not bound to the current review packet.")
+            if preflight.get("approvalSha256") != _sha256(decision_path):
+                blockers.append("Execution preflight is not bound to the current human approval file.")
+            condition_results = {
+                str(item.get("id")): item.get("status")
+                for item in preflight.get("conditionResults", [])
+                if isinstance(item, dict) and item.get("id")
+            }
+            if set(condition_results) != condition_ids:
+                blockers.append("Execution preflight must report every approved condition exactly once.")
+            unresolved = sorted(
+                condition_id for condition_id in condition_ids
+                if condition_results.get(condition_id) != "satisfied"
+            )
+            if unresolved:
+                blockers.append("Unresolved execution conditions: " + ", ".join(unresolved) + ".")
+            if preflight.get("status") != "READY" or preflight.get("blockers"):
+                blockers.extend(str(item) for item in preflight.get("blockers", []))
+                if not preflight.get("blockers"):
+                    blockers.append("Execution preflight status is not READY.")
+            if not blockers:
+                execution_authorized = True
+                verdict = "APPROVED_WITH_CONDITIONS"
+    if not review_approved:
+        verdict = "BLOCKED"
     return {
         "schemaVersion": "eco-human-review-audit.v1",
         "checkedAtUtc": datetime.now(timezone.utc).isoformat(),
         "packetSha256": packet_sha,
         "decisionFileSha256": _sha256(decision_path),
+        "preflightFileSha256": _sha256(Path(preflight_path)) if preflight_path is not None else None,
         "reviewer": reviewer or None,
-        "verdict": "APPROVED_FOR_SEPARATE_ECO_EXECUTION_REVIEW" if approved else "BLOCKED",
-        "executionAuthorized": approved,
+        "verdict": verdict,
+        "reviewApproved": review_approved,
+        "executionAuthorized": execution_authorized,
         "automaticExecutionStarted": False,
         "blockers": blockers,
     }

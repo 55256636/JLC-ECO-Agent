@@ -141,3 +141,118 @@ def test_official_reset_state_references_can_satisfy_swd_manual_evidence_gate(tm
     audit = validate_human_decision(packet_path, decision_path)
     assert audit["verdict"] == "BLOCKED"
     assert any("Pin 34" in blocker for blocker in audit["blockers"])
+
+
+def test_conditional_approval_keeps_pending_pins_out_of_execution_until_preflight_ready(tmp_path: Path) -> None:
+    packet_path, packet = _packet(tmp_path, include_debug_state_evidence=True)
+    packet_sha = hashlib.sha256(packet_path.read_bytes()).hexdigest()
+    reviewer = "55256636 (project lead / hardware engineer)"
+    fixed = {"1", "7", "8", "9", "23", "24", "35", "36", "44", "47", "48"}
+    swd = {"34", "37"}
+    ordinary_gpio = {"11", "12", "13", "14", "15", "16", "17", "18", "19", "21", "22", "25", "26", "27", "28", "29", "32", "33", "41", "42", "43", "45", "46"}
+    conditional = {"3", "4", "5", "6", "30", "31"}
+    pending = {"2", "10", "20", "38", "39", "40"}
+
+    decision = {
+        "schemaVersion": "eco-human-review-decision.v2",
+        "packetSha256": packet_sha,
+        "reviewer": reviewer,
+        "reviewedAtUtc": datetime.now(timezone.utc).isoformat(),
+        "decision": "approved_with_conditions",
+        "executionConditions": [
+            {"id": "boot0_pull_down", "description": "Verify the board's BOOT0 pull-down; report risk if absent."},
+            {"id": "uart_firmware_risk", "description": "Record USART1-to-USART0 firmware migration risk; no firmware changes in this hardware ECO."},
+            {"id": "crystal_load_match", "description": "Verify HSE/LSE crystal CL and matching capacitors before execution."},
+            {"id": "pending_pin_exclusion", "description": "Do not make pin-specific changes on pending pins; preserve their pin numbers and nets."},
+        ],
+        "executionScope": {
+            "sourcePart": "STM32F103C8T6",
+            "targetPart": "GD32F103C8T6",
+            "package": "LQFP48",
+            "preservePhysicalPinNumbers": True,
+            "preserveNetAssociations": True,
+            "allowPinRemap": False,
+            "allowNetRewire": False,
+            "allowFirmwareChanges": False,
+            "allowPcbGeometryChange": False,
+            "excludedPinNumbers": sorted(pending),
+        },
+        "pinDecisions": [],
+    }
+    packet_by_pin = {item["sourcePinNumber"]: item for item in packet["pinReviews"]}
+    template_by_pin = {
+        item["sourcePinNumber"]: item
+        for item in build_decision_template(packet, packet_sha)["pinDecisions"]
+    }
+    for number in map(str, range(1, 49)):
+        if number in fixed | swd | ordinary_gpio:
+            status = "approved_for_execution"
+            rationale = "Reviewed LQFP48 physical pin number and project connection; preserve the same pad and net without remapping."
+        elif number in conditional:
+            status = "approved_with_conditions"
+            rationale = "Conditional hardware replacement only; listed firmware or crystal-load condition remains explicit."
+        else:
+            status = "pending_review"
+            rationale = "Independent function evidence is insufficient; no pin-specific operation is authorized."
+        row = {
+            "sourcePinNumber": number,
+            "decision": status,
+            "reviewer": reviewer,
+            "rationale": rationale,
+            "evidenceRefs": [
+                f"sourceExcerptSha256:{packet_by_pin[number]['sourceDatasheetEvidence']['excerptSha256']}",
+                f"targetExcerptSha256:{packet_by_pin[number]['targetDatasheetEvidence']['excerptSha256']}",
+            ],
+        }
+        if number in {"34", "37"}:
+            row["debugStateEvidenceRefs"] = template_by_pin[number]["debugStateEvidenceRefs"]
+        if number in conditional:
+            row["conditions"] = ["crystal_load_match"] if number in {"3", "4", "5", "6"} else ["uart_firmware_risk"]
+        if number in pending:
+            row["executionDisposition"] = "no_pin_specific_action_pending_review"
+        decision["pinDecisions"].append(row)
+
+    decision_path = tmp_path / "human_approval.json"
+    decision_path.write_text(json.dumps(decision, ensure_ascii=False, indent=2), encoding="utf-8")
+    signed_hash = hashlib.sha256(decision_path.read_bytes()).hexdigest()
+    audit = validate_human_decision(packet_path, decision_path)
+    assert audit["reviewApproved"] is True
+    assert audit["verdict"] == "APPROVED_WITH_CONDITIONS_PENDING_PREFLIGHT"
+    assert audit["executionAuthorized"] is False
+
+    preflight = {
+        "schemaVersion": "eco-execution-preflight.v1",
+        "packetSha256": packet_sha,
+        "approvalSha256": signed_hash,
+        "status": "BLOCKED",
+        "conditionResults": [
+            {"id": "boot0_pull_down", "status": "satisfied"},
+            {"id": "uart_firmware_risk", "status": "satisfied"},
+            {"id": "crystal_load_match", "status": "unresolved"},
+            {"id": "pending_pin_exclusion", "status": "satisfied"},
+        ],
+        "blockers": ["Crystal load matching requires measured or verified board/MCU stray capacitance."],
+    }
+    preflight_path = tmp_path / "execution-preflight.json"
+    preflight_path.write_text(json.dumps(preflight, ensure_ascii=False, indent=2), encoding="utf-8")
+    audit = validate_human_decision(packet_path, decision_path, preflight_path)
+    assert audit["reviewApproved"] is True
+    assert audit["verdict"] == "BLOCKED"
+    assert audit["executionAuthorized"] is False
+    assert any("crystal_load_match" in blocker for blocker in audit["blockers"])
+
+    preflight["status"] = "READY"
+    preflight["conditionResults"][2]["status"] = "satisfied"
+    preflight["blockers"] = []
+    preflight["conditionResults"][1]["status"] = "accepted_risk"
+    preflight_path.write_text(json.dumps(preflight, ensure_ascii=False, indent=2), encoding="utf-8")
+    audit = validate_human_decision(packet_path, decision_path, preflight_path)
+    assert audit["verdict"] == "BLOCKED"
+    assert audit["executionAuthorized"] is False
+    assert any("uart_firmware_risk" in blocker for blocker in audit["blockers"])
+
+    preflight["conditionResults"][1]["status"] = "satisfied"
+    preflight_path.write_text(json.dumps(preflight, ensure_ascii=False, indent=2), encoding="utf-8")
+    audit = validate_human_decision(packet_path, decision_path, preflight_path)
+    assert audit["verdict"] == "APPROVED_WITH_CONDITIONS"
+    assert audit["executionAuthorized"] is True
