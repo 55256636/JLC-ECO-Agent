@@ -1,0 +1,61 @@
+{
+  "passed": false,
+  "violations": [
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "e10125",
+          "sheet": "86394673acc14395b2ab2a27e0179924",
+          "name": "U3($1I10125)"
+        },
+        {
+          "primitiveId": "e11290",
+          "sheet": "86394673acc14395b2ab2a27e0179924",
+          "name": "LED1($1I11290)"
+        },
+        {
+          "primitiveId": "e11321",
+          "sheet": "86394673acc14395b2ab2a27e0179924",
+          "name": "LED2($1I11321)"
+        },
+        {
+          "primitiveId": "e11383",
+          "sheet": "86394673acc14395b2ab2a27e0179924",
+          "name": "U4($1I11383)"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "CHECKFLOATPIN",
+      "primitives": [
+        {
+          "primitiveId": "e17303-e27",
+          "sheet": "86394673acc14395b2ab2a27e0179924",
+          "designator": "TP1",
+          "name": "1"
+        },
+        {
+          "primitiveId": "e17320-e27",
+          "sheet": "86394673acc14395b2ab2a27e0179924",
+          "designator": "TP2",
+          "name": "1"
+        },
+        {
+          "primitiveId": "e17337-e27",
+          "sheet": "86394673acc14395b2ab2a27e0179924",
+          "designator": "TP3",
+          "name": "1"
+        },
+        {
+          "primitiveId": "e17354-e27",
+          "sheet": "86394673acc14395b2ab2a27e0179924",
+          "designator": "TP4",
+          "name": "1"
+        }
+      ]
+    }
+  ]
+}

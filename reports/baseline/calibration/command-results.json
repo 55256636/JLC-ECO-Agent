@@ -1,0 +1,180 @@
+{
+  "tool": "JLCEDA Pro CLI",
+  "applicationVersion": "4.1.128.eafc08c8",
+  "results": [
+    {
+      "command": "lceda-pro open --path \"D:/JLC-ECO-Agent/data/baseline/calibrated/STM32f103c8t6最小系统板/STM32f103c8t6最小系统板.eprj3\" --headless true",
+      "cliOk": true,
+      "durationMs": 1388,
+      "sessionId": "81eb9b43-705e-4cef-9697-12dace1a321c",
+      "log": "session-open.log"
+    },
+    {
+      "command": "lceda-pro invoke --session 81eb9b43-705e-4cef-9697-12dace1a321c --code-file reports/baseline/calibration/sync-and-export.js --timeout 180000 (initial observation attempt)",
+      "cliOk": false,
+      "error": {
+        "code": "EXECUTION_ERROR",
+        "message": "Cannot set properties of undefined (setting 'netlist')",
+        "cause": {
+          "name": "TypeError"
+        }
+      },
+      "sideEffect": "failure occurred before importChanges; no save was called",
+      "log": "sync-and-export-attempt-1.log"
+    },
+    {
+      "command": "lceda-pro invoke --session 81eb9b43-705e-4cef-9697-12dace1a321c --code-file reports/baseline/calibration/sync-and-export.js --timeout 180000",
+      "cliOk": true,
+      "durationMs": 14783,
+      "importReturn": true,
+      "saveReturn": true,
+      "pcbDrcBefore": {
+        "state": "failed",
+        "totalCount": 1,
+        "failedItems": 0,
+        "violations": [
+          {
+            "ruleName": "Import Changes",
+            "errorType": "Netlist Error",
+            "layerIds": [],
+            "position": {
+              "x": 0,
+              "y": 0
+            },
+            "obj1": "",
+            "obj1Type": "Schematic Netlist",
+            "obj2Type": "PCB Netlist",
+            "explanation": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference.",
+            "globalIndex": "err2"
+          }
+        ],
+        "checkedAt": 1797394032581,
+        "groups": [
+          {
+            "name": "Clearance Error",
+            "count": 0
+          },
+          {
+            "name": "Clearance Error in the same footprint",
+            "count": 0
+          },
+          {
+            "name": "Physical Error",
+            "count": 0
+          },
+          {
+            "name": "Differential Pair Error",
+            "count": 0
+          },
+          {
+            "name": "Connection Error",
+            "count": 0
+          },
+          {
+            "name": "Netlist Error",
+            "count": 1
+          },
+          {
+            "name": "Panel Interference",
+            "count": 0
+          },
+          {
+            "name": "Creepage Error",
+            "count": 0
+          }
+        ]
+      },
+      "pcbDrcAfter": {
+        "state": "passed",
+        "totalCount": 0,
+        "failedItems": 0,
+        "violations": [],
+        "checkedAt": 1797394041185,
+        "groups": [
+          {
+            "name": "Clearance Error",
+            "count": 0
+          },
+          {
+            "name": "Clearance Error in the same footprint",
+            "count": 0
+          },
+          {
+            "name": "Physical Error",
+            "count": 0
+          },
+          {
+            "name": "Differential Pair Error",
+            "count": 0
+          },
+          {
+            "name": "Connection Error",
+            "count": 0
+          },
+          {
+            "name": "Netlist Error",
+            "count": 0
+          },
+          {
+            "name": "Panel Interference",
+            "count": 0
+          },
+          {
+            "name": "Creepage Error",
+            "count": 0
+          }
+        ]
+      },
+      "log": "sync-and-export-attempt-2.log"
+    },
+    {
+      "command": "lceda-pro invoke --session 81eb9b43-705e-4cef-9697-12dace1a321c --code-file reports/baseline/calibration/final-validation.js --timeout 180000",
+      "cliOk": true,
+      "durationMs": 7165,
+      "schematicDrcPassed": false,
+      "pcbDrcPassed": true,
+      "pcbDrcDetails": {
+        "state": "passed",
+        "totalCount": 0,
+        "failedItems": 0,
+        "violations": [],
+        "checkedAt": 1797394127676,
+        "groups": [
+          {
+            "name": "Clearance Error",
+            "count": 0
+          },
+          {
+            "name": "Clearance Error in the same footprint",
+            "count": 0
+          },
+          {
+            "name": "Physical Error",
+            "count": 0
+          },
+          {
+            "name": "Differential Pair Error",
+            "count": 0
+          },
+          {
+            "name": "Connection Error",
+            "count": 0
+          },
+          {
+            "name": "Netlist Error",
+            "count": 0
+          },
+          {
+            "name": "Panel Interference",
+            "count": 0
+          },
+          {
+            "name": "Creepage Error",
+            "count": 0
+          }
+        ]
+      },
+      "log": "final-validation.log"
+    }
+  ]
+}

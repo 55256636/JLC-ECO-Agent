@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "output": "D:\\JLC-ECO-Agent\\reports\\baseline\\calibration\\calibrated-topology-2.json",
+  "sha256": "b6b8a2bf04ddc8c6cb9e150adb1388d98b4a91ddf33999002aec09f7c14368ea",
+  "schematic": {
+    "componentCount": 37,
+    "pinCount": 184,
+    "connectedPinCount": 166,
+    "unconnectedPinCount": 18,
+    "netCount": 47,
+    "bomItemCount": 16,
+    "bomQuantityTotal": 37
+  },
+  "pcb": {
+    "componentCount": 37,
+    "pinCount": 184,
+    "connectedPinCount": 166,
+    "unconnectedPinCount": 18,
+    "netCount": 47,
+    "bomItemCount": 16,
+    "bomQuantityTotal": 37
+  }
+}

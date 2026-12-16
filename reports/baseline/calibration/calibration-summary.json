@@ -1,0 +1,22 @@
+{
+  "edaVersion": "4.1.128.eafc08c8",
+  "sourceProjectCommit": "de05b1c",
+  "sourceProjectTreeSha256": "b489a55cf2d2f35e23c9c32d88bdcbdc7d89501d01bc44ca207cd6471ed52bbe",
+  "calibrationCopy": "D:/JLC-ECO-Agent/data/baseline/calibrated/STM32f103c8t6最小系统板",
+  "api": "pcb_Document.importChanges(undefined, true); pcb_Document.save()",
+  "importReturn": true,
+  "saveReturn": true,
+  "before": {
+    "pcbDrcPassed": false,
+    "pcbDrcState": "failed",
+    "pcbDrcViolationCount": 1
+  },
+  "after": {
+    "schematicDrcPassed": false,
+    "schematicWarningCount": 2,
+    "pcbDrcPassed": true,
+    "pcbDrcState": "passed",
+    "pcbDrcViolationCount": 0
+  },
+  "status": "real sync and save succeeded in a copy; source baseline preserved"
+}

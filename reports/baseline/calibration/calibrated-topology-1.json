@@ -1,0 +1,5973 @@
+{
+  "comparison": {
+    "pcbBomDesignatorsNotInNetlist": [],
+    "pcbNetlistDesignatorsNotInBom": [],
+    "pcbOnlyDesignators": [],
+    "schematicBomDesignatorsNotInNetlist": [],
+    "schematicNetlistDesignatorsNotInBom": [],
+    "schematicOnlyDesignators": []
+  },
+  "pcb": {
+    "bom": [
+      {
+        "comment": "100nF",
+        "designators": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C13"
+        ],
+        "footprint": "C0603",
+        "itemNumber": 1,
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "quantity": 5,
+        "supplier": "",
+        "supplierPart": "",
+        "value": "100nF"
+      },
+      {
+        "comment": "22pF",
+        "designators": [
+          "C5",
+          "C6",
+          "C7",
+          "C8"
+        ],
+        "footprint": "C0603",
+        "itemNumber": 2,
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerPart": "CC0603JRNPO9BN220",
+        "quantity": 4,
+        "supplier": "LCSC",
+        "supplierPart": "C105620",
+        "value": "22pF"
+      },
+      {
+        "comment": "10uF",
+        "designators": [
+          "C9",
+          "C10",
+          "C15"
+        ],
+        "footprint": "C0603",
+        "itemNumber": 3,
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerPart": "CL10A106KP8NNNC",
+        "quantity": 3,
+        "supplier": "LCSC",
+        "supplierPart": "C19702",
+        "value": "10uF"
+      },
+      {
+        "comment": "100nF",
+        "designators": [
+          "C11",
+          "C12",
+          "C14"
+        ],
+        "footprint": "C0603",
+        "itemNumber": 4,
+        "manufacturer": "FH(风华)",
+        "manufacturerPart": "0603B104K500NT",
+        "quantity": 3,
+        "supplier": "LCSC",
+        "supplierPart": "C30926",
+        "value": "100nF"
+      },
+      {
+        "comment": "PZ254-1-20-Z-8.5",
+        "designators": [
+          "H3",
+          "H4"
+        ],
+        "footprint": "HDR-TH_20P-P2.54-V-M",
+        "itemNumber": 5,
+        "manufacturer": "HCTL(华灿天禄)",
+        "manufacturerPart": "PZ254-1-20-Z-8.5",
+        "quantity": 2,
+        "supplier": "LCSC",
+        "supplierPart": "C2894943",
+        "value": ""
+      },
+      {
+        "comment": "PZ254V-11-04P",
+        "designators": [
+          "H5"
+        ],
+        "footprint": "HDR-TH_4P-P2.54-V-M",
+        "itemNumber": 6,
+        "manufacturer": "XFCN(兴飞)",
+        "manufacturerPart": "PZ254V-11-04P",
+        "quantity": 1,
+        "supplier": "LCSC",
+        "supplierPart": "C2691448",
+        "value": ""
+      },
+      {
+        "comment": "NCD0805R1",
+        "designators": [
+          "LED1",
+          "LED2"
+        ],
+        "footprint": "LED0805-RD_RED",
+        "itemNumber": 7,
+        "manufacturer": "国星光电",
+        "manufacturerPart": "NCD0805R1",
+        "quantity": 2,
+        "supplier": "LCSC",
+        "supplierPart": "C84256",
+        "value": ""
+      },
+      {
+        "comment": "10K",
+        "designators": [
+          "R1",
+          "R2",
+          "R3",
+          "R5",
+          "R6"
+        ],
+        "footprint": "R0603",
+        "itemNumber": 8,
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "quantity": 5,
+        "supplier": "",
+        "supplierPart": "",
+        "value": "10K"
+      },
+      {
+        "comment": "K2-1808SN-A3SW-01",
+        "designators": [
+          "SW2",
+          "SW3"
+        ],
+        "footprint": "SW-SMD_4P-L4.2-W3.3-P2.15-LS5.1",
+        "itemNumber": 9,
+        "manufacturer": "韩国韩荣",
+        "manufacturerPart": "K2-1808SN-A3SW-01",
+        "quantity": 2,
+        "supplier": "LCSC",
+        "supplierPart": "C2690012",
+        "value": ""
+      },
+      {
+        "comment": "M3螺丝",
+        "designators": [
+          "TP1",
+          "TP2",
+          "TP3",
+          "TP4"
+        ],
+        "footprint": "M3螺丝",
+        "itemNumber": 10,
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "quantity": 4,
+        "supplier": "",
+        "supplierPart": "",
+        "value": ""
+      },
+      {
+        "comment": "STM32F103C8T6",
+        "designators": [
+          "U1"
+        ],
+        "footprint": "LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL",
+        "itemNumber": 11,
+        "manufacturer": "ST(意法半导体)",
+        "manufacturerPart": "STM32F103C8T6",
+        "quantity": 1,
+        "supplier": "LCSC",
+        "supplierPart": "C8734",
+        "value": ""
+      },
+      {
+        "comment": "AMS1117-3.3",
+        "designators": [
+          "U3"
+        ],
+        "footprint": "SOT-223-4_L6.5-W3.5-P2.30-LS7.0-BR",
+        "itemNumber": 12,
+        "manufacturer": "UMW(广东友台半导体)",
+        "manufacturerPart": "AMS1117-3.3",
+        "quantity": 1,
+        "supplier": "LCSC",
+        "supplierPart": "C347222",
+        "value": ""
+      },
+      {
+        "comment": "CH340N",
+        "designators": [
+          "U4"
+        ],
+        "footprint": "SOP-8_L4.9-W3.9-P1.27-LS6.0-BL",
+        "itemNumber": 13,
+        "manufacturer": "WCH(南京沁恒)",
+        "manufacturerPart": "CH340N",
+        "quantity": 1,
+        "supplier": "LCSC",
+        "supplierPart": "C2977777",
+        "value": ""
+      },
+      {
+        "comment": "KH-TYPE-C-16P",
+        "designators": [
+          "USB1"
+        ],
+        "footprint": "USB-C-SMD_KH-TYPE-C-16P",
+        "itemNumber": 14,
+        "manufacturer": "kinghelm(金航标)",
+        "manufacturerPart": "KH-TYPE-C-16P",
+        "quantity": 1,
+        "supplier": "LCSC",
+        "supplierPart": "C709357",
+        "value": ""
+      },
+      {
+        "comment": "8MHz",
+        "designators": [
+          "X2"
+        ],
+        "footprint": "HC-49S_L11.0-W4.7-P4.88",
+        "itemNumber": 15,
+        "manufacturer": "JYJE(晶友嘉)",
+        "manufacturerPart": "S1C80000ZWGAC",
+        "quantity": 1,
+        "supplier": "LCSC",
+        "supplierPart": "C2929685",
+        "value": "8MHz"
+      },
+      {
+        "comment": "32.768kHz",
+        "designators": [
+          "X3"
+        ],
+        "footprint": "OSC-SMD_L3.2-W1.5",
+        "itemNumber": 16,
+        "manufacturer": "YXC(扬兴晶振)",
+        "manufacturerPart": "X321532768KGD2SI",
+        "quantity": 1,
+        "supplier": "LCSC",
+        "supplierPart": "C620155",
+        "value": "32.768kHz"
+      }
+    ],
+    "components": [
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge14",
+        "designator": "C1",
+        "deviceId": "1a43d242323840208680e151b3fb1c91",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "model": "CAP_0603",
+        "pins": [
+          {
+            "name": "",
+            "net": "+3.3V",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "GND",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "",
+        "value": "100nF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge27",
+        "designator": "C10",
+        "deviceId": "b17c8dceda8b4157a7b43c689ae34541",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerPart": "CL10A106KP8NNNC",
+        "model": "CL10A106KP8NNNC",
+        "pins": [
+          {
+            "name": "",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "+3.3V",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "C19702",
+        "value": "10uF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge28",
+        "designator": "C11",
+        "deviceId": "df7c812fa3174552b8e1729a935b2e5d",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "FH(风华)",
+        "manufacturerPart": "0603B104K500NT",
+        "model": "0603B104K500NT",
+        "pins": [
+          {
+            "name": "",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "+5V",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "C30926",
+        "value": "100nF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge29",
+        "designator": "C12",
+        "deviceId": "df7c812fa3174552b8e1729a935b2e5d",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "FH(风华)",
+        "manufacturerPart": "0603B104K500NT",
+        "model": "0603B104K500NT",
+        "pins": [
+          {
+            "name": "",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "+3.3V",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "C30926",
+        "value": "100nF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge32",
+        "designator": "C13",
+        "deviceId": "1a43d242323840208680e151b3fb1c91",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "model": "CAP_0603",
+        "pins": [
+          {
+            "name": "",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "NRST",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "",
+        "value": "100nF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge33",
+        "designator": "C14",
+        "deviceId": "df7c812fa3174552b8e1729a935b2e5d",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "FH(风华)",
+        "manufacturerPart": "0603B104K500NT",
+        "model": "0603B104K500NT",
+        "pins": [
+          {
+            "name": "",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "+3.3V",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "C30926",
+        "value": "100nF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge34",
+        "designator": "C15",
+        "deviceId": "b17c8dceda8b4157a7b43c689ae34541",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerPart": "CL10A106KP8NNNC",
+        "model": "CL10A106KP8NNNC",
+        "pins": [
+          {
+            "name": "",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "+3.3V",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "C19702",
+        "value": "10uF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge15",
+        "designator": "C2",
+        "deviceId": "1a43d242323840208680e151b3fb1c91",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "model": "CAP_0603",
+        "pins": [
+          {
+            "name": "",
+            "net": "+3.3V",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "GND",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "",
+        "value": "100nF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge16",
+        "designator": "C3",
+        "deviceId": "1a43d242323840208680e151b3fb1c91",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "model": "CAP_0603",
+        "pins": [
+          {
+            "name": "",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "+3.3V",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "",
+        "value": "100nF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge17",
+        "designator": "C4",
+        "deviceId": "1a43d242323840208680e151b3fb1c91",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "model": "CAP_0603",
+        "pins": [
+          {
+            "name": "",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "+3.3V",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "",
+        "value": "100nF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge20",
+        "designator": "C5",
+        "deviceId": "1ce52c197eca47e0bb95e69044b3d224",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerPart": "CC0603JRNPO9BN220",
+        "model": "CC0603JRNPO9BN220",
+        "pins": [
+          {
+            "name": "",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "OSC_IN",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "C105620",
+        "value": "22pF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge21",
+        "designator": "C6",
+        "deviceId": "1ce52c197eca47e0bb95e69044b3d224",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerPart": "CC0603JRNPO9BN220",
+        "model": "CC0603JRNPO9BN220",
+        "pins": [
+          {
+            "name": "",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "OSC_OUT",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "C105620",
+        "value": "22pF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge22",
+        "designator": "C7",
+        "deviceId": "1ce52c197eca47e0bb95e69044b3d224",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerPart": "CC0603JRNPO9BN220",
+        "model": "CC0603JRNPO9BN220",
+        "pins": [
+          {
+            "name": "",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "OSC_32_IN_PC14",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "C105620",
+        "value": "22pF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge23",
+        "designator": "C8",
+        "deviceId": "1ce52c197eca47e0bb95e69044b3d224",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerPart": "CC0603JRNPO9BN220",
+        "model": "CC0603JRNPO9BN220",
+        "pins": [
+          {
+            "name": "",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "OSC_32_OUT_PC15",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "C105620",
+        "value": "22pF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge26",
+        "designator": "C9",
+        "deviceId": "b17c8dceda8b4157a7b43c689ae34541",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerPart": "CL10A106KP8NNNC",
+        "model": "CL10A106KP8NNNC",
+        "pins": [
+          {
+            "name": "",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "+5V",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "C19702",
+        "value": "10uF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge18",
+        "designator": "H3",
+        "deviceId": "d63af42f1907425facf457255be3a5e3",
+        "footprint": "HDR-TH_20P-P2.54-V-M",
+        "footprintId": "135215aabd4e45d6af3332a13cfd679f",
+        "manufacturer": "HCTL(华灿天禄)",
+        "manufacturerPart": "PZ254-1-20-Z-8.5",
+        "model": "PZ254-1-20-Z-8.5_C2894943",
+        "pins": [
+          {
+            "name": "",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "GND",
+            "number": "2"
+          },
+          {
+            "name": "",
+            "net": "+3.3V",
+            "number": "3"
+          },
+          {
+            "name": "",
+            "net": "NRST",
+            "number": "4"
+          },
+          {
+            "name": "",
+            "net": "PB11",
+            "number": "5"
+          },
+          {
+            "name": "",
+            "net": "PB10",
+            "number": "6"
+          },
+          {
+            "name": "",
+            "net": "PB1",
+            "number": "7"
+          },
+          {
+            "name": "",
+            "net": "PB0",
+            "number": "8"
+          },
+          {
+            "name": "",
+            "net": "PA7",
+            "number": "9"
+          },
+          {
+            "name": "",
+            "net": "PA6",
+            "number": "10"
+          },
+          {
+            "name": "",
+            "net": "PA5",
+            "number": "11"
+          },
+          {
+            "name": "",
+            "net": "PA4",
+            "number": "12"
+          },
+          {
+            "name": "",
+            "net": "PA3",
+            "number": "13"
+          },
+          {
+            "name": "",
+            "net": "PA2",
+            "number": "14"
+          },
+          {
+            "name": "",
+            "net": "PA1",
+            "number": "15"
+          },
+          {
+            "name": "",
+            "net": "PA0",
+            "number": "16"
+          },
+          {
+            "name": "",
+            "net": "OSC_32_OUT_PC15",
+            "number": "17"
+          },
+          {
+            "name": "",
+            "net": "OSC_32_IN_PC14",
+            "number": "18"
+          },
+          {
+            "name": "",
+            "net": "PC13",
+            "number": "19"
+          },
+          {
+            "name": "",
+            "net": "VBAT",
+            "number": "20"
+          }
+        ],
+        "supplierPart": "C2894943",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge19",
+        "designator": "H4",
+        "deviceId": "d63af42f1907425facf457255be3a5e3",
+        "footprint": "HDR-TH_20P-P2.54-V-M",
+        "footprintId": "135215aabd4e45d6af3332a13cfd679f",
+        "manufacturer": "HCTL(华灿天禄)",
+        "manufacturerPart": "PZ254-1-20-Z-8.5",
+        "model": "PZ254-1-20-Z-8.5_C2894943",
+        "pins": [
+          {
+            "name": "",
+            "net": "+3.3V",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "GND",
+            "number": "2"
+          },
+          {
+            "name": "",
+            "net": "+5V",
+            "number": "3"
+          },
+          {
+            "name": "",
+            "net": "PB9",
+            "number": "4"
+          },
+          {
+            "name": "",
+            "net": "PB8",
+            "number": "5"
+          },
+          {
+            "name": "",
+            "net": "PB7",
+            "number": "6"
+          },
+          {
+            "name": "",
+            "net": "PB6",
+            "number": "7"
+          },
+          {
+            "name": "",
+            "net": "PB5",
+            "number": "8"
+          },
+          {
+            "name": "",
+            "net": "PB4",
+            "number": "9"
+          },
+          {
+            "name": "",
+            "net": "PB3",
+            "number": "10"
+          },
+          {
+            "name": "",
+            "net": "PA15",
+            "number": "11"
+          },
+          {
+            "name": "",
+            "net": "PA12",
+            "number": "12"
+          },
+          {
+            "name": "",
+            "net": "PA11",
+            "number": "13"
+          },
+          {
+            "name": "",
+            "net": "PA10_RX",
+            "number": "14"
+          },
+          {
+            "name": "",
+            "net": "PA9_TX",
+            "number": "15"
+          },
+          {
+            "name": "",
+            "net": "PA8",
+            "number": "16"
+          },
+          {
+            "name": "",
+            "net": "PB15",
+            "number": "17"
+          },
+          {
+            "name": "",
+            "net": "PB14",
+            "number": "18"
+          },
+          {
+            "name": "",
+            "net": "PB13",
+            "number": "19"
+          },
+          {
+            "name": "",
+            "net": "PB12",
+            "number": "20"
+          }
+        ],
+        "supplierPart": "C2894943",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge36",
+        "designator": "H5",
+        "deviceId": "6b0695d54d944812b8ab9c58a96d5b39",
+        "footprint": "HDR-TH_4P-P2.54-V-M",
+        "footprintId": "6c7d04e94f3f49589ad4148b071a74f1",
+        "manufacturer": "XFCN(兴飞)",
+        "manufacturerPart": "PZ254V-11-04P",
+        "model": "PZ254V-11-04P",
+        "pins": [
+          {
+            "name": "",
+            "net": "+3.3V",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "SWDIO",
+            "number": "2"
+          },
+          {
+            "name": "",
+            "net": "SWCLK",
+            "number": "3"
+          },
+          {
+            "name": "",
+            "net": "GND",
+            "number": "4"
+          }
+        ],
+        "supplierPart": "C2691448",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge6",
+        "designator": "LED1",
+        "deviceId": "39c9c5f424134cebbc961d9919d3048a",
+        "footprint": "LED0805-RD_RED",
+        "footprintId": "49d5edb27a7b459da2671ed14e042cf6",
+        "manufacturer": "国星光电",
+        "manufacturerPart": "NCD0805R1",
+        "model": "NCD0805R1",
+        "pins": [
+          {
+            "name": "",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "$1N15005",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "C84256",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge7",
+        "designator": "LED2",
+        "deviceId": "39c9c5f424134cebbc961d9919d3048a",
+        "footprint": "LED0805-RD_RED",
+        "footprintId": "49d5edb27a7b459da2671ed14e042cf6",
+        "manufacturer": "国星光电",
+        "manufacturerPart": "NCD0805R1",
+        "model": "NCD0805R1",
+        "pins": [
+          {
+            "name": "",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "$1N14787",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "C84256",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge24",
+        "designator": "R1",
+        "deviceId": "3705cd535ef340d19fa870ac384e0aa0",
+        "footprint": "R0603",
+        "footprintId": "25a07bedfa9a46bcbfda7d29a673f0ec",
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "model": "Res_0603",
+        "pins": [
+          {
+            "name": "",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "BOOT1",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "",
+        "value": "10K"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge25",
+        "designator": "R2",
+        "deviceId": "3705cd535ef340d19fa870ac384e0aa0",
+        "footprint": "R0603",
+        "footprintId": "25a07bedfa9a46bcbfda7d29a673f0ec",
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "model": "Res_0603",
+        "pins": [
+          {
+            "name": "",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "BOOT0",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "",
+        "value": "10K"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge31",
+        "designator": "R3",
+        "deviceId": "3705cd535ef340d19fa870ac384e0aa0",
+        "footprint": "R0603",
+        "footprintId": "25a07bedfa9a46bcbfda7d29a673f0ec",
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "model": "Res_0603",
+        "pins": [
+          {
+            "name": "",
+            "net": "NRST",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "+3.3V",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "",
+        "value": "10K"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge35",
+        "designator": "R5",
+        "deviceId": "3705cd535ef340d19fa870ac384e0aa0",
+        "footprint": "R0603",
+        "footprintId": "25a07bedfa9a46bcbfda7d29a673f0ec",
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "model": "Res_0603",
+        "pins": [
+          {
+            "name": "",
+            "net": "$1N14787",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "+3.3V",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "",
+        "value": "10K"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge37",
+        "designator": "R6",
+        "deviceId": "3705cd535ef340d19fa870ac384e0aa0",
+        "footprint": "R0603",
+        "footprintId": "25a07bedfa9a46bcbfda7d29a673f0ec",
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "model": "Res_0603",
+        "pins": [
+          {
+            "name": "",
+            "net": "PC13",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "$1N15005",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "",
+        "value": "10K"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge13",
+        "designator": "SW2",
+        "deviceId": "9c3a0023a4764002a20a91f07763c119",
+        "footprint": "SW-SMD_4P-L4.2-W3.3-P2.15-LS5.1",
+        "footprintId": "4ada13dbec834d48ae4e4b0f8016f218",
+        "manufacturer": "韩国韩荣",
+        "manufacturerPart": "K2-1808SN-A3SW-01",
+        "model": "K2-1808SN-A3SW-01",
+        "pins": [
+          {
+            "name": "",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "+3.3V",
+            "number": "2"
+          },
+          {
+            "name": "",
+            "net": "BOOT0",
+            "number": "3"
+          },
+          {
+            "name": "",
+            "net": null,
+            "number": "4"
+          }
+        ],
+        "supplierPart": "C2690012",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge30",
+        "designator": "SW3",
+        "deviceId": "9c3a0023a4764002a20a91f07763c119",
+        "footprint": "SW-SMD_4P-L4.2-W3.3-P2.15-LS5.1",
+        "footprintId": "4ada13dbec834d48ae4e4b0f8016f218",
+        "manufacturer": "韩国韩荣",
+        "manufacturerPart": "K2-1808SN-A3SW-01",
+        "model": "K2-1808SN-A3SW-01",
+        "pins": [
+          {
+            "name": "",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "",
+            "net": null,
+            "number": "3"
+          },
+          {
+            "name": "",
+            "net": "NRST",
+            "number": "4"
+          }
+        ],
+        "supplierPart": "C2690012",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge9",
+        "designator": "TP1",
+        "deviceId": "f0f85287dcc747a4903591e89faff7b9",
+        "footprint": "M3螺丝",
+        "footprintId": "516edd04fb134edbb3a4237977061bb5",
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "model": "M3螺丝",
+        "pins": [
+          {
+            "name": "",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "supplierPart": "",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge10",
+        "designator": "TP2",
+        "deviceId": "f0f85287dcc747a4903591e89faff7b9",
+        "footprint": "M3螺丝",
+        "footprintId": "516edd04fb134edbb3a4237977061bb5",
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "model": "M3螺丝",
+        "pins": [
+          {
+            "name": "",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "supplierPart": "",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge11",
+        "designator": "TP3",
+        "deviceId": "f0f85287dcc747a4903591e89faff7b9",
+        "footprint": "M3螺丝",
+        "footprintId": "516edd04fb134edbb3a4237977061bb5",
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "model": "M3螺丝",
+        "pins": [
+          {
+            "name": "",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "supplierPart": "",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge12",
+        "designator": "TP4",
+        "deviceId": "f0f85287dcc747a4903591e89faff7b9",
+        "footprint": "M3螺丝",
+        "footprintId": "516edd04fb134edbb3a4237977061bb5",
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "model": "M3螺丝",
+        "pins": [
+          {
+            "name": "",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "supplierPart": "",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge1",
+        "designator": "U1",
+        "deviceId": "c110ee25ba0e4a0a9d2fe3ab52c83bcf",
+        "footprint": "LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL",
+        "footprintId": "b54faa56988440b3bc8f4ec657d1dca3",
+        "manufacturer": "ST(意法半导体)",
+        "manufacturerPart": "STM32F103C8T6",
+        "model": "STM32F103C8T6",
+        "pins": [
+          {
+            "name": "",
+            "net": "VBAT",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "PC13",
+            "number": "2"
+          },
+          {
+            "name": "",
+            "net": "OSC_32_IN_PC14",
+            "number": "3"
+          },
+          {
+            "name": "",
+            "net": "OSC_32_OUT_PC15",
+            "number": "4"
+          },
+          {
+            "name": "",
+            "net": "OSC_IN",
+            "number": "5"
+          },
+          {
+            "name": "",
+            "net": "OSC_OUT",
+            "number": "6"
+          },
+          {
+            "name": "",
+            "net": "NRST",
+            "number": "7"
+          },
+          {
+            "name": "",
+            "net": "GND",
+            "number": "8"
+          },
+          {
+            "name": "",
+            "net": "+3.3V",
+            "number": "9"
+          },
+          {
+            "name": "",
+            "net": "PA0",
+            "number": "10"
+          },
+          {
+            "name": "",
+            "net": "PA1",
+            "number": "11"
+          },
+          {
+            "name": "",
+            "net": "PA2",
+            "number": "12"
+          },
+          {
+            "name": "",
+            "net": "PA3",
+            "number": "13"
+          },
+          {
+            "name": "",
+            "net": "PA4",
+            "number": "14"
+          },
+          {
+            "name": "",
+            "net": "PA5",
+            "number": "15"
+          },
+          {
+            "name": "",
+            "net": "PA6",
+            "number": "16"
+          },
+          {
+            "name": "",
+            "net": "PA7",
+            "number": "17"
+          },
+          {
+            "name": "",
+            "net": "PB0",
+            "number": "18"
+          },
+          {
+            "name": "",
+            "net": "PB1",
+            "number": "19"
+          },
+          {
+            "name": "",
+            "net": "BOOT1",
+            "number": "20"
+          },
+          {
+            "name": "",
+            "net": "PB10",
+            "number": "21"
+          },
+          {
+            "name": "",
+            "net": "PB11",
+            "number": "22"
+          },
+          {
+            "name": "",
+            "net": "GND",
+            "number": "23"
+          },
+          {
+            "name": "",
+            "net": "+3.3V",
+            "number": "24"
+          },
+          {
+            "name": "",
+            "net": "PB12",
+            "number": "25"
+          },
+          {
+            "name": "",
+            "net": "PB13",
+            "number": "26"
+          },
+          {
+            "name": "",
+            "net": "PB14",
+            "number": "27"
+          },
+          {
+            "name": "",
+            "net": "PB15",
+            "number": "28"
+          },
+          {
+            "name": "",
+            "net": "PA8",
+            "number": "29"
+          },
+          {
+            "name": "",
+            "net": "PA9_TX",
+            "number": "30"
+          },
+          {
+            "name": "",
+            "net": "PA10_RX",
+            "number": "31"
+          },
+          {
+            "name": "",
+            "net": "PA11",
+            "number": "32"
+          },
+          {
+            "name": "",
+            "net": "PA12",
+            "number": "33"
+          },
+          {
+            "name": "",
+            "net": "SWDIO",
+            "number": "34"
+          },
+          {
+            "name": "",
+            "net": "GND",
+            "number": "35"
+          },
+          {
+            "name": "",
+            "net": "+3.3V",
+            "number": "36"
+          },
+          {
+            "name": "",
+            "net": "SWCLK",
+            "number": "37"
+          },
+          {
+            "name": "",
+            "net": "PA15",
+            "number": "38"
+          },
+          {
+            "name": "",
+            "net": "PB3",
+            "number": "39"
+          },
+          {
+            "name": "",
+            "net": "PB4",
+            "number": "40"
+          },
+          {
+            "name": "",
+            "net": "PB5",
+            "number": "41"
+          },
+          {
+            "name": "",
+            "net": "PB6",
+            "number": "42"
+          },
+          {
+            "name": "",
+            "net": "PB7",
+            "number": "43"
+          },
+          {
+            "name": "",
+            "net": "BOOT0",
+            "number": "44"
+          },
+          {
+            "name": "",
+            "net": "PB8",
+            "number": "45"
+          },
+          {
+            "name": "",
+            "net": "PB9",
+            "number": "46"
+          },
+          {
+            "name": "",
+            "net": "GND",
+            "number": "47"
+          },
+          {
+            "name": "",
+            "net": "+3.3V",
+            "number": "48"
+          }
+        ],
+        "supplierPart": "C8734",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge2",
+        "designator": "U3",
+        "deviceId": "484ac4cd7c3d4b6bad2997618af15fbb",
+        "footprint": "SOT-223-4_L6.5-W3.5-P2.30-LS7.0-BR",
+        "footprintId": "4db23c4a9e8c47819c0c56446302bb94",
+        "manufacturer": "UMW(广东友台半导体)",
+        "manufacturerPart": "AMS1117-3.3",
+        "model": "AMS1117-3.3_C347222",
+        "pins": [
+          {
+            "name": "",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "",
+            "net": "+5V",
+            "number": "3"
+          },
+          {
+            "name": "",
+            "net": "+3.3V",
+            "number": "4"
+          }
+        ],
+        "supplierPart": "C347222",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge8",
+        "designator": "U4",
+        "deviceId": "7e7ba2a724f54561a745626dc0e3827e",
+        "footprint": "SOP-8_L4.9-W3.9-P1.27-LS6.0-BL",
+        "footprintId": "d3c9c23ea3bb4b2ba68c3965cf282b8b",
+        "manufacturer": "WCH(南京沁恒)",
+        "manufacturerPart": "CH340N",
+        "model": "CH340N",
+        "pins": [
+          {
+            "name": "",
+            "net": "UD+",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "UD-",
+            "number": "2"
+          },
+          {
+            "name": "",
+            "net": "GND",
+            "number": "3"
+          },
+          {
+            "name": "",
+            "net": null,
+            "number": "4"
+          },
+          {
+            "name": "",
+            "net": "+3.3V",
+            "number": "5"
+          },
+          {
+            "name": "",
+            "net": "PA10_RX",
+            "number": "6"
+          },
+          {
+            "name": "",
+            "net": "PA9_TX",
+            "number": "7"
+          },
+          {
+            "name": "",
+            "net": "+3.3V",
+            "number": "8"
+          }
+        ],
+        "supplierPart": "C2977777",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge5",
+        "designator": "USB1",
+        "deviceId": "2a776ef3969f4354a3433c86cdc1e1b0",
+        "footprint": "USB-C-SMD_KH-TYPE-C-16P",
+        "footprintId": "1920b0263f804ed9a32cd422effb755a",
+        "manufacturer": "kinghelm(金航标)",
+        "manufacturerPart": "KH-TYPE-C-16P",
+        "model": "KH-TYPE-C-16P",
+        "pins": [
+          {
+            "name": "",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "",
+            "net": null,
+            "number": "3"
+          },
+          {
+            "name": "",
+            "net": null,
+            "number": "4"
+          },
+          {
+            "name": "",
+            "net": "GND",
+            "number": "A1"
+          },
+          {
+            "name": "",
+            "net": "GND",
+            "number": "A12"
+          },
+          {
+            "name": "",
+            "net": "+5V",
+            "number": "A4"
+          },
+          {
+            "name": "",
+            "net": null,
+            "number": "A5"
+          },
+          {
+            "name": "",
+            "net": "UD+",
+            "number": "A6"
+          },
+          {
+            "name": "",
+            "net": "UD-",
+            "number": "A7"
+          },
+          {
+            "name": "",
+            "net": null,
+            "number": "A8"
+          },
+          {
+            "name": "",
+            "net": "+5V",
+            "number": "A9"
+          },
+          {
+            "name": "",
+            "net": "GND",
+            "number": "B1"
+          },
+          {
+            "name": "",
+            "net": "GND",
+            "number": "B12"
+          },
+          {
+            "name": "",
+            "net": "+5V",
+            "number": "B4"
+          },
+          {
+            "name": "",
+            "net": null,
+            "number": "B5"
+          },
+          {
+            "name": "",
+            "net": "UD+",
+            "number": "B6"
+          },
+          {
+            "name": "",
+            "net": "UD-",
+            "number": "B7"
+          },
+          {
+            "name": "",
+            "net": null,
+            "number": "B8"
+          },
+          {
+            "name": "",
+            "net": "+5V",
+            "number": "B9"
+          }
+        ],
+        "supplierPart": "C709357",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge3",
+        "designator": "X2",
+        "deviceId": "bf8266c6e79d4bd48f204075127446e1",
+        "footprint": "HC-49S_L11.0-W4.7-P4.88",
+        "footprintId": "54ea44cd479046ceaf3471cee85abf49",
+        "manufacturer": "JYJE(晶友嘉)",
+        "manufacturerPart": "S1C80000ZWGAC",
+        "model": "S1C80000ZWGAC",
+        "pins": [
+          {
+            "name": "",
+            "net": "OSC_OUT",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "OSC_IN",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "C2929685",
+        "value": "8MHz"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge4",
+        "designator": "X3",
+        "deviceId": "8e9534f7c30a4d8ebb1fac98863ac875",
+        "footprint": "OSC-SMD_L3.2-W1.5",
+        "footprintId": "a85091082b1e435ba0401a3594d385cf",
+        "manufacturer": "YXC(扬兴晶振)",
+        "manufacturerPart": "X321532768KGD2SI",
+        "model": "X321532768KGD2SI",
+        "pins": [
+          {
+            "name": "",
+            "net": "OSC_32_OUT_PC15",
+            "number": "1"
+          },
+          {
+            "name": "",
+            "net": "OSC_32_IN_PC14",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "C620155",
+        "value": "32.768kHz"
+      }
+    ],
+    "nets": [
+      {
+        "name": "$1N14787",
+        "pins": [
+          {
+            "componentId": "gge7",
+            "designator": "LED2",
+            "pinName": "",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge35",
+            "designator": "R5",
+            "pinName": "",
+            "pinNumber": "1"
+          }
+        ]
+      },
+      {
+        "name": "$1N15005",
+        "pins": [
+          {
+            "componentId": "gge6",
+            "designator": "LED1",
+            "pinName": "",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge37",
+            "designator": "R6",
+            "pinName": "",
+            "pinNumber": "2"
+          }
+        ]
+      },
+      {
+        "name": "+3.3V",
+        "pins": [
+          {
+            "componentId": "gge14",
+            "designator": "C1",
+            "pinName": "",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge27",
+            "designator": "C10",
+            "pinName": "",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge29",
+            "designator": "C12",
+            "pinName": "",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge33",
+            "designator": "C14",
+            "pinName": "",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge34",
+            "designator": "C15",
+            "pinName": "",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge15",
+            "designator": "C2",
+            "pinName": "",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge16",
+            "designator": "C3",
+            "pinName": "",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge17",
+            "designator": "C4",
+            "pinName": "",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "",
+            "pinNumber": "3"
+          },
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge36",
+            "designator": "H5",
+            "pinName": "",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge31",
+            "designator": "R3",
+            "pinName": "",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge35",
+            "designator": "R5",
+            "pinName": "",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge13",
+            "designator": "SW2",
+            "pinName": "",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "9"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "24"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "36"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "48"
+          },
+          {
+            "componentId": "gge2",
+            "designator": "U3",
+            "pinName": "",
+            "pinNumber": "4"
+          },
+          {
+            "componentId": "gge8",
+            "designator": "U4",
+            "pinName": "",
+            "pinNumber": "5"
+          },
+          {
+            "componentId": "gge8",
+            "designator": "U4",
+            "pinName": "",
+            "pinNumber": "8"
+          }
+        ]
+      },
+      {
+        "name": "+5V",
+        "pins": [
+          {
+            "componentId": "gge28",
+            "designator": "C11",
+            "pinName": "",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge26",
+            "designator": "C9",
+            "pinName": "",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "",
+            "pinNumber": "3"
+          },
+          {
+            "componentId": "gge2",
+            "designator": "U3",
+            "pinName": "",
+            "pinNumber": "3"
+          },
+          {
+            "componentId": "gge5",
+            "designator": "USB1",
+            "pinName": "",
+            "pinNumber": "A4"
+          },
+          {
+            "componentId": "gge5",
+            "designator": "USB1",
+            "pinName": "",
+            "pinNumber": "A9"
+          },
+          {
+            "componentId": "gge5",
+            "designator": "USB1",
+            "pinName": "",
+            "pinNumber": "B4"
+          },
+          {
+            "componentId": "gge5",
+            "designator": "USB1",
+            "pinName": "",
+            "pinNumber": "B9"
+          }
+        ]
+      },
+      {
+        "name": "BOOT0",
+        "pins": [
+          {
+            "componentId": "gge25",
+            "designator": "R2",
+            "pinName": "",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge13",
+            "designator": "SW2",
+            "pinName": "",
+            "pinNumber": "3"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "44"
+          }
+        ]
+      },
+      {
+        "name": "BOOT1",
+        "pins": [
+          {
+            "componentId": "gge24",
+            "designator": "R1",
+            "pinName": "",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "20"
+          }
+        ]
+      },
+      {
+        "name": "GND",
+        "pins": [
+          {
+            "componentId": "gge14",
+            "designator": "C1",
+            "pinName": "",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge27",
+            "designator": "C10",
+            "pinName": "",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge28",
+            "designator": "C11",
+            "pinName": "",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge29",
+            "designator": "C12",
+            "pinName": "",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge32",
+            "designator": "C13",
+            "pinName": "",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge33",
+            "designator": "C14",
+            "pinName": "",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge34",
+            "designator": "C15",
+            "pinName": "",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge15",
+            "designator": "C2",
+            "pinName": "",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge16",
+            "designator": "C3",
+            "pinName": "",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge17",
+            "designator": "C4",
+            "pinName": "",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge20",
+            "designator": "C5",
+            "pinName": "",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge21",
+            "designator": "C6",
+            "pinName": "",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge22",
+            "designator": "C7",
+            "pinName": "",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge23",
+            "designator": "C8",
+            "pinName": "",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge26",
+            "designator": "C9",
+            "pinName": "",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge36",
+            "designator": "H5",
+            "pinName": "",
+            "pinNumber": "4"
+          },
+          {
+            "componentId": "gge6",
+            "designator": "LED1",
+            "pinName": "",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge7",
+            "designator": "LED2",
+            "pinName": "",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge24",
+            "designator": "R1",
+            "pinName": "",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge25",
+            "designator": "R2",
+            "pinName": "",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge30",
+            "designator": "SW3",
+            "pinName": "",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "8"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "23"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "35"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "47"
+          },
+          {
+            "componentId": "gge2",
+            "designator": "U3",
+            "pinName": "",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge8",
+            "designator": "U4",
+            "pinName": "",
+            "pinNumber": "3"
+          },
+          {
+            "componentId": "gge5",
+            "designator": "USB1",
+            "pinName": "",
+            "pinNumber": "A1"
+          },
+          {
+            "componentId": "gge5",
+            "designator": "USB1",
+            "pinName": "",
+            "pinNumber": "A12"
+          },
+          {
+            "componentId": "gge5",
+            "designator": "USB1",
+            "pinName": "",
+            "pinNumber": "B1"
+          },
+          {
+            "componentId": "gge5",
+            "designator": "USB1",
+            "pinName": "",
+            "pinNumber": "B12"
+          }
+        ]
+      },
+      {
+        "name": "NRST",
+        "pins": [
+          {
+            "componentId": "gge32",
+            "designator": "C13",
+            "pinName": "",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "",
+            "pinNumber": "4"
+          },
+          {
+            "componentId": "gge31",
+            "designator": "R3",
+            "pinName": "",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge30",
+            "designator": "SW3",
+            "pinName": "",
+            "pinNumber": "4"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "7"
+          }
+        ]
+      },
+      {
+        "name": "OSC_32_IN_PC14",
+        "pins": [
+          {
+            "componentId": "gge22",
+            "designator": "C7",
+            "pinName": "",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "",
+            "pinNumber": "18"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "3"
+          },
+          {
+            "componentId": "gge4",
+            "designator": "X3",
+            "pinName": "",
+            "pinNumber": "2"
+          }
+        ]
+      },
+      {
+        "name": "OSC_32_OUT_PC15",
+        "pins": [
+          {
+            "componentId": "gge23",
+            "designator": "C8",
+            "pinName": "",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "",
+            "pinNumber": "17"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "4"
+          },
+          {
+            "componentId": "gge4",
+            "designator": "X3",
+            "pinName": "",
+            "pinNumber": "1"
+          }
+        ]
+      },
+      {
+        "name": "OSC_IN",
+        "pins": [
+          {
+            "componentId": "gge20",
+            "designator": "C5",
+            "pinName": "",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "5"
+          },
+          {
+            "componentId": "gge3",
+            "designator": "X2",
+            "pinName": "",
+            "pinNumber": "2"
+          }
+        ]
+      },
+      {
+        "name": "OSC_OUT",
+        "pins": [
+          {
+            "componentId": "gge21",
+            "designator": "C6",
+            "pinName": "",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "6"
+          },
+          {
+            "componentId": "gge3",
+            "designator": "X2",
+            "pinName": "",
+            "pinNumber": "1"
+          }
+        ]
+      },
+      {
+        "name": "PA0",
+        "pins": [
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "",
+            "pinNumber": "16"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "10"
+          }
+        ]
+      },
+      {
+        "name": "PA1",
+        "pins": [
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "",
+            "pinNumber": "15"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "11"
+          }
+        ]
+      },
+      {
+        "name": "PA10_RX",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "",
+            "pinNumber": "14"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "31"
+          },
+          {
+            "componentId": "gge8",
+            "designator": "U4",
+            "pinName": "",
+            "pinNumber": "6"
+          }
+        ]
+      },
+      {
+        "name": "PA11",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "",
+            "pinNumber": "13"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "32"
+          }
+        ]
+      },
+      {
+        "name": "PA12",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "",
+            "pinNumber": "12"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "33"
+          }
+        ]
+      },
+      {
+        "name": "PA15",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "",
+            "pinNumber": "11"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "38"
+          }
+        ]
+      },
+      {
+        "name": "PA2",
+        "pins": [
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "",
+            "pinNumber": "14"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "12"
+          }
+        ]
+      },
+      {
+        "name": "PA3",
+        "pins": [
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "",
+            "pinNumber": "13"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "13"
+          }
+        ]
+      },
+      {
+        "name": "PA4",
+        "pins": [
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "",
+            "pinNumber": "12"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "14"
+          }
+        ]
+      },
+      {
+        "name": "PA5",
+        "pins": [
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "",
+            "pinNumber": "11"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "15"
+          }
+        ]
+      },
+      {
+        "name": "PA6",
+        "pins": [
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "",
+            "pinNumber": "10"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "16"
+          }
+        ]
+      },
+      {
+        "name": "PA7",
+        "pins": [
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "",
+            "pinNumber": "9"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "17"
+          }
+        ]
+      },
+      {
+        "name": "PA8",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "",
+            "pinNumber": "16"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "29"
+          }
+        ]
+      },
+      {
+        "name": "PA9_TX",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "",
+            "pinNumber": "15"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "30"
+          },
+          {
+            "componentId": "gge8",
+            "designator": "U4",
+            "pinName": "",
+            "pinNumber": "7"
+          }
+        ]
+      },
+      {
+        "name": "PB0",
+        "pins": [
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "",
+            "pinNumber": "8"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "18"
+          }
+        ]
+      },
+      {
+        "name": "PB1",
+        "pins": [
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "",
+            "pinNumber": "7"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "19"
+          }
+        ]
+      },
+      {
+        "name": "PB10",
+        "pins": [
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "",
+            "pinNumber": "6"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "21"
+          }
+        ]
+      },
+      {
+        "name": "PB11",
+        "pins": [
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "",
+            "pinNumber": "5"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "22"
+          }
+        ]
+      },
+      {
+        "name": "PB12",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "",
+            "pinNumber": "20"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "25"
+          }
+        ]
+      },
+      {
+        "name": "PB13",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "",
+            "pinNumber": "19"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "26"
+          }
+        ]
+      },
+      {
+        "name": "PB14",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "",
+            "pinNumber": "18"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "27"
+          }
+        ]
+      },
+      {
+        "name": "PB15",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "",
+            "pinNumber": "17"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "28"
+          }
+        ]
+      },
+      {
+        "name": "PB3",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "",
+            "pinNumber": "10"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "39"
+          }
+        ]
+      },
+      {
+        "name": "PB4",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "",
+            "pinNumber": "9"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "40"
+          }
+        ]
+      },
+      {
+        "name": "PB5",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "",
+            "pinNumber": "8"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "41"
+          }
+        ]
+      },
+      {
+        "name": "PB6",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "",
+            "pinNumber": "7"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "42"
+          }
+        ]
+      },
+      {
+        "name": "PB7",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "",
+            "pinNumber": "6"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "43"
+          }
+        ]
+      },
+      {
+        "name": "PB8",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "",
+            "pinNumber": "5"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "45"
+          }
+        ]
+      },
+      {
+        "name": "PB9",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "",
+            "pinNumber": "4"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "46"
+          }
+        ]
+      },
+      {
+        "name": "PC13",
+        "pins": [
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "",
+            "pinNumber": "19"
+          },
+          {
+            "componentId": "gge37",
+            "designator": "R6",
+            "pinName": "",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "2"
+          }
+        ]
+      },
+      {
+        "name": "SWCLK",
+        "pins": [
+          {
+            "componentId": "gge36",
+            "designator": "H5",
+            "pinName": "",
+            "pinNumber": "3"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "37"
+          }
+        ]
+      },
+      {
+        "name": "SWDIO",
+        "pins": [
+          {
+            "componentId": "gge36",
+            "designator": "H5",
+            "pinName": "",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "34"
+          }
+        ]
+      },
+      {
+        "name": "UD+",
+        "pins": [
+          {
+            "componentId": "gge8",
+            "designator": "U4",
+            "pinName": "",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge5",
+            "designator": "USB1",
+            "pinName": "",
+            "pinNumber": "A6"
+          },
+          {
+            "componentId": "gge5",
+            "designator": "USB1",
+            "pinName": "",
+            "pinNumber": "B6"
+          }
+        ]
+      },
+      {
+        "name": "UD-",
+        "pins": [
+          {
+            "componentId": "gge8",
+            "designator": "U4",
+            "pinName": "",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge5",
+            "designator": "USB1",
+            "pinName": "",
+            "pinNumber": "A7"
+          },
+          {
+            "componentId": "gge5",
+            "designator": "USB1",
+            "pinName": "",
+            "pinNumber": "B7"
+          }
+        ]
+      },
+      {
+        "name": "VBAT",
+        "pins": [
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "",
+            "pinNumber": "20"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "",
+            "pinNumber": "1"
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "bomItemCount": 16,
+      "bomQuantityTotal": 37,
+      "componentCount": 37,
+      "connectedPinCount": 166,
+      "netCount": 47,
+      "pinCount": 184,
+      "unconnectedPinCount": 18
+    }
+  },
+  "schemaVersion": "1.0.0",
+  "schematic": {
+    "bom": [
+      {
+        "comment": "100nF",
+        "designators": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C13"
+        ],
+        "footprint": "C0603",
+        "itemNumber": 1,
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "quantity": 5,
+        "supplier": "",
+        "supplierPart": "",
+        "value": "100nF"
+      },
+      {
+        "comment": "22pF",
+        "designators": [
+          "C5",
+          "C6",
+          "C7",
+          "C8"
+        ],
+        "footprint": "C0603",
+        "itemNumber": 2,
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerPart": "CC0603JRNPO9BN220",
+        "quantity": 4,
+        "supplier": "LCSC",
+        "supplierPart": "C105620",
+        "value": "22pF"
+      },
+      {
+        "comment": "10uF",
+        "designators": [
+          "C9",
+          "C10",
+          "C15"
+        ],
+        "footprint": "C0603",
+        "itemNumber": 3,
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerPart": "CL10A106KP8NNNC",
+        "quantity": 3,
+        "supplier": "LCSC",
+        "supplierPart": "C19702",
+        "value": "10uF"
+      },
+      {
+        "comment": "100nF",
+        "designators": [
+          "C11",
+          "C12",
+          "C14"
+        ],
+        "footprint": "C0603",
+        "itemNumber": 4,
+        "manufacturer": "FH(风华)",
+        "manufacturerPart": "0603B104K500NT",
+        "quantity": 3,
+        "supplier": "LCSC",
+        "supplierPart": "C30926",
+        "value": "100nF"
+      },
+      {
+        "comment": "PZ254-1-20-Z-8.5",
+        "designators": [
+          "H3",
+          "H4"
+        ],
+        "footprint": "HDR-TH_20P-P2.54-V-M",
+        "itemNumber": 5,
+        "manufacturer": "HCTL(华灿天禄)",
+        "manufacturerPart": "PZ254-1-20-Z-8.5",
+        "quantity": 2,
+        "supplier": "LCSC",
+        "supplierPart": "C2894943",
+        "value": ""
+      },
+      {
+        "comment": "PZ254V-11-04P",
+        "designators": [
+          "H5"
+        ],
+        "footprint": "HDR-TH_4P-P2.54-V-M",
+        "itemNumber": 6,
+        "manufacturer": "XFCN(兴飞)",
+        "manufacturerPart": "PZ254V-11-04P",
+        "quantity": 1,
+        "supplier": "LCSC",
+        "supplierPart": "C2691448",
+        "value": ""
+      },
+      {
+        "comment": "NCD0805R1",
+        "designators": [
+          "LED1",
+          "LED2"
+        ],
+        "footprint": "LED0805-RD_RED",
+        "itemNumber": 7,
+        "manufacturer": "国星光电",
+        "manufacturerPart": "NCD0805R1",
+        "quantity": 2,
+        "supplier": "LCSC",
+        "supplierPart": "C84256",
+        "value": ""
+      },
+      {
+        "comment": "10K",
+        "designators": [
+          "R1",
+          "R2",
+          "R3",
+          "R5",
+          "R6"
+        ],
+        "footprint": "R0603",
+        "itemNumber": 8,
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "quantity": 5,
+        "supplier": "",
+        "supplierPart": "",
+        "value": "10K"
+      },
+      {
+        "comment": "K2-1808SN-A3SW-01",
+        "designators": [
+          "SW2",
+          "SW3"
+        ],
+        "footprint": "SW-SMD_4P-L4.2-W3.3-P2.15-LS5.1",
+        "itemNumber": 9,
+        "manufacturer": "韩国韩荣",
+        "manufacturerPart": "K2-1808SN-A3SW-01",
+        "quantity": 2,
+        "supplier": "LCSC",
+        "supplierPart": "C2690012",
+        "value": ""
+      },
+      {
+        "comment": "M3螺丝",
+        "designators": [
+          "TP1",
+          "TP2",
+          "TP3",
+          "TP4"
+        ],
+        "footprint": "M3螺丝",
+        "itemNumber": 10,
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "quantity": 4,
+        "supplier": "",
+        "supplierPart": "",
+        "value": ""
+      },
+      {
+        "comment": "STM32F103C8T6",
+        "designators": [
+          "U1"
+        ],
+        "footprint": "LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL",
+        "itemNumber": 11,
+        "manufacturer": "ST(意法半导体)",
+        "manufacturerPart": "STM32F103C8T6",
+        "quantity": 1,
+        "supplier": "LCSC",
+        "supplierPart": "C8734",
+        "value": ""
+      },
+      {
+        "comment": "AMS1117-3.3",
+        "designators": [
+          "U3"
+        ],
+        "footprint": "SOT-223-4_L6.5-W3.5-P2.30-LS7.0-BR",
+        "itemNumber": 12,
+        "manufacturer": "UMW(广东友台半导体)",
+        "manufacturerPart": "AMS1117-3.3",
+        "quantity": 1,
+        "supplier": "LCSC",
+        "supplierPart": "C347222",
+        "value": ""
+      },
+      {
+        "comment": "CH340N",
+        "designators": [
+          "U4"
+        ],
+        "footprint": "SOP-8_L4.9-W3.9-P1.27-LS6.0-BL",
+        "itemNumber": 13,
+        "manufacturer": "WCH(南京沁恒)",
+        "manufacturerPart": "CH340N",
+        "quantity": 1,
+        "supplier": "LCSC",
+        "supplierPart": "C2977777",
+        "value": ""
+      },
+      {
+        "comment": "KH-TYPE-C-16P",
+        "designators": [
+          "USB1"
+        ],
+        "footprint": "USB-C-SMD_KH-TYPE-C-16P",
+        "itemNumber": 14,
+        "manufacturer": "kinghelm(金航标)",
+        "manufacturerPart": "KH-TYPE-C-16P",
+        "quantity": 1,
+        "supplier": "LCSC",
+        "supplierPart": "C709357",
+        "value": ""
+      },
+      {
+        "comment": "8MHz",
+        "designators": [
+          "X2"
+        ],
+        "footprint": "HC-49S_L11.0-W4.7-P4.88",
+        "itemNumber": 15,
+        "manufacturer": "JYJE(晶友嘉)",
+        "manufacturerPart": "S1C80000ZWGAC",
+        "quantity": 1,
+        "supplier": "LCSC",
+        "supplierPart": "C2929685",
+        "value": "8MHz"
+      },
+      {
+        "comment": "32.768kHz",
+        "designators": [
+          "X3"
+        ],
+        "footprint": "OSC-SMD_L3.2-W1.5",
+        "itemNumber": 16,
+        "manufacturer": "YXC(扬兴晶振)",
+        "manufacturerPart": "X321532768KGD2SI",
+        "quantity": 1,
+        "supplier": "LCSC",
+        "supplierPart": "C620155",
+        "value": "32.768kHz"
+      }
+    ],
+    "components": [
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge14",
+        "designator": "C1",
+        "deviceId": "1a43d242323840208680e151b3fb1c91",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "model": "CAP_0603",
+        "pins": [
+          {
+            "name": "1",
+            "net": "+3.3V",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "GND",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "",
+        "value": "100nF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge27",
+        "designator": "C10",
+        "deviceId": "b17c8dceda8b4157a7b43c689ae34541",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerPart": "CL10A106KP8NNNC",
+        "model": "CL10A106KP8NNNC",
+        "pins": [
+          {
+            "name": "1",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "+3.3V",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "C19702",
+        "value": "10uF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge28",
+        "designator": "C11",
+        "deviceId": "df7c812fa3174552b8e1729a935b2e5d",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "FH(风华)",
+        "manufacturerPart": "0603B104K500NT",
+        "model": "0603B104K500NT",
+        "pins": [
+          {
+            "name": "1",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "+5V",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "C30926",
+        "value": "100nF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge29",
+        "designator": "C12",
+        "deviceId": "df7c812fa3174552b8e1729a935b2e5d",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "FH(风华)",
+        "manufacturerPart": "0603B104K500NT",
+        "model": "0603B104K500NT",
+        "pins": [
+          {
+            "name": "1",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "+3.3V",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "C30926",
+        "value": "100nF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge32",
+        "designator": "C13",
+        "deviceId": "1a43d242323840208680e151b3fb1c91",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "model": "CAP_0603",
+        "pins": [
+          {
+            "name": "1",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "NRST",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "",
+        "value": "100nF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge33",
+        "designator": "C14",
+        "deviceId": "df7c812fa3174552b8e1729a935b2e5d",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "FH(风华)",
+        "manufacturerPart": "0603B104K500NT",
+        "model": "0603B104K500NT",
+        "pins": [
+          {
+            "name": "1",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "+3.3V",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "C30926",
+        "value": "100nF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge34",
+        "designator": "C15",
+        "deviceId": "b17c8dceda8b4157a7b43c689ae34541",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerPart": "CL10A106KP8NNNC",
+        "model": "CL10A106KP8NNNC",
+        "pins": [
+          {
+            "name": "1",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "+3.3V",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "C19702",
+        "value": "10uF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge15",
+        "designator": "C2",
+        "deviceId": "1a43d242323840208680e151b3fb1c91",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "model": "CAP_0603",
+        "pins": [
+          {
+            "name": "1",
+            "net": "+3.3V",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "GND",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "",
+        "value": "100nF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge16",
+        "designator": "C3",
+        "deviceId": "1a43d242323840208680e151b3fb1c91",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "model": "CAP_0603",
+        "pins": [
+          {
+            "name": "1",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "+3.3V",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "",
+        "value": "100nF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge17",
+        "designator": "C4",
+        "deviceId": "1a43d242323840208680e151b3fb1c91",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "model": "CAP_0603",
+        "pins": [
+          {
+            "name": "1",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "+3.3V",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "",
+        "value": "100nF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge20",
+        "designator": "C5",
+        "deviceId": "1ce52c197eca47e0bb95e69044b3d224",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerPart": "CC0603JRNPO9BN220",
+        "model": "CC0603JRNPO9BN220",
+        "pins": [
+          {
+            "name": "1",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "OSC_IN",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "C105620",
+        "value": "22pF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge21",
+        "designator": "C6",
+        "deviceId": "1ce52c197eca47e0bb95e69044b3d224",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerPart": "CC0603JRNPO9BN220",
+        "model": "CC0603JRNPO9BN220",
+        "pins": [
+          {
+            "name": "1",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "OSC_OUT",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "C105620",
+        "value": "22pF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge22",
+        "designator": "C7",
+        "deviceId": "1ce52c197eca47e0bb95e69044b3d224",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerPart": "CC0603JRNPO9BN220",
+        "model": "CC0603JRNPO9BN220",
+        "pins": [
+          {
+            "name": "1",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "OSC_32_IN_PC14",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "C105620",
+        "value": "22pF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge23",
+        "designator": "C8",
+        "deviceId": "1ce52c197eca47e0bb95e69044b3d224",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerPart": "CC0603JRNPO9BN220",
+        "model": "CC0603JRNPO9BN220",
+        "pins": [
+          {
+            "name": "1",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "OSC_32_OUT_PC15",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "C105620",
+        "value": "22pF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge26",
+        "designator": "C9",
+        "deviceId": "b17c8dceda8b4157a7b43c689ae34541",
+        "footprint": "C0603",
+        "footprintId": "668161a7abd1498b91717398f5891bdc",
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerPart": "CL10A106KP8NNNC",
+        "model": "CL10A106KP8NNNC",
+        "pins": [
+          {
+            "name": "1",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "+5V",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "C19702",
+        "value": "10uF"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge18",
+        "designator": "H3",
+        "deviceId": "d63af42f1907425facf457255be3a5e3",
+        "footprint": "HDR-TH_20P-P2.54-V-M",
+        "footprintId": "135215aabd4e45d6af3332a13cfd679f",
+        "manufacturer": "HCTL(华灿天禄)",
+        "manufacturerPart": "PZ254-1-20-Z-8.5",
+        "model": "PZ254-1-20-Z-8.5_C2894943",
+        "pins": [
+          {
+            "name": "1",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "GND",
+            "number": "2"
+          },
+          {
+            "name": "3",
+            "net": "+3.3V",
+            "number": "3"
+          },
+          {
+            "name": "4",
+            "net": "NRST",
+            "number": "4"
+          },
+          {
+            "name": "5",
+            "net": "PB11",
+            "number": "5"
+          },
+          {
+            "name": "6",
+            "net": "PB10",
+            "number": "6"
+          },
+          {
+            "name": "7",
+            "net": "PB1",
+            "number": "7"
+          },
+          {
+            "name": "8",
+            "net": "PB0",
+            "number": "8"
+          },
+          {
+            "name": "9",
+            "net": "PA7",
+            "number": "9"
+          },
+          {
+            "name": "10",
+            "net": "PA6",
+            "number": "10"
+          },
+          {
+            "name": "11",
+            "net": "PA5",
+            "number": "11"
+          },
+          {
+            "name": "12",
+            "net": "PA4",
+            "number": "12"
+          },
+          {
+            "name": "13",
+            "net": "PA3",
+            "number": "13"
+          },
+          {
+            "name": "14",
+            "net": "PA2",
+            "number": "14"
+          },
+          {
+            "name": "15",
+            "net": "PA1",
+            "number": "15"
+          },
+          {
+            "name": "16",
+            "net": "PA0",
+            "number": "16"
+          },
+          {
+            "name": "17",
+            "net": "OSC_32_OUT_PC15",
+            "number": "17"
+          },
+          {
+            "name": "18",
+            "net": "OSC_32_IN_PC14",
+            "number": "18"
+          },
+          {
+            "name": "19",
+            "net": "PC13",
+            "number": "19"
+          },
+          {
+            "name": "20",
+            "net": "VBAT",
+            "number": "20"
+          }
+        ],
+        "supplierPart": "C2894943",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge19",
+        "designator": "H4",
+        "deviceId": "d63af42f1907425facf457255be3a5e3",
+        "footprint": "HDR-TH_20P-P2.54-V-M",
+        "footprintId": "135215aabd4e45d6af3332a13cfd679f",
+        "manufacturer": "HCTL(华灿天禄)",
+        "manufacturerPart": "PZ254-1-20-Z-8.5",
+        "model": "PZ254-1-20-Z-8.5_C2894943",
+        "pins": [
+          {
+            "name": "1",
+            "net": "+3.3V",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "GND",
+            "number": "2"
+          },
+          {
+            "name": "3",
+            "net": "+5V",
+            "number": "3"
+          },
+          {
+            "name": "4",
+            "net": "PB9",
+            "number": "4"
+          },
+          {
+            "name": "5",
+            "net": "PB8",
+            "number": "5"
+          },
+          {
+            "name": "6",
+            "net": "PB7",
+            "number": "6"
+          },
+          {
+            "name": "7",
+            "net": "PB6",
+            "number": "7"
+          },
+          {
+            "name": "8",
+            "net": "PB5",
+            "number": "8"
+          },
+          {
+            "name": "9",
+            "net": "PB4",
+            "number": "9"
+          },
+          {
+            "name": "10",
+            "net": "PB3",
+            "number": "10"
+          },
+          {
+            "name": "11",
+            "net": "PA15",
+            "number": "11"
+          },
+          {
+            "name": "12",
+            "net": "PA12",
+            "number": "12"
+          },
+          {
+            "name": "13",
+            "net": "PA11",
+            "number": "13"
+          },
+          {
+            "name": "14",
+            "net": "PA10_RX",
+            "number": "14"
+          },
+          {
+            "name": "15",
+            "net": "PA9_TX",
+            "number": "15"
+          },
+          {
+            "name": "16",
+            "net": "PA8",
+            "number": "16"
+          },
+          {
+            "name": "17",
+            "net": "PB15",
+            "number": "17"
+          },
+          {
+            "name": "18",
+            "net": "PB14",
+            "number": "18"
+          },
+          {
+            "name": "19",
+            "net": "PB13",
+            "number": "19"
+          },
+          {
+            "name": "20",
+            "net": "PB12",
+            "number": "20"
+          }
+        ],
+        "supplierPart": "C2894943",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge36",
+        "designator": "H5",
+        "deviceId": "6b0695d54d944812b8ab9c58a96d5b39",
+        "footprint": "HDR-TH_4P-P2.54-V-M",
+        "footprintId": "6c7d04e94f3f49589ad4148b071a74f1",
+        "manufacturer": "XFCN(兴飞)",
+        "manufacturerPart": "PZ254V-11-04P",
+        "model": "PZ254V-11-04P",
+        "pins": [
+          {
+            "name": "1",
+            "net": "+3.3V",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "SWDIO",
+            "number": "2"
+          },
+          {
+            "name": "3",
+            "net": "SWCLK",
+            "number": "3"
+          },
+          {
+            "name": "4",
+            "net": "GND",
+            "number": "4"
+          }
+        ],
+        "supplierPart": "C2691448",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge6",
+        "designator": "LED1",
+        "deviceId": "39c9c5f424134cebbc961d9919d3048a",
+        "footprint": "LED0805-RD_RED",
+        "footprintId": "49d5edb27a7b459da2671ed14e042cf6",
+        "manufacturer": "国星光电",
+        "manufacturerPart": "NCD0805R1",
+        "model": "NCD0805R1",
+        "pins": [
+          {
+            "name": "-",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "+",
+            "net": "$1N15005",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "C84256",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge7",
+        "designator": "LED2",
+        "deviceId": "39c9c5f424134cebbc961d9919d3048a",
+        "footprint": "LED0805-RD_RED",
+        "footprintId": "49d5edb27a7b459da2671ed14e042cf6",
+        "manufacturer": "国星光电",
+        "manufacturerPart": "NCD0805R1",
+        "model": "NCD0805R1",
+        "pins": [
+          {
+            "name": "-",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "+",
+            "net": "$1N14787",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "C84256",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge24",
+        "designator": "R1",
+        "deviceId": "3705cd535ef340d19fa870ac384e0aa0",
+        "footprint": "R0603",
+        "footprintId": "25a07bedfa9a46bcbfda7d29a673f0ec",
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "model": "Res_0603",
+        "pins": [
+          {
+            "name": "1",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "BOOT1",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "",
+        "value": "10K"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge25",
+        "designator": "R2",
+        "deviceId": "3705cd535ef340d19fa870ac384e0aa0",
+        "footprint": "R0603",
+        "footprintId": "25a07bedfa9a46bcbfda7d29a673f0ec",
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "model": "Res_0603",
+        "pins": [
+          {
+            "name": "1",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "BOOT0",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "",
+        "value": "10K"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge31",
+        "designator": "R3",
+        "deviceId": "3705cd535ef340d19fa870ac384e0aa0",
+        "footprint": "R0603",
+        "footprintId": "25a07bedfa9a46bcbfda7d29a673f0ec",
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "model": "Res_0603",
+        "pins": [
+          {
+            "name": "1",
+            "net": "NRST",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "+3.3V",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "",
+        "value": "10K"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge35",
+        "designator": "R5",
+        "deviceId": "3705cd535ef340d19fa870ac384e0aa0",
+        "footprint": "R0603",
+        "footprintId": "25a07bedfa9a46bcbfda7d29a673f0ec",
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "model": "Res_0603",
+        "pins": [
+          {
+            "name": "1",
+            "net": "$1N14787",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "+3.3V",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "",
+        "value": "10K"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge37",
+        "designator": "R6",
+        "deviceId": "3705cd535ef340d19fa870ac384e0aa0",
+        "footprint": "R0603",
+        "footprintId": "25a07bedfa9a46bcbfda7d29a673f0ec",
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "model": "Res_0603",
+        "pins": [
+          {
+            "name": "1",
+            "net": "PC13",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "$1N15005",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "",
+        "value": "10K"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge13",
+        "designator": "SW2",
+        "deviceId": "9c3a0023a4764002a20a91f07763c119",
+        "footprint": "SW-SMD_4P-L4.2-W3.3-P2.15-LS5.1",
+        "footprintId": "4ada13dbec834d48ae4e4b0f8016f218",
+        "manufacturer": "韩国韩荣",
+        "manufacturerPart": "K2-1808SN-A3SW-01",
+        "model": "K2-1808SN-A3SW-01",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "+3.3V",
+            "number": "2"
+          },
+          {
+            "name": "3",
+            "net": "BOOT0",
+            "number": "3"
+          },
+          {
+            "name": "4",
+            "net": null,
+            "number": "4"
+          }
+        ],
+        "supplierPart": "C2690012",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge30",
+        "designator": "SW3",
+        "deviceId": "9c3a0023a4764002a20a91f07763c119",
+        "footprint": "SW-SMD_4P-L4.2-W3.3-P2.15-LS5.1",
+        "footprintId": "4ada13dbec834d48ae4e4b0f8016f218",
+        "manufacturer": "韩国韩荣",
+        "manufacturerPart": "K2-1808SN-A3SW-01",
+        "model": "K2-1808SN-A3SW-01",
+        "pins": [
+          {
+            "name": "1",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "3",
+            "net": null,
+            "number": "3"
+          },
+          {
+            "name": "4",
+            "net": "NRST",
+            "number": "4"
+          }
+        ],
+        "supplierPart": "C2690012",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge9",
+        "designator": "TP1",
+        "deviceId": "f0f85287dcc747a4903591e89faff7b9",
+        "footprint": "M3螺丝",
+        "footprintId": "516edd04fb134edbb3a4237977061bb5",
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "model": "M3螺丝",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "supplierPart": "",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge10",
+        "designator": "TP2",
+        "deviceId": "f0f85287dcc747a4903591e89faff7b9",
+        "footprint": "M3螺丝",
+        "footprintId": "516edd04fb134edbb3a4237977061bb5",
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "model": "M3螺丝",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "supplierPart": "",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge11",
+        "designator": "TP3",
+        "deviceId": "f0f85287dcc747a4903591e89faff7b9",
+        "footprint": "M3螺丝",
+        "footprintId": "516edd04fb134edbb3a4237977061bb5",
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "model": "M3螺丝",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "supplierPart": "",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge12",
+        "designator": "TP4",
+        "deviceId": "f0f85287dcc747a4903591e89faff7b9",
+        "footprint": "M3螺丝",
+        "footprintId": "516edd04fb134edbb3a4237977061bb5",
+        "manufacturer": "",
+        "manufacturerPart": "",
+        "model": "M3螺丝",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "supplierPart": "",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge1",
+        "designator": "U1",
+        "deviceId": "c110ee25ba0e4a0a9d2fe3ab52c83bcf",
+        "footprint": "LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL",
+        "footprintId": "b54faa56988440b3bc8f4ec657d1dca3",
+        "manufacturer": "ST(意法半导体)",
+        "manufacturerPart": "STM32F103C8T6",
+        "model": "STM32F103C8T6",
+        "pins": [
+          {
+            "name": "VBAT",
+            "net": "VBAT",
+            "number": "1"
+          },
+          {
+            "name": "PC13-TAMPER-RTC",
+            "net": "PC13",
+            "number": "2"
+          },
+          {
+            "name": "PC14-OSC32_IN",
+            "net": "OSC_32_IN_PC14",
+            "number": "3"
+          },
+          {
+            "name": "PC15-OSC32_OUT",
+            "net": "OSC_32_OUT_PC15",
+            "number": "4"
+          },
+          {
+            "name": "PD0-OSC_IN",
+            "net": "OSC_IN",
+            "number": "5"
+          },
+          {
+            "name": "PD1-OSC_OUT",
+            "net": "OSC_OUT",
+            "number": "6"
+          },
+          {
+            "name": "NRST",
+            "net": "NRST",
+            "number": "7"
+          },
+          {
+            "name": "VSSA",
+            "net": "GND",
+            "number": "8"
+          },
+          {
+            "name": "VDDA",
+            "net": "+3.3V",
+            "number": "9"
+          },
+          {
+            "name": "PA0-WKUP",
+            "net": "PA0",
+            "number": "10"
+          },
+          {
+            "name": "PA1",
+            "net": "PA1",
+            "number": "11"
+          },
+          {
+            "name": "PA2",
+            "net": "PA2",
+            "number": "12"
+          },
+          {
+            "name": "PA3",
+            "net": "PA3",
+            "number": "13"
+          },
+          {
+            "name": "PA4",
+            "net": "PA4",
+            "number": "14"
+          },
+          {
+            "name": "PA5",
+            "net": "PA5",
+            "number": "15"
+          },
+          {
+            "name": "PA6",
+            "net": "PA6",
+            "number": "16"
+          },
+          {
+            "name": "PA7",
+            "net": "PA7",
+            "number": "17"
+          },
+          {
+            "name": "PB0",
+            "net": "PB0",
+            "number": "18"
+          },
+          {
+            "name": "PB1",
+            "net": "PB1",
+            "number": "19"
+          },
+          {
+            "name": "PB2",
+            "net": "BOOT1",
+            "number": "20"
+          },
+          {
+            "name": "PB10",
+            "net": "PB10",
+            "number": "21"
+          },
+          {
+            "name": "PB11",
+            "net": "PB11",
+            "number": "22"
+          },
+          {
+            "name": "VSS_1",
+            "net": "GND",
+            "number": "23"
+          },
+          {
+            "name": "VDD_1",
+            "net": "+3.3V",
+            "number": "24"
+          },
+          {
+            "name": "PB12",
+            "net": "PB12",
+            "number": "25"
+          },
+          {
+            "name": "PB13",
+            "net": "PB13",
+            "number": "26"
+          },
+          {
+            "name": "PB14",
+            "net": "PB14",
+            "number": "27"
+          },
+          {
+            "name": "PB15",
+            "net": "PB15",
+            "number": "28"
+          },
+          {
+            "name": "PA8",
+            "net": "PA8",
+            "number": "29"
+          },
+          {
+            "name": "PA9",
+            "net": "PA9_TX",
+            "number": "30"
+          },
+          {
+            "name": "PA10",
+            "net": "PA10_RX",
+            "number": "31"
+          },
+          {
+            "name": "PA11",
+            "net": "PA11",
+            "number": "32"
+          },
+          {
+            "name": "PA12",
+            "net": "PA12",
+            "number": "33"
+          },
+          {
+            "name": "PA13",
+            "net": "SWDIO",
+            "number": "34"
+          },
+          {
+            "name": "VSS_2",
+            "net": "GND",
+            "number": "35"
+          },
+          {
+            "name": "VDD_2",
+            "net": "+3.3V",
+            "number": "36"
+          },
+          {
+            "name": "PA14",
+            "net": "SWCLK",
+            "number": "37"
+          },
+          {
+            "name": "PA15",
+            "net": "PA15",
+            "number": "38"
+          },
+          {
+            "name": "PB3",
+            "net": "PB3",
+            "number": "39"
+          },
+          {
+            "name": "PB4",
+            "net": "PB4",
+            "number": "40"
+          },
+          {
+            "name": "PB5",
+            "net": "PB5",
+            "number": "41"
+          },
+          {
+            "name": "PB6",
+            "net": "PB6",
+            "number": "42"
+          },
+          {
+            "name": "PB7",
+            "net": "PB7",
+            "number": "43"
+          },
+          {
+            "name": "BOOT0",
+            "net": "BOOT0",
+            "number": "44"
+          },
+          {
+            "name": "PB8",
+            "net": "PB8",
+            "number": "45"
+          },
+          {
+            "name": "PB9",
+            "net": "PB9",
+            "number": "46"
+          },
+          {
+            "name": "VSS_3",
+            "net": "GND",
+            "number": "47"
+          },
+          {
+            "name": "VDD_3",
+            "net": "+3.3V",
+            "number": "48"
+          }
+        ],
+        "supplierPart": "C8734",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge2",
+        "designator": "U3",
+        "deviceId": "484ac4cd7c3d4b6bad2997618af15fbb",
+        "footprint": "SOT-223-4_L6.5-W3.5-P2.30-LS7.0-BR",
+        "footprintId": "4db23c4a9e8c47819c0c56446302bb94",
+        "manufacturer": "UMW(广东友台半导体)",
+        "manufacturerPart": "AMS1117-3.3",
+        "model": "AMS1117-3.3_C347222",
+        "pins": [
+          {
+            "name": "ADJ(GND)",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "VOUT(TAB)",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "VIN",
+            "net": "+5V",
+            "number": "3"
+          },
+          {
+            "name": "TAB",
+            "net": "+3.3V",
+            "number": "4"
+          }
+        ],
+        "supplierPart": "C347222",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge8",
+        "designator": "U4",
+        "deviceId": "7e7ba2a724f54561a745626dc0e3827e",
+        "footprint": "SOP-8_L4.9-W3.9-P1.27-LS6.0-BL",
+        "footprintId": "d3c9c23ea3bb4b2ba68c3965cf282b8b",
+        "manufacturer": "WCH(南京沁恒)",
+        "manufacturerPart": "CH340N",
+        "model": "CH340N",
+        "pins": [
+          {
+            "name": "UD+",
+            "net": "UD+",
+            "number": "1"
+          },
+          {
+            "name": "UD-",
+            "net": "UD-",
+            "number": "2"
+          },
+          {
+            "name": "GND",
+            "net": "GND",
+            "number": "3"
+          },
+          {
+            "name": "RTS#",
+            "net": null,
+            "number": "4"
+          },
+          {
+            "name": "VCC",
+            "net": "+3.3V",
+            "number": "5"
+          },
+          {
+            "name": "TXD",
+            "net": "PA10_RX",
+            "number": "6"
+          },
+          {
+            "name": "RXD",
+            "net": "PA9_TX",
+            "number": "7"
+          },
+          {
+            "name": "V3",
+            "net": "+3.3V",
+            "number": "8"
+          }
+        ],
+        "supplierPart": "C2977777",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge5",
+        "designator": "USB1",
+        "deviceId": "2a776ef3969f4354a3433c86cdc1e1b0",
+        "footprint": "USB-C-SMD_KH-TYPE-C-16P",
+        "footprintId": "1920b0263f804ed9a32cd422effb755a",
+        "manufacturer": "kinghelm(金航标)",
+        "manufacturerPart": "KH-TYPE-C-16P",
+        "model": "KH-TYPE-C-16P",
+        "pins": [
+          {
+            "name": "EP",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "EP",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "EP",
+            "net": null,
+            "number": "3"
+          },
+          {
+            "name": "EP",
+            "net": null,
+            "number": "4"
+          },
+          {
+            "name": "GND",
+            "net": "GND",
+            "number": "A1"
+          },
+          {
+            "name": "GND",
+            "net": "GND",
+            "number": "A12"
+          },
+          {
+            "name": "VBUS",
+            "net": "+5V",
+            "number": "A4"
+          },
+          {
+            "name": "CC1",
+            "net": null,
+            "number": "A5"
+          },
+          {
+            "name": "DP1",
+            "net": "UD+",
+            "number": "A6"
+          },
+          {
+            "name": "DN1",
+            "net": "UD-",
+            "number": "A7"
+          },
+          {
+            "name": "SUB1",
+            "net": null,
+            "number": "A8"
+          },
+          {
+            "name": "VBUS",
+            "net": "+5V",
+            "number": "A9"
+          },
+          {
+            "name": "GND",
+            "net": "GND",
+            "number": "B1"
+          },
+          {
+            "name": "GND",
+            "net": "GND",
+            "number": "B12"
+          },
+          {
+            "name": "VBUS",
+            "net": "+5V",
+            "number": "B4"
+          },
+          {
+            "name": "CC2",
+            "net": null,
+            "number": "B5"
+          },
+          {
+            "name": "DP2",
+            "net": "UD+",
+            "number": "B6"
+          },
+          {
+            "name": "DN2",
+            "net": "UD-",
+            "number": "B7"
+          },
+          {
+            "name": "SUB2",
+            "net": null,
+            "number": "B8"
+          },
+          {
+            "name": "VBUS",
+            "net": "+5V",
+            "number": "B9"
+          }
+        ],
+        "supplierPart": "C709357",
+        "value": ""
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge3",
+        "designator": "X2",
+        "deviceId": "bf8266c6e79d4bd48f204075127446e1",
+        "footprint": "HC-49S_L11.0-W4.7-P4.88",
+        "footprintId": "54ea44cd479046ceaf3471cee85abf49",
+        "manufacturer": "JYJE(晶友嘉)",
+        "manufacturerPart": "S1C80000ZWGAC",
+        "model": "S1C80000ZWGAC",
+        "pins": [
+          {
+            "name": "1",
+            "net": "OSC_OUT",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "OSC_IN",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "C2929685",
+        "value": "8MHz"
+      },
+      {
+        "addIntoBom": "yes",
+        "componentId": "gge4",
+        "designator": "X3",
+        "deviceId": "8e9534f7c30a4d8ebb1fac98863ac875",
+        "footprint": "OSC-SMD_L3.2-W1.5",
+        "footprintId": "a85091082b1e435ba0401a3594d385cf",
+        "manufacturer": "YXC(扬兴晶振)",
+        "manufacturerPart": "X321532768KGD2SI",
+        "model": "X321532768KGD2SI",
+        "pins": [
+          {
+            "name": "1",
+            "net": "OSC_32_OUT_PC15",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "OSC_32_IN_PC14",
+            "number": "2"
+          }
+        ],
+        "supplierPart": "C620155",
+        "value": "32.768kHz"
+      }
+    ],
+    "nets": [
+      {
+        "name": "$1N14787",
+        "pins": [
+          {
+            "componentId": "gge7",
+            "designator": "LED2",
+            "pinName": "+",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge35",
+            "designator": "R5",
+            "pinName": "1",
+            "pinNumber": "1"
+          }
+        ]
+      },
+      {
+        "name": "$1N15005",
+        "pins": [
+          {
+            "componentId": "gge6",
+            "designator": "LED1",
+            "pinName": "+",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge37",
+            "designator": "R6",
+            "pinName": "2",
+            "pinNumber": "2"
+          }
+        ]
+      },
+      {
+        "name": "+3.3V",
+        "pins": [
+          {
+            "componentId": "gge14",
+            "designator": "C1",
+            "pinName": "1",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge27",
+            "designator": "C10",
+            "pinName": "2",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge29",
+            "designator": "C12",
+            "pinName": "2",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge33",
+            "designator": "C14",
+            "pinName": "2",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge34",
+            "designator": "C15",
+            "pinName": "2",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge15",
+            "designator": "C2",
+            "pinName": "1",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge16",
+            "designator": "C3",
+            "pinName": "2",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge17",
+            "designator": "C4",
+            "pinName": "2",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "3",
+            "pinNumber": "3"
+          },
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "1",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge36",
+            "designator": "H5",
+            "pinName": "1",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge31",
+            "designator": "R3",
+            "pinName": "2",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge35",
+            "designator": "R5",
+            "pinName": "2",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge13",
+            "designator": "SW2",
+            "pinName": "2",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "VDDA",
+            "pinNumber": "9"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "VDD_1",
+            "pinNumber": "24"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "VDD_2",
+            "pinNumber": "36"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "VDD_3",
+            "pinNumber": "48"
+          },
+          {
+            "componentId": "gge2",
+            "designator": "U3",
+            "pinName": "TAB",
+            "pinNumber": "4"
+          },
+          {
+            "componentId": "gge8",
+            "designator": "U4",
+            "pinName": "VCC",
+            "pinNumber": "5"
+          },
+          {
+            "componentId": "gge8",
+            "designator": "U4",
+            "pinName": "V3",
+            "pinNumber": "8"
+          }
+        ]
+      },
+      {
+        "name": "+5V",
+        "pins": [
+          {
+            "componentId": "gge28",
+            "designator": "C11",
+            "pinName": "2",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge26",
+            "designator": "C9",
+            "pinName": "2",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "3",
+            "pinNumber": "3"
+          },
+          {
+            "componentId": "gge2",
+            "designator": "U3",
+            "pinName": "VIN",
+            "pinNumber": "3"
+          },
+          {
+            "componentId": "gge5",
+            "designator": "USB1",
+            "pinName": "VBUS",
+            "pinNumber": "A4"
+          },
+          {
+            "componentId": "gge5",
+            "designator": "USB1",
+            "pinName": "VBUS",
+            "pinNumber": "A9"
+          },
+          {
+            "componentId": "gge5",
+            "designator": "USB1",
+            "pinName": "VBUS",
+            "pinNumber": "B4"
+          },
+          {
+            "componentId": "gge5",
+            "designator": "USB1",
+            "pinName": "VBUS",
+            "pinNumber": "B9"
+          }
+        ]
+      },
+      {
+        "name": "BOOT0",
+        "pins": [
+          {
+            "componentId": "gge25",
+            "designator": "R2",
+            "pinName": "2",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge13",
+            "designator": "SW2",
+            "pinName": "3",
+            "pinNumber": "3"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "BOOT0",
+            "pinNumber": "44"
+          }
+        ]
+      },
+      {
+        "name": "BOOT1",
+        "pins": [
+          {
+            "componentId": "gge24",
+            "designator": "R1",
+            "pinName": "2",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PB2",
+            "pinNumber": "20"
+          }
+        ]
+      },
+      {
+        "name": "GND",
+        "pins": [
+          {
+            "componentId": "gge14",
+            "designator": "C1",
+            "pinName": "2",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge27",
+            "designator": "C10",
+            "pinName": "1",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge28",
+            "designator": "C11",
+            "pinName": "1",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge29",
+            "designator": "C12",
+            "pinName": "1",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge32",
+            "designator": "C13",
+            "pinName": "1",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge33",
+            "designator": "C14",
+            "pinName": "1",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge34",
+            "designator": "C15",
+            "pinName": "1",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge15",
+            "designator": "C2",
+            "pinName": "2",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge16",
+            "designator": "C3",
+            "pinName": "1",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge17",
+            "designator": "C4",
+            "pinName": "1",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge20",
+            "designator": "C5",
+            "pinName": "1",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge21",
+            "designator": "C6",
+            "pinName": "1",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge22",
+            "designator": "C7",
+            "pinName": "1",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge23",
+            "designator": "C8",
+            "pinName": "1",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge26",
+            "designator": "C9",
+            "pinName": "1",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "1",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "2",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "2",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge36",
+            "designator": "H5",
+            "pinName": "4",
+            "pinNumber": "4"
+          },
+          {
+            "componentId": "gge6",
+            "designator": "LED1",
+            "pinName": "-",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge7",
+            "designator": "LED2",
+            "pinName": "-",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge24",
+            "designator": "R1",
+            "pinName": "1",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge25",
+            "designator": "R2",
+            "pinName": "1",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge30",
+            "designator": "SW3",
+            "pinName": "1",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "VSSA",
+            "pinNumber": "8"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "VSS_1",
+            "pinNumber": "23"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "VSS_2",
+            "pinNumber": "35"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "VSS_3",
+            "pinNumber": "47"
+          },
+          {
+            "componentId": "gge2",
+            "designator": "U3",
+            "pinName": "ADJ(GND)",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge8",
+            "designator": "U4",
+            "pinName": "GND",
+            "pinNumber": "3"
+          },
+          {
+            "componentId": "gge5",
+            "designator": "USB1",
+            "pinName": "GND",
+            "pinNumber": "A1"
+          },
+          {
+            "componentId": "gge5",
+            "designator": "USB1",
+            "pinName": "GND",
+            "pinNumber": "A12"
+          },
+          {
+            "componentId": "gge5",
+            "designator": "USB1",
+            "pinName": "GND",
+            "pinNumber": "B1"
+          },
+          {
+            "componentId": "gge5",
+            "designator": "USB1",
+            "pinName": "GND",
+            "pinNumber": "B12"
+          }
+        ]
+      },
+      {
+        "name": "NRST",
+        "pins": [
+          {
+            "componentId": "gge32",
+            "designator": "C13",
+            "pinName": "2",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "4",
+            "pinNumber": "4"
+          },
+          {
+            "componentId": "gge31",
+            "designator": "R3",
+            "pinName": "1",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge30",
+            "designator": "SW3",
+            "pinName": "4",
+            "pinNumber": "4"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "NRST",
+            "pinNumber": "7"
+          }
+        ]
+      },
+      {
+        "name": "OSC_32_IN_PC14",
+        "pins": [
+          {
+            "componentId": "gge22",
+            "designator": "C7",
+            "pinName": "2",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "18",
+            "pinNumber": "18"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PC14-OSC32_IN",
+            "pinNumber": "3"
+          },
+          {
+            "componentId": "gge4",
+            "designator": "X3",
+            "pinName": "2",
+            "pinNumber": "2"
+          }
+        ]
+      },
+      {
+        "name": "OSC_32_OUT_PC15",
+        "pins": [
+          {
+            "componentId": "gge23",
+            "designator": "C8",
+            "pinName": "2",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "17",
+            "pinNumber": "17"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PC15-OSC32_OUT",
+            "pinNumber": "4"
+          },
+          {
+            "componentId": "gge4",
+            "designator": "X3",
+            "pinName": "1",
+            "pinNumber": "1"
+          }
+        ]
+      },
+      {
+        "name": "OSC_IN",
+        "pins": [
+          {
+            "componentId": "gge20",
+            "designator": "C5",
+            "pinName": "2",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PD0-OSC_IN",
+            "pinNumber": "5"
+          },
+          {
+            "componentId": "gge3",
+            "designator": "X2",
+            "pinName": "2",
+            "pinNumber": "2"
+          }
+        ]
+      },
+      {
+        "name": "OSC_OUT",
+        "pins": [
+          {
+            "componentId": "gge21",
+            "designator": "C6",
+            "pinName": "2",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PD1-OSC_OUT",
+            "pinNumber": "6"
+          },
+          {
+            "componentId": "gge3",
+            "designator": "X2",
+            "pinName": "1",
+            "pinNumber": "1"
+          }
+        ]
+      },
+      {
+        "name": "PA0",
+        "pins": [
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "16",
+            "pinNumber": "16"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PA0-WKUP",
+            "pinNumber": "10"
+          }
+        ]
+      },
+      {
+        "name": "PA1",
+        "pins": [
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "15",
+            "pinNumber": "15"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PA1",
+            "pinNumber": "11"
+          }
+        ]
+      },
+      {
+        "name": "PA10_RX",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "14",
+            "pinNumber": "14"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PA10",
+            "pinNumber": "31"
+          },
+          {
+            "componentId": "gge8",
+            "designator": "U4",
+            "pinName": "TXD",
+            "pinNumber": "6"
+          }
+        ]
+      },
+      {
+        "name": "PA11",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "13",
+            "pinNumber": "13"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PA11",
+            "pinNumber": "32"
+          }
+        ]
+      },
+      {
+        "name": "PA12",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "12",
+            "pinNumber": "12"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PA12",
+            "pinNumber": "33"
+          }
+        ]
+      },
+      {
+        "name": "PA15",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "11",
+            "pinNumber": "11"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PA15",
+            "pinNumber": "38"
+          }
+        ]
+      },
+      {
+        "name": "PA2",
+        "pins": [
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "14",
+            "pinNumber": "14"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PA2",
+            "pinNumber": "12"
+          }
+        ]
+      },
+      {
+        "name": "PA3",
+        "pins": [
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "13",
+            "pinNumber": "13"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PA3",
+            "pinNumber": "13"
+          }
+        ]
+      },
+      {
+        "name": "PA4",
+        "pins": [
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "12",
+            "pinNumber": "12"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PA4",
+            "pinNumber": "14"
+          }
+        ]
+      },
+      {
+        "name": "PA5",
+        "pins": [
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "11",
+            "pinNumber": "11"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PA5",
+            "pinNumber": "15"
+          }
+        ]
+      },
+      {
+        "name": "PA6",
+        "pins": [
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "10",
+            "pinNumber": "10"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PA6",
+            "pinNumber": "16"
+          }
+        ]
+      },
+      {
+        "name": "PA7",
+        "pins": [
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "9",
+            "pinNumber": "9"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PA7",
+            "pinNumber": "17"
+          }
+        ]
+      },
+      {
+        "name": "PA8",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "16",
+            "pinNumber": "16"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PA8",
+            "pinNumber": "29"
+          }
+        ]
+      },
+      {
+        "name": "PA9_TX",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "15",
+            "pinNumber": "15"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PA9",
+            "pinNumber": "30"
+          },
+          {
+            "componentId": "gge8",
+            "designator": "U4",
+            "pinName": "RXD",
+            "pinNumber": "7"
+          }
+        ]
+      },
+      {
+        "name": "PB0",
+        "pins": [
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "8",
+            "pinNumber": "8"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PB0",
+            "pinNumber": "18"
+          }
+        ]
+      },
+      {
+        "name": "PB1",
+        "pins": [
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "7",
+            "pinNumber": "7"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PB1",
+            "pinNumber": "19"
+          }
+        ]
+      },
+      {
+        "name": "PB10",
+        "pins": [
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "6",
+            "pinNumber": "6"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PB10",
+            "pinNumber": "21"
+          }
+        ]
+      },
+      {
+        "name": "PB11",
+        "pins": [
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "5",
+            "pinNumber": "5"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PB11",
+            "pinNumber": "22"
+          }
+        ]
+      },
+      {
+        "name": "PB12",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "20",
+            "pinNumber": "20"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PB12",
+            "pinNumber": "25"
+          }
+        ]
+      },
+      {
+        "name": "PB13",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "19",
+            "pinNumber": "19"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PB13",
+            "pinNumber": "26"
+          }
+        ]
+      },
+      {
+        "name": "PB14",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "18",
+            "pinNumber": "18"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PB14",
+            "pinNumber": "27"
+          }
+        ]
+      },
+      {
+        "name": "PB15",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "17",
+            "pinNumber": "17"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PB15",
+            "pinNumber": "28"
+          }
+        ]
+      },
+      {
+        "name": "PB3",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "10",
+            "pinNumber": "10"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PB3",
+            "pinNumber": "39"
+          }
+        ]
+      },
+      {
+        "name": "PB4",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "9",
+            "pinNumber": "9"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PB4",
+            "pinNumber": "40"
+          }
+        ]
+      },
+      {
+        "name": "PB5",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "8",
+            "pinNumber": "8"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PB5",
+            "pinNumber": "41"
+          }
+        ]
+      },
+      {
+        "name": "PB6",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "7",
+            "pinNumber": "7"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PB6",
+            "pinNumber": "42"
+          }
+        ]
+      },
+      {
+        "name": "PB7",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "6",
+            "pinNumber": "6"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PB7",
+            "pinNumber": "43"
+          }
+        ]
+      },
+      {
+        "name": "PB8",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "5",
+            "pinNumber": "5"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PB8",
+            "pinNumber": "45"
+          }
+        ]
+      },
+      {
+        "name": "PB9",
+        "pins": [
+          {
+            "componentId": "gge19",
+            "designator": "H4",
+            "pinName": "4",
+            "pinNumber": "4"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PB9",
+            "pinNumber": "46"
+          }
+        ]
+      },
+      {
+        "name": "PC13",
+        "pins": [
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "19",
+            "pinNumber": "19"
+          },
+          {
+            "componentId": "gge37",
+            "designator": "R6",
+            "pinName": "1",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PC13-TAMPER-RTC",
+            "pinNumber": "2"
+          }
+        ]
+      },
+      {
+        "name": "SWCLK",
+        "pins": [
+          {
+            "componentId": "gge36",
+            "designator": "H5",
+            "pinName": "3",
+            "pinNumber": "3"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PA14",
+            "pinNumber": "37"
+          }
+        ]
+      },
+      {
+        "name": "SWDIO",
+        "pins": [
+          {
+            "componentId": "gge36",
+            "designator": "H5",
+            "pinName": "2",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "PA13",
+            "pinNumber": "34"
+          }
+        ]
+      },
+      {
+        "name": "UD+",
+        "pins": [
+          {
+            "componentId": "gge8",
+            "designator": "U4",
+            "pinName": "UD+",
+            "pinNumber": "1"
+          },
+          {
+            "componentId": "gge5",
+            "designator": "USB1",
+            "pinName": "DP1",
+            "pinNumber": "A6"
+          },
+          {
+            "componentId": "gge5",
+            "designator": "USB1",
+            "pinName": "DP2",
+            "pinNumber": "B6"
+          }
+        ]
+      },
+      {
+        "name": "UD-",
+        "pins": [
+          {
+            "componentId": "gge8",
+            "designator": "U4",
+            "pinName": "UD-",
+            "pinNumber": "2"
+          },
+          {
+            "componentId": "gge5",
+            "designator": "USB1",
+            "pinName": "DN1",
+            "pinNumber": "A7"
+          },
+          {
+            "componentId": "gge5",
+            "designator": "USB1",
+            "pinName": "DN2",
+            "pinNumber": "B7"
+          }
+        ]
+      },
+      {
+        "name": "VBAT",
+        "pins": [
+          {
+            "componentId": "gge18",
+            "designator": "H3",
+            "pinName": "20",
+            "pinNumber": "20"
+          },
+          {
+            "componentId": "gge1",
+            "designator": "U1",
+            "pinName": "VBAT",
+            "pinNumber": "1"
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "bomItemCount": 16,
+      "bomQuantityTotal": 37,
+      "componentCount": 37,
+      "connectedPinCount": 166,
+      "netCount": 47,
+      "pinCount": 184,
+      "unconnectedPinCount": 18
+    }
+  },
+  "source": {
+    "format": "JLCEDA Pro JLCEDA JSON netlist + BOM export",
+    "inputs": [
+      {
+        "file": "schematic-netlist-jlceda.json",
+        "role": "schematicNetlist",
+        "sha256": "1242a9ffd271304e1c3c2b104e7334171c5243d038f982678546e5dedd3b54d1"
+      },
+      {
+        "file": "schematic-bom.csv",
+        "role": "schematicBom",
+        "sha256": "6c9787b52cd074ceac2549d2a5455c7b1c449927bef35f19dc06b67a5ba2f799"
+      },
+      {
+        "file": "pcb-netlist-jlceda.json",
+        "role": "pcbNetlist",
+        "sha256": "7ccc3715c66e2c361f2174ccce2c3ab17862ea466e9c421418d6897e3d2269e1"
+      },
+      {
+        "file": "pcb-bom.csv",
+        "role": "pcbBom",
+        "sha256": "6c9787b52cd074ceac2549d2a5455c7b1c449927bef35f19dc06b67a5ba2f799"
+      }
+    ],
+    "projectId": "9612297a4c3ac089c0a46e0c70bda492e6dc83c95b36ec008c2c98bc5d348d7d"
+  }
+}

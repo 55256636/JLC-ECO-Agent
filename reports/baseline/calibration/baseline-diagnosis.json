@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0.0",
+  "originalBaselineCommit": "de05b1c",
+  "originalBaselineTreeSha256": "b489a55cf2d2f35e23c9c32d88bdcbdc7d89501d01bc44ca207cd6471ed52bbe",
+  "originalProjectEntrySha256": "d2b942c5570e69f5ee1df2aff3bdebcee00ae753db9d2a9d0c31bf3036af8deb",
+  "originalProjectTreeSha256": "b489a55cf2d2f35e23c9c32d88bdcbdc7d89501d01bc44ca207cd6471ed52bbe",
+  "currentOriginalProjectTreeSha256": "b489a55cf2d2f35e23c9c32d88bdcbdc7d89501d01bc44ca207cd6471ed52bbe",
+  "originalProjectUnchangedSinceBaseline": true,
+  "schematicOnlyOriginal": [
+    "LED1",
+    "LED2",
+    "SW2",
+    "SW3",
+    "TP1",
+    "TP2",
+    "TP3",
+    "TP4"
+  ],
+  "pcbOnlyOriginal": [
+    "BOOT",
+    "PC13",
+    "PWR",
+    "RST"
+  ],
+  "pinSignatureAliases": [
+    {
+      "schematicDesignator": "LED1",
+      "pcbDesignator": "PC13",
+      "match": "exact model + footprint + pin/net signature"
+    },
+    {
+      "schematicDesignator": "LED2",
+      "pcbDesignator": "PWR",
+      "match": "exact model + footprint + pin/net signature"
+    },
+    {
+      "schematicDesignator": "SW2",
+      "pcbDesignator": "BOOT",
+      "match": "exact model + footprint + pin/net signature"
+    },
+    {
+      "schematicDesignator": "SW3",
+      "pcbDesignator": "RST",
+      "match": "exact model + footprint + pin/net signature"
+    }
+  ],
+  "schematicOnlyUnmatched": [
+    "TP1",
+    "TP2",
+    "TP3",
+    "TP4"
+  ],
+  "pcbOnlyUnmatched": [],
+  "bomBefore": {
+    "schematicItemCount": 16,
+    "pcbItemCount": 15,
+    "schematicQuantityTotal": 37,
+    "pcbQuantityTotal": 33,
+    "difference": "Schematic BOM contains one additional M3 screw row TP1-TP4; PCB pre-sync export has no TP1-TP4 components."
+  },
+  "unconnectedPins": {
+    "unconnectedPinCount": 18,
+    "explicitNoConnectAnnotationCount": 14,
+    "unmarkedOpenPinCount": 4,
+    "safeWhitelistCount": 0,
+    "reviewRequiredCount": 18
+  },
+  "ncClassificationFile": "unconnected-pin-classification.json",
+  "pcbDrcBefore": {
+    "passed": false,
+    "violationCount": 1,
+    "violations": [
+      {
+        "ruleName": "Import Changes",
+        "errorType": "Netlist Error",
+        "layerIds": [],
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "obj1": "",
+        "obj1Type": "Schematic Netlist",
+        "obj2Type": "PCB Netlist",
+        "explanation": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference.",
+        "globalIndex": "err2"
+      }
+    ]
+  },
+  "schematicDrcBefore": {
+    "passed": false,
+    "violations": [
+      {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "primitives": [
+          {
+            "primitiveId": "e10125",
+            "sheet": "86394673acc14395b2ab2a27e0179924",
+            "name": "U3($1I10125)"
+          },
+          {
+            "primitiveId": "e11290",
+            "sheet": "86394673acc14395b2ab2a27e0179924",
+            "name": "LED1($1I11290)"
+          },
+          {
+            "primitiveId": "e11321",
+            "sheet": "86394673acc14395b2ab2a27e0179924",
+            "name": "LED2($1I11321)"
+          },
+          {
+            "primitiveId": "e11383",
+            "sheet": "86394673acc14395b2ab2a27e0179924",
+            "name": "U4($1I11383)"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "CHECKFLOATPIN",
+        "primitives": [
+          {
+            "primitiveId": "e17303-e27",
+            "sheet": "86394673acc14395b2ab2a27e0179924",
+            "designator": "TP1",
+            "name": "1"
+          },
+          {
+            "primitiveId": "e17320-e27",
+            "sheet": "86394673acc14395b2ab2a27e0179924",
+            "designator": "TP2",
+            "name": "1"
+          },
+          {
+            "primitiveId": "e17337-e27",
+            "sheet": "86394673acc14395b2ab2a27e0179924",
+            "designator": "TP3",
+            "name": "1"
+          },
+          {
+            "primitiveId": "e17354-e27",
+            "sheet": "86394673acc14395b2ab2a27e0179924",
+            "designator": "TP4",
+            "name": "1"
+          }
+        ]
+      }
+    ]
+  },
+  "calibration": {
+    "method": "EDA PCB_Document.importChanges(undefined, true) followed by PCB_Document.save()",
+    "sourceCopyBeforeSync": "rollback-snapshot.json; exact 5-file copy from original project",
+    "syncReturn": true,
+    "saveReturn": true,
+    "originalProjectModified": false,
+    "calibratedProjectManifest": "calibrated-project-manifest.json",
+    "calibratedProjectTreeSha256": "f223de44416cc2bcb16c77f9d9d3ff07b96bf2e2e0456072fd1e5fe4f3119b59",
+    "pcbDrcAfterPassed": true,
+    "pcbDrcAfter": {
+      "state": "passed",
+      "totalCount": 0,
+      "failedItems": 0,
+      "violations": [],
+      "checkedAt": 1797394127676,
+      "groups": [
+        {
+          "name": "Clearance Error",
+          "count": 0
+        },
+        {
+          "name": "Clearance Error in the same footprint",
+          "count": 0
+        },
+        {
+          "name": "Physical Error",
+          "count": 0
+        },
+        {
+          "name": "Differential Pair Error",
+          "count": 0
+        },
+        {
+          "name": "Connection Error",
+          "count": 0
+        },
+        {
+          "name": "Netlist Error",
+          "count": 0
+        },
+        {
+          "name": "Panel Interference",
+          "count": 0
+        },
+        {
+          "name": "Creepage Error",
+          "count": 0
+        }
+      ]
+    },
+    "schematicDrcAfterPassed": false,
+    "schematicWarningCountAfter": 2,
+    "calibratedTopologySummary": {
+      "schematic": {
+        "bomItemCount": 16,
+        "bomQuantityTotal": 37,
+        "componentCount": 37,
+        "connectedPinCount": 166,
+        "netCount": 47,
+        "pinCount": 184,
+        "unconnectedPinCount": 18
+      },
+      "pcb": {
+        "bomItemCount": 16,
+        "bomQuantityTotal": 37,
+        "componentCount": 37,
+        "connectedPinCount": 166,
+        "netCount": 47,
+        "pinCount": 184,
+        "unconnectedPinCount": 18
+      }
+    },
+    "calibratedTopologyDesignatorDiff": {
+      "pcbBomDesignatorsNotInNetlist": [],
+      "pcbNetlistDesignatorsNotInBom": [],
+      "pcbOnlyDesignators": [],
+      "schematicBomDesignatorsNotInNetlist": [],
+      "schematicNetlistDesignatorsNotInBom": [],
+      "schematicOnlyDesignators": []
+    },
+    "calibratedTopologySha256": "b6b8a2bf04ddc8c6cb9e150adb1388d98b4a91ddf33999002aec09f7c14368ea",
+    "calibratedTopologySecondRunSha256": "b6b8a2bf04ddc8c6cb9e150adb1388d98b4a91ddf33999002aec09f7c14368ea",
+    "calibratedTopologyRunsIdentical": true,
+    "exportedBomRows": {
+      "schematic": 16,
+      "pcb": 16
+    },
+    "exportedNetlistComponentCounts": {
+      "schematic": 37,
+      "pcb": 37
+    }
+  }
+}

@@ -1,0 +1,361 @@
+{
+  "source": {
+    "topology": "reports/baseline/project_topology.json",
+    "schematicSource": "data/baseline/STM32f103c8t6最小系统板/sch/Schematic1/P1.esch2",
+    "marker": "ATTR key=NO_CONNECT value=yes",
+    "entryTopologySha256": "4c6fb9d5c6e92c2f888b96bbbb007491a996f2b91917605b1028002f9c25bcf6"
+  },
+  "summary": {
+    "unconnectedPinCount": 18,
+    "explicitNoConnectAnnotationCount": 14,
+    "unmarkedOpenPinCount": 4,
+    "safeWhitelistCount": 0,
+    "reviewRequiredCount": 18
+  },
+  "pins": [
+    {
+      "designator": "SW2",
+      "model": "K2-1808SN-A3SW-01",
+      "footprint": "SW-SMD_4P-L4.2-W3.3-P2.15-LS5.1",
+      "pinNumber": "1",
+      "pinName": "1",
+      "explicitNoConnect": true,
+      "noConnectEvidence": {
+        "present": true,
+        "recordLine": 3351,
+        "recordId": "e13214",
+        "attribute": "NO_CONNECT=yes",
+        "pinNameFromSource": "1"
+      },
+      "classification": "switch_terminal_open",
+      "risk": "medium",
+      "reviewStatus": "pending_review",
+      "safeWhitelist": false,
+      "reason": "The source explicitly marks this switch terminal no-connect; confirm the symbol-to-footprint contact map before treating it as electrically harmless."
+    },
+    {
+      "designator": "SW2",
+      "model": "K2-1808SN-A3SW-01",
+      "footprint": "SW-SMD_4P-L4.2-W3.3-P2.15-LS5.1",
+      "pinNumber": "4",
+      "pinName": "4",
+      "explicitNoConnect": true,
+      "noConnectEvidence": {
+        "present": true,
+        "recordLine": 3352,
+        "recordId": "e13215",
+        "attribute": "NO_CONNECT=yes",
+        "pinNameFromSource": "4"
+      },
+      "classification": "switch_terminal_open",
+      "risk": "medium",
+      "reviewStatus": "pending_review",
+      "safeWhitelist": false,
+      "reason": "The source explicitly marks this switch terminal no-connect; confirm the symbol-to-footprint contact map before treating it as electrically harmless."
+    },
+    {
+      "designator": "SW3",
+      "model": "K2-1808SN-A3SW-01",
+      "footprint": "SW-SMD_4P-L4.2-W3.3-P2.15-LS5.1",
+      "pinNumber": "2",
+      "pinName": "2",
+      "explicitNoConnect": true,
+      "noConnectEvidence": {
+        "present": true,
+        "recordLine": 3431,
+        "recordId": "e18513",
+        "attribute": "NO_CONNECT=yes",
+        "pinNameFromSource": "2"
+      },
+      "classification": "switch_terminal_open",
+      "risk": "medium",
+      "reviewStatus": "pending_review",
+      "safeWhitelist": false,
+      "reason": "The source explicitly marks this switch terminal no-connect; confirm the symbol-to-footprint contact map before treating it as electrically harmless."
+    },
+    {
+      "designator": "SW3",
+      "model": "K2-1808SN-A3SW-01",
+      "footprint": "SW-SMD_4P-L4.2-W3.3-P2.15-LS5.1",
+      "pinNumber": "3",
+      "pinName": "3",
+      "explicitNoConnect": true,
+      "noConnectEvidence": {
+        "present": true,
+        "recordLine": 3432,
+        "recordId": "e18514",
+        "attribute": "NO_CONNECT=yes",
+        "pinNameFromSource": "3"
+      },
+      "classification": "switch_terminal_open",
+      "risk": "medium",
+      "reviewStatus": "pending_review",
+      "safeWhitelist": false,
+      "reason": "The source explicitly marks this switch terminal no-connect; confirm the symbol-to-footprint contact map before treating it as electrically harmless."
+    },
+    {
+      "designator": "TP1",
+      "model": "M3螺丝",
+      "footprint": "M3螺丝",
+      "pinNumber": "1",
+      "pinName": "1",
+      "explicitNoConnect": false,
+      "noConnectEvidence": {
+        "present": false
+      },
+      "classification": "mechanical_mounting_hole_candidate",
+      "risk": "medium",
+      "reviewStatus": "pending_review",
+      "safeWhitelist": false,
+      "reason": "Device and footprint are both M3 screw; no PCB instance existed in the original export, and the pin has no explicit no-connect marker."
+    },
+    {
+      "designator": "TP2",
+      "model": "M3螺丝",
+      "footprint": "M3螺丝",
+      "pinNumber": "1",
+      "pinName": "1",
+      "explicitNoConnect": false,
+      "noConnectEvidence": {
+        "present": false
+      },
+      "classification": "mechanical_mounting_hole_candidate",
+      "risk": "medium",
+      "reviewStatus": "pending_review",
+      "safeWhitelist": false,
+      "reason": "Device and footprint are both M3 screw; no PCB instance existed in the original export, and the pin has no explicit no-connect marker."
+    },
+    {
+      "designator": "TP3",
+      "model": "M3螺丝",
+      "footprint": "M3螺丝",
+      "pinNumber": "1",
+      "pinName": "1",
+      "explicitNoConnect": false,
+      "noConnectEvidence": {
+        "present": false
+      },
+      "classification": "mechanical_mounting_hole_candidate",
+      "risk": "medium",
+      "reviewStatus": "pending_review",
+      "safeWhitelist": false,
+      "reason": "Device and footprint are both M3 screw; no PCB instance existed in the original export, and the pin has no explicit no-connect marker."
+    },
+    {
+      "designator": "TP4",
+      "model": "M3螺丝",
+      "footprint": "M3螺丝",
+      "pinNumber": "1",
+      "pinName": "1",
+      "explicitNoConnect": false,
+      "noConnectEvidence": {
+        "present": false
+      },
+      "classification": "mechanical_mounting_hole_candidate",
+      "risk": "medium",
+      "reviewStatus": "pending_review",
+      "safeWhitelist": false,
+      "reason": "Device and footprint are both M3 screw; no PCB instance existed in the original export, and the pin has no explicit no-connect marker."
+    },
+    {
+      "designator": "U3",
+      "model": "AMS1117-3.3_C347222",
+      "footprint": "SOT-223-4_L6.5-W3.5-P2.30-LS7.0-BR",
+      "pinNumber": "2",
+      "pinName": "VOUT(TAB)",
+      "explicitNoConnect": true,
+      "noConnectEvidence": {
+        "present": true,
+        "recordLine": 3393,
+        "recordId": "e14055",
+        "attribute": "NO_CONNECT=yes",
+        "pinNameFromSource": "VOUT(TAB)"
+      },
+      "classification": "potential_tab_connection_review",
+      "risk": "high",
+      "reviewStatus": "pending_review",
+      "safeWhitelist": false,
+      "reason": "Tab output pin is unconnected; verify the selected device and footprint pin map against its manufacturer datasheet."
+    },
+    {
+      "designator": "U4",
+      "model": "CH340N",
+      "footprint": "SOP-8_L4.9-W3.9-P1.27-LS6.0-BL",
+      "pinNumber": "4",
+      "pinName": "RTS#",
+      "explicitNoConnect": true,
+      "noConnectEvidence": {
+        "present": true,
+        "recordLine": 3405,
+        "recordId": "e14292",
+        "attribute": "NO_CONNECT=yes",
+        "pinNameFromSource": "RTS#"
+      },
+      "classification": "unused_flow_control_candidate",
+      "risk": "low",
+      "reviewStatus": "pending_review",
+      "safeWhitelist": false,
+      "reason": "RTS# is explicitly marked no-connect; retain as a candidate until the interface intent is documented."
+    },
+    {
+      "designator": "USB1",
+      "model": "KH-TYPE-C-16P",
+      "footprint": "USB-C-SMD_KH-TYPE-C-16P",
+      "pinNumber": "1",
+      "pinName": "EP",
+      "explicitNoConnect": true,
+      "noConnectEvidence": {
+        "present": true,
+        "recordLine": 3358,
+        "recordId": "e13255",
+        "attribute": "NO_CONNECT=yes",
+        "pinNameFromSource": "EP"
+      },
+      "classification": "connector_ep_role_unknown",
+      "risk": "medium",
+      "reviewStatus": "pending_review",
+      "safeWhitelist": false,
+      "reason": "Connector EP pin is explicitly marked no-connect; resolve the footprint/library meaning before accepting."
+    },
+    {
+      "designator": "USB1",
+      "model": "KH-TYPE-C-16P",
+      "footprint": "USB-C-SMD_KH-TYPE-C-16P",
+      "pinNumber": "2",
+      "pinName": "EP",
+      "explicitNoConnect": true,
+      "noConnectEvidence": {
+        "present": true,
+        "recordLine": 3359,
+        "recordId": "e13256",
+        "attribute": "NO_CONNECT=yes",
+        "pinNameFromSource": "EP"
+      },
+      "classification": "connector_ep_role_unknown",
+      "risk": "medium",
+      "reviewStatus": "pending_review",
+      "safeWhitelist": false,
+      "reason": "Connector EP pin is explicitly marked no-connect; resolve the footprint/library meaning before accepting."
+    },
+    {
+      "designator": "USB1",
+      "model": "KH-TYPE-C-16P",
+      "footprint": "USB-C-SMD_KH-TYPE-C-16P",
+      "pinNumber": "3",
+      "pinName": "EP",
+      "explicitNoConnect": true,
+      "noConnectEvidence": {
+        "present": true,
+        "recordLine": 3360,
+        "recordId": "e13257",
+        "attribute": "NO_CONNECT=yes",
+        "pinNameFromSource": "EP"
+      },
+      "classification": "connector_ep_role_unknown",
+      "risk": "medium",
+      "reviewStatus": "pending_review",
+      "safeWhitelist": false,
+      "reason": "Connector EP pin is explicitly marked no-connect; resolve the footprint/library meaning before accepting."
+    },
+    {
+      "designator": "USB1",
+      "model": "KH-TYPE-C-16P",
+      "footprint": "USB-C-SMD_KH-TYPE-C-16P",
+      "pinNumber": "4",
+      "pinName": "EP",
+      "explicitNoConnect": true,
+      "noConnectEvidence": {
+        "present": true,
+        "recordLine": 3361,
+        "recordId": "e13258",
+        "attribute": "NO_CONNECT=yes",
+        "pinNameFromSource": "EP"
+      },
+      "classification": "connector_ep_role_unknown",
+      "risk": "medium",
+      "reviewStatus": "pending_review",
+      "safeWhitelist": false,
+      "reason": "Connector EP pin is explicitly marked no-connect; resolve the footprint/library meaning before accepting."
+    },
+    {
+      "designator": "USB1",
+      "model": "KH-TYPE-C-16P",
+      "footprint": "USB-C-SMD_KH-TYPE-C-16P",
+      "pinNumber": "A5",
+      "pinName": "CC1",
+      "explicitNoConnect": true,
+      "noConnectEvidence": {
+        "present": true,
+        "recordLine": 3371,
+        "recordId": "e13441",
+        "attribute": "NO_CONNECT=yes",
+        "pinNameFromSource": "CC1"
+      },
+      "classification": "potential_typec_cc_open",
+      "risk": "high",
+      "reviewStatus": "pending_review",
+      "safeWhitelist": false,
+      "reason": "CC1 is explicitly marked no-connect; verify required Type-C pull-down or power-role circuitry."
+    },
+    {
+      "designator": "USB1",
+      "model": "KH-TYPE-C-16P",
+      "footprint": "USB-C-SMD_KH-TYPE-C-16P",
+      "pinNumber": "A8",
+      "pinName": "SUB1",
+      "explicitNoConnect": true,
+      "noConnectEvidence": {
+        "present": true,
+        "recordLine": 3374,
+        "recordId": "e13444",
+        "attribute": "NO_CONNECT=yes",
+        "pinNameFromSource": "SUB1"
+      },
+      "classification": "unused_sbu_candidate",
+      "risk": "low",
+      "reviewStatus": "pending_review",
+      "safeWhitelist": false,
+      "reason": "SUB1 is explicitly marked no-connect; confirm the connector pin role and product mode."
+    },
+    {
+      "designator": "USB1",
+      "model": "KH-TYPE-C-16P",
+      "footprint": "USB-C-SMD_KH-TYPE-C-16P",
+      "pinNumber": "B5",
+      "pinName": "CC2",
+      "explicitNoConnect": true,
+      "noConnectEvidence": {
+        "present": true,
+        "recordLine": 3372,
+        "recordId": "e13442",
+        "attribute": "NO_CONNECT=yes",
+        "pinNameFromSource": "CC2"
+      },
+      "classification": "potential_typec_cc_open",
+      "risk": "high",
+      "reviewStatus": "pending_review",
+      "safeWhitelist": false,
+      "reason": "CC2 is explicitly marked no-connect; verify required Type-C pull-down or power-role circuitry."
+    },
+    {
+      "designator": "USB1",
+      "model": "KH-TYPE-C-16P",
+      "footprint": "USB-C-SMD_KH-TYPE-C-16P",
+      "pinNumber": "B8",
+      "pinName": "SUB2",
+      "explicitNoConnect": true,
+      "noConnectEvidence": {
+        "present": true,
+        "recordLine": 3373,
+        "recordId": "e13443",
+        "attribute": "NO_CONNECT=yes",
+        "pinNameFromSource": "SUB2"
+      },
+      "classification": "unused_sbu_candidate",
+      "risk": "low",
+      "reviewStatus": "pending_review",
+      "safeWhitelist": false,
+      "reason": "SUB2 is explicitly marked no-connect; confirm the connector pin role and product mode."
+    }
+  ]
+}
