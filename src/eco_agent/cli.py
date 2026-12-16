@@ -158,7 +158,8 @@ def build_parser() -> argparse.ArgumentParser:
     incompatible.add_argument("--project", type=Path, required=True, help="真实校准副本 .eprj3 入口")
     incompatible.add_argument("--topology", type=Path, required=True, help="与工程对应的真实拓扑 JSON")
     incompatible.add_argument("--source-pins", type=Path, required=True, help="源器件官方 Datasheet 引脚证据 JSON")
-    incompatible.add_argument("--target-package", required=True, help="用于门禁负例的测试封装，例如 LQFP64")
+    incompatible.add_argument("--target-part", required=True, help="官方可查的目标器件；当前案例为 STM32F103VET6")
+    incompatible.add_argument("--target-package", required=True, help="官方产品页可核验封装；当前案例为 LQFP100")
     incompatible.add_argument("--output", type=Path, required=True, help="BLOCKED 风险报告 JSON")
 
     rules = commands.add_parser(
@@ -254,6 +255,7 @@ def main() -> int:
                 project_path=args.project,
                 topology_path=args.topology,
                 source_pins_path=args.source_pins,
+                target_part=args.target_part,
                 target_package=args.target_package,
             )
             args.output.parent.mkdir(parents=True, exist_ok=True)
@@ -262,6 +264,7 @@ def main() -> int:
                 {
                     "ok": report["verdict"] == "BLOCKED" and not report["execution"]["executionLayerEntered"],
                     "verdict": report["verdict"],
+                    "targetPart": report["scenarioInput"]["targetPart"],
                     "targetPackage": report["scenarioInput"]["targetPackage"],
                     "riskReport": str(args.output.resolve()),
                     "edaCommandsIssued": report["execution"]["edaCommandsIssued"],

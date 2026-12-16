@@ -1,8 +1,8 @@
 {
   "schemaVersion": "incompatible-eco-scenario.v1",
-  "createdAtUtc": "2026-12-16T05:58:53.479697+00:00",
-  "scenarioClassification": "adversarial_validator_test_only_not_a_real_part_or_datasheet_claim",
-  "realDeviceClaim": false,
+  "createdAtUtc": "2026-12-16T11:40:12.392386+00:00",
+  "scenarioClassification": "adversarial_validator_test_with_official_real_device_and_package_evidence",
+  "realDeviceClaim": true,
   "verdict": "BLOCKED",
   "riskLevel": "CRITICAL",
   "projectEvidence": {
@@ -11,15 +11,36 @@
     "topologyPath": "reports/baseline/project_topology.json",
     "topologySha256": "4c6fb9d5c6e92c2f888b96bbbb007491a996f2b91917605b1028002f9c25bcf6",
     "sourceDatasheetPath": "data/datasheets/stm32f103c8t6_pins.json",
-    "sourceDatasheetSha256": "171dbfc7e8b3d0aa5a5ab4f84e13f4b29c809651807055d7dfabb89f3727cbc8"
+    "sourceDatasheetSha256": "171dbfc7e8b3d0aa5a5ab4f84e13f4b29c809651807055d7dfabb89f3727cbc8",
+    "sourcePackageOfficialEvidence": {
+      "url": "https://estore.st.com/en/products/microcontrollers-microprocessors/stm32-32-bit-arm-174-cortex-174-mcus/stm32-mainstream-mcus/stm32f1-series/stm32f103/stm32f103c8.html",
+      "excerpt": "Package Name LQFP 48 7x7x1.4 mm",
+      "excerptSha256": "73401778f5b78df156f003bbe3e46a79215bde03b6758b78121c3ef0f12a641a"
+    },
+    "targetPackageOfficialEvidence": [
+      {
+        "url": "https://estore.st.com/stm32f103vet6-cpn.html",
+        "excerpt": "Package Name LQFP 100 14x14x1.4 mm",
+        "excerptSha256": "57b945f2204b1a92a9d0368261c4bb7f0aa3ccec2a4c795261e8e9265d62fce3"
+      },
+      {
+        "url": "https://www.st.com/resource/en/datasheet/stm32f103ve.pdf",
+        "datasheetRevision": "DS5792 Rev 13",
+        "page": 126,
+        "excerpt": "LQFP100 14 x 14 mm 100 pin low-profile quad flat package",
+        "excerptSha256": "76378787e495d49288909d2d27d85c0615bb820a19bc2aae46a1aa0c7206b6ed"
+      }
+    ]
   },
   "scenarioInput": {
     "sourcePart": "STM32F103C8T6",
     "sourcePackage": "LQFP48",
-    "targetPart": "SCENARIO_ONLY_UNVERIFIED_TARGET",
-    "targetPackage": "LQFP64",
-    "targetDatasheetProvided": false,
-    "targetIdentityIsFictionalTestLabel": true
+    "targetPart": "STM32F103VET6",
+    "targetPackage": "LQFP100",
+    "sourcePhysicalPinCount": 48,
+    "targetPhysicalPinCount": 100,
+    "packageMismatch": true,
+    "targetDatasheetLocalFileIncluded": false
   },
   "blockers": [
     "ECO计划格式错误（pin_mappings）：[] should be non-empty",
@@ -83,5 +104,5 @@
     "projectModified": false,
     "candidateErcOrDrcCreated": false
   },
-  "decision": "Reject before EDA. Resolve actual MPN/package and provide verified target pin evidence before any ECO plan can be reviewed."
+  "decision": "Reject before EDA. The official LQFP100 target cannot reuse this LQFP48 footprint; a redesigned PCB and full target-pin review are required."
 }

@@ -23,6 +23,7 @@ def build_incompatible_package_report(
     project_path: Path,
     topology_path: Path,
     source_pins_path: Path,
+    target_part: str,
     target_package: str,
 ) -> dict[str, Any]:
     project_path = Path(project_path)
@@ -39,7 +40,9 @@ def build_incompatible_package_report(
         raise ValueError("The scenario must be anchored to the real STM32F103C8T6 project topology.")
     if source.get("partNumber") != "STM32F103C8T6" or source.get("package") != "LQFP48" or len(source.get("pins", [])) != 48:
         raise ValueError("Source input must be the parsed 48-pin official STM32F103C8T6 LQFP48 evidence.")
-    if not target_package.strip() or target_package == source["package"]:
+    if target_part != "STM32F103VET6" or target_package != "LQFP100":
+        raise ValueError("The verified real-device scenario is STM32F103VET6 in LQFP100.")
+    if target_package == source["package"]:
         raise ValueError("The adversarial scenario target package must differ from the real source package.")
 
     plan = {
@@ -51,7 +54,7 @@ def build_incompatible_package_report(
             "eda_version": "not_invoked_for_blocked_scenario",
         },
         "change_request": {
-            "description": "Adversarial gate test with an explicitly fictional incompatible package value.",
+            "description": "Adversarial gate test using the official ST STM32F103VET6 LQFP100 package as an incompatible replacement for the real STM32F103C8T6 LQFP48 board.",
             "preservation_constraints": ["Do not enter the EDA execution layer when package compatibility fails."],
         },
         "source_component": {
@@ -62,7 +65,7 @@ def build_incompatible_package_report(
         },
         "target_component": {
             "ref": "U1",
-            "mpn": "SCENARIO_ONLY_UNVERIFIED_TARGET",
+            "mpn": target_part,
             "package": target_package,
             "pins": [],
         },
@@ -77,8 +80,8 @@ def build_incompatible_package_report(
     return {
         "schemaVersion": "incompatible-eco-scenario.v1",
         "createdAtUtc": datetime.now(timezone.utc).isoformat(),
-        "scenarioClassification": "adversarial_validator_test_only_not_a_real_part_or_datasheet_claim",
-        "realDeviceClaim": False,
+        "scenarioClassification": "adversarial_validator_test_with_official_real_device_and_package_evidence",
+        "realDeviceClaim": True,
         "verdict": "BLOCKED",
         "riskLevel": "CRITICAL",
         "projectEvidence": {
@@ -88,14 +91,35 @@ def build_incompatible_package_report(
             "topologySha256": _sha256(topology_path),
             "sourceDatasheetPath": source_pins_path.as_posix(),
             "sourceDatasheetSha256": _sha256(source_pins_path),
+            "sourcePackageOfficialEvidence": {
+                "url": "https://estore.st.com/en/products/microcontrollers-microprocessors/stm32-32-bit-arm-174-cortex-174-mcus/stm32-mainstream-mcus/stm32f1-series/stm32f103/stm32f103c8.html",
+                "excerpt": "Package Name LQFP 48 7x7x1.4 mm",
+                "excerptSha256": hashlib.sha256(b"Package Name LQFP 48 7x7x1.4 mm").hexdigest(),
+            },
+            "targetPackageOfficialEvidence": [
+                {
+                    "url": "https://estore.st.com/stm32f103vet6-cpn.html",
+                    "excerpt": "Package Name LQFP 100 14x14x1.4 mm",
+                    "excerptSha256": hashlib.sha256(b"Package Name LQFP 100 14x14x1.4 mm").hexdigest(),
+                },
+                {
+                    "url": "https://www.st.com/resource/en/datasheet/stm32f103ve.pdf",
+                    "datasheetRevision": "DS5792 Rev 13",
+                    "page": 126,
+                    "excerpt": "LQFP100 14 x 14 mm 100 pin low-profile quad flat package",
+                    "excerptSha256": hashlib.sha256(b"LQFP100 14 x 14 mm 100 pin low-profile quad flat package").hexdigest(),
+                },
+            ],
         },
         "scenarioInput": {
             "sourcePart": source["partNumber"],
             "sourcePackage": source["package"],
-            "targetPart": "SCENARIO_ONLY_UNVERIFIED_TARGET",
+            "targetPart": target_part,
             "targetPackage": target_package,
-            "targetDatasheetProvided": False,
-            "targetIdentityIsFictionalTestLabel": True,
+            "sourcePhysicalPinCount": len(source["pins"]),
+            "targetPhysicalPinCount": 100,
+            "packageMismatch": True,
+            "targetDatasheetLocalFileIncluded": False,
         },
         "blockers": blockers,
         "execution": {
@@ -104,5 +128,5 @@ def build_incompatible_package_report(
             "projectModified": False,
             "candidateErcOrDrcCreated": False,
         },
-        "decision": "Reject before EDA. Resolve actual MPN/package and provide verified target pin evidence before any ECO plan can be reviewed.",
+        "decision": "Reject before EDA. The official LQFP100 target cannot reuse this LQFP48 footprint; a redesigned PCB and full target-pin review are required.",
     }
