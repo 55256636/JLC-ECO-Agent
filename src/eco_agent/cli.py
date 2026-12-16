@@ -9,6 +9,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
+from .critical_evidence import write_critical_pin_evidence
 from .eda import discover_installation, run_cli_help, validate_project_file
 from .datasheet import write_lqfp48_evidence
 from .topology import parse_topology_files, write_topology
@@ -132,6 +133,14 @@ def build_parser() -> argparse.ArgumentParser:
     datasheet.add_argument("--part", required=True, choices=["STM32F103C8T6", "GD32F103C8T6"])
     datasheet.add_argument("--output", type=Path, required=True, help="证据 JSON 输出路径")
 
+    critical = commands.add_parser(
+        "extract-critical-evidence", help="为真实拓扑中的电源、时钟、调试、复位、启动及接口生成逐脚证据"
+    )
+    critical.add_argument("--topology", type=Path, required=True, help="真实 EDA 导出解析的拓扑 JSON")
+    critical.add_argument("--source-pins", type=Path, required=True, help="源芯片官方 Datasheet 引脚证据 JSON")
+    critical.add_argument("--target-pins", type=Path, required=True, help="目标芯片官方 Datasheet 引脚证据 JSON")
+    critical.add_argument("--output", type=Path, required=True, help="关键接口证据报告 JSON")
+
     rules = commands.add_parser(
         "evaluate-eco", help="用真实工程拓扑、Datasheet 证据与校准 ERC/DRC 基线执行 ECO 安全规则"
     )
@@ -143,6 +152,7 @@ def build_parser() -> argparse.ArgumentParser:
     rules.add_argument("--baseline-pcb-drc", type=Path, required=True, help="校准基线真实 PCB_Drc 报告")
     rules.add_argument("--candidate-erc", type=Path, help="改版后真实 ERC 报告；缺失时保持 BLOCKED")
     rules.add_argument("--candidate-pcb-drc", type=Path, help="改版后真实 PCB DRC 报告；缺失时保持 BLOCKED")
+    rules.add_argument("--critical-evidence", type=Path, help="关键引脚证据收敛报告；只附加裁决，不改变执行门")
     rules.add_argument("--output", type=Path, required=True, help="规则评估结果 JSON")
     return parser
 
@@ -177,6 +187,28 @@ def main() -> int:
                 }
             )
             return 0
+        if args.command == "extract-critical-evidence":
+            report = write_critical_pin_evidence(
+                topology_path=args.topology,
+                source_pins_path=args.source_pins,
+                target_pins_path=args.target_pins,
+                output_path=args.output,
+            )
+            _print_json(
+                {
+                    "ok": True,
+                    "output": str(args.output.resolve()),
+                    "criticalPinCount": len(report["criticalPins"]),
+                    "swdio": report["criticalDisposition"]["swdio"],
+                    "swclk": report["criticalDisposition"]["swclk"],
+                    "executionGate": report["criticalDisposition"]["executionGate"],
+                    "usbPathsVerified": all(
+                        path["pathVerifiedFromRealTopology"]
+                        for path in report["actualUsbInterface"]["paths"]
+                    ),
+                }
+            )
+            return 0
         if args.command == "evaluate-eco":
             report = evaluate_real_topology(
                 topology_path=args.topology,
@@ -187,6 +219,7 @@ def main() -> int:
                 baseline_pcb_drc_path=args.baseline_pcb_drc,
                 candidate_erc_path=args.candidate_erc,
                 candidate_pcb_drc_path=args.candidate_pcb_drc,
+                critical_evidence_path=args.critical_evidence,
             )
             args.output.parent.mkdir(parents=True, exist_ok=True)
             args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

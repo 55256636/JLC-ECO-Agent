@@ -14,6 +14,7 @@
       "sha256": "e541b41a8fd94c6cd3a7ab025a8afc0dfa0e2ee6da1713cff5a6bd9e4ae76b3c"
     },
     "ncClassificationPath": "reports\\baseline\\calibration\\unconnected-pin-classification.json",
+    "criticalPinEvidencePath": "data\\datasheets\\critical_pin_evidence.json",
     "schematicSummary": {
       "bomItemCount": 16,
       "bomQuantityTotal": 37,
@@ -784,7 +785,10 @@
       "targetEvidence": {
         "page": 43,
         "sha256": "3ab26b64a6b9e64fdee8de4af901ee2ec35e6935f6887a51acbefe369a96b048"
-      }
+      },
+      "evidenceDisposition": "待人工确认",
+      "evidenceExecutionGate": "BLOCKED",
+      "evidenceReason": "资料具备同脚号与同功能的可核验证据，但工程师仍须确认电气/功能适用性。"
     },
     {
       "role": "VDD",
@@ -801,7 +805,10 @@
       "targetEvidence": {
         "page": 43,
         "sha256": "cfc023598082cbb85f722a3279321befff975c5c4edd9b50c1ff4fa4993be3db"
-      }
+      },
+      "evidenceDisposition": "待人工确认",
+      "evidenceExecutionGate": "BLOCKED",
+      "evidenceReason": "资料具备同脚号与同功能的可核验证据，但工程师仍须确认电气/功能适用性。"
     },
     {
       "role": "VDD",
@@ -818,7 +825,10 @@
       "targetEvidence": {
         "page": 44,
         "sha256": "98441ae9c0677085c1dae9eed5c8f7ec43c5116a26f82a2d23c96aa171a615a5"
-      }
+      },
+      "evidenceDisposition": "待人工确认",
+      "evidenceExecutionGate": "BLOCKED",
+      "evidenceReason": "资料具备同脚号与同功能的可核验证据，但工程师仍须确认电气/功能适用性。"
     },
     {
       "role": "VSS",
@@ -852,7 +862,10 @@
       "targetEvidence": {
         "page": 43,
         "sha256": "7f2ddc7694b8cdb683fb8e9798d295423c47b2a8a38bc67b7edd1f6ab3127dc1"
-      }
+      },
+      "evidenceDisposition": "待人工确认",
+      "evidenceExecutionGate": "BLOCKED",
+      "evidenceReason": "资料具备同脚号与同功能的可核验证据，但工程师仍须确认电气/功能适用性。"
     },
     {
       "role": "VSS",
@@ -869,7 +882,10 @@
       "targetEvidence": {
         "page": 43,
         "sha256": "f0680d0d3ff574ef9b6d7d3478d3bed08533f80ade27c868bec23898b5c3d7db"
-      }
+      },
+      "evidenceDisposition": "待人工确认",
+      "evidenceExecutionGate": "BLOCKED",
+      "evidenceReason": "资料具备同脚号与同功能的可核验证据，但工程师仍须确认电气/功能适用性。"
     },
     {
       "role": "VSS",
@@ -886,7 +902,10 @@
       "targetEvidence": {
         "page": 44,
         "sha256": "04e8be0b0777281bec3b6d0539266dfcd0c8f894072d30484b4e877cfb752dcb"
-      }
+      },
+      "evidenceDisposition": "待人工确认",
+      "evidenceExecutionGate": "BLOCKED",
+      "evidenceReason": "资料具备同脚号与同功能的可核验证据，但工程师仍须确认电气/功能适用性。"
     },
     {
       "role": "NRST",
@@ -903,7 +922,10 @@
       "targetEvidence": {
         "page": 42,
         "sha256": "cdd99f2c2a4f74243c0a23619ec6be6982dc3f76821549a3e4d50b43117e3001"
-      }
+      },
+      "evidenceDisposition": "待人工确认",
+      "evidenceExecutionGate": "BLOCKED",
+      "evidenceReason": "资料具备同脚号与同功能的可核验证据，但工程师仍须确认电气/功能适用性。"
     },
     {
       "role": "BOOT0",
@@ -920,7 +942,10 @@
       "targetEvidence": {
         "page": 44,
         "sha256": "f2b93e3d328140fc7321837825362981f9b464bd3845a21441e332f2cb16d9c2"
-      }
+      },
+      "evidenceDisposition": "待人工确认",
+      "evidenceExecutionGate": "BLOCKED",
+      "evidenceReason": "资料具备同脚号与同功能的可核验证据，但工程师仍须确认电气/功能适用性。"
     },
     {
       "role": "SWDIO",
@@ -937,7 +962,10 @@
       "targetEvidence": {
         "page": 43,
         "sha256": "5804cf0f5ffe7c0bad0a58f655b8bb1ea859f650f718f19b3dc11b2553822aa9"
-      }
+      },
+      "evidenceDisposition": "待人工确认",
+      "evidenceExecutionGate": "BLOCKED",
+      "evidenceReason": "两颗器件均与 JTAG/复用 GPIO 功能共享该脚；手册不证明固件调试模式已配置"
     },
     {
       "role": "SWCLK",
@@ -954,9 +982,221 @@
       "targetEvidence": {
         "page": 43,
         "sha256": "6e49b0dc2d273f1fcd30c2879698b18ce4d8e4dd54a2e1151a6347e44553d47f"
-      }
+      },
+      "evidenceDisposition": "待人工确认",
+      "evidenceExecutionGate": "BLOCKED",
+      "evidenceReason": "两颗器件均与 JTAG/复用 GPIO 功能共享该脚；手册不证明固件调试模式已配置"
     }
   ],
+  "criticalPinEvidenceDisposition": {
+    "swdio": "待人工确认",
+    "swclk": "待人工确认",
+    "executionGate": "BLOCKED",
+    "blockingReasons": [
+      "SWDIO/SWCLK are multiplexed with JTAG functions on both devices; firmware/debug-mode selection is not proven by pin tables.",
+      "No engineer approval has been recorded for the MCU substitution or the USART1-to-USART0 firmware migration."
+    ]
+  },
+  "actualUsbInterface": {
+    "summary": "The board routes USB-C D+/D- through CH340N; neither net is connected to replacement MCU U1. This is topology evidence, not a Datasheet claim.",
+    "paths": [
+      {
+        "net": "UD+",
+        "connector": {
+          "designator": "USB1",
+          "model": "KH-TYPE-C-16P",
+          "pins": [
+            "A6",
+            "B6"
+          ]
+        },
+        "usbBridge": {
+          "designator": "U4",
+          "model": "CH340N",
+          "pins": [
+            "1"
+          ]
+        },
+        "mcuPinsOnThisNet": [],
+        "pathVerifiedFromRealTopology": true,
+        "disposition": "保留原拓扑；不涉及 U1 引脚重映射",
+        "evidence": {
+          "topologySha256": "4c6fb9d5c6e92c2f888b96bbbb007491a996f2b91917605b1028002f9c25bcf6",
+          "connectedPins": [
+            {
+              "componentId": "gge8",
+              "designator": "U4",
+              "pinName": "UD+",
+              "pinNumber": "1"
+            },
+            {
+              "componentId": "gge5",
+              "designator": "USB1",
+              "pinName": "DP1",
+              "pinNumber": "A6"
+            },
+            {
+              "componentId": "gge5",
+              "designator": "USB1",
+              "pinName": "DP2",
+              "pinNumber": "B6"
+            }
+          ],
+          "confidence": 1.0
+        }
+      },
+      {
+        "net": "UD-",
+        "connector": {
+          "designator": "USB1",
+          "model": "KH-TYPE-C-16P",
+          "pins": [
+            "A7",
+            "B7"
+          ]
+        },
+        "usbBridge": {
+          "designator": "U4",
+          "model": "CH340N",
+          "pins": [
+            "2"
+          ]
+        },
+        "mcuPinsOnThisNet": [],
+        "pathVerifiedFromRealTopology": true,
+        "disposition": "保留原拓扑；不涉及 U1 引脚重映射",
+        "evidence": {
+          "topologySha256": "4c6fb9d5c6e92c2f888b96bbbb007491a996f2b91917605b1028002f9c25bcf6",
+          "connectedPins": [
+            {
+              "componentId": "gge8",
+              "designator": "U4",
+              "pinName": "UD-",
+              "pinNumber": "2"
+            },
+            {
+              "componentId": "gge5",
+              "designator": "USB1",
+              "pinName": "DN1",
+              "pinNumber": "A7"
+            },
+            {
+              "componentId": "gge5",
+              "designator": "USB1",
+              "pinName": "DN2",
+              "pinNumber": "B7"
+            }
+          ],
+          "confidence": 1.0
+        }
+      }
+    ]
+  },
+  "actualUartInterface": {
+    "summary": "The board routes MCU PA9_TX/PA10_RX to CH340N RXD/TXD. GD32 uses USART0 names on these pads where the source uses USART1; the physical pin roles exist, but firmware instance compatibility requires review.",
+    "paths": [
+      {
+        "net": "PA9_TX",
+        "mcuPin": "30",
+        "usbBridgePin": "7",
+        "sourceFunction": "USART1_TX",
+        "targetFunction": "USART0_TX",
+        "sourceFunctionPresent": true,
+        "targetFunctionPresent": true,
+        "pathVerifiedFromRealTopology": true,
+        "disposition": "待人工确认",
+        "executionGate": "BLOCKED",
+        "reason": "GD32 将 USART1 编号为 USART0；具体固件外设实例/波特率/驱动兼容性不由脚位手册证明。",
+        "sourceEvidence": {
+          "page": 31,
+          "pdfPage": 31,
+          "excerpt": "C9 | D10 | 30 | C7 | 42 | 68 | 21 | PA9 | I/O | FT | PA9 | USART1_TX(9)/ TIM1_CH2(9) | -",
+          "excerptSha256": "5e5a26c09a2f1ac98c618d07c8e5890cbc2654000e0ea54ab0373a1d2da4d7d0",
+          "confidence": 0.99
+        },
+        "targetEvidence": {
+          "page": 43,
+          "pdfPage": 44,
+          "excerpt": "PA9 | 30 | I/O | 5VT | Default: PA9 Alternate: USART0_TX, TIMER0_CH1",
+          "excerptSha256": "308f2e168c1adc7dcc6c3839aa648cfa40b200eee537e41619e3b22aee5e4b61",
+          "confidence": 0.99
+        },
+        "topologyEvidence": {
+          "topologySha256": "4c6fb9d5c6e92c2f888b96bbbb007491a996f2b91917605b1028002f9c25bcf6",
+          "connectedPins": [
+            {
+              "componentId": "gge19",
+              "designator": "H4",
+              "pinName": "15",
+              "pinNumber": "15"
+            },
+            {
+              "componentId": "gge1",
+              "designator": "U1",
+              "pinName": "PA9",
+              "pinNumber": "30"
+            },
+            {
+              "componentId": "gge8",
+              "designator": "U4",
+              "pinName": "RXD",
+              "pinNumber": "7"
+            }
+          ]
+        }
+      },
+      {
+        "net": "PA10_RX",
+        "mcuPin": "31",
+        "usbBridgePin": "6",
+        "sourceFunction": "USART1_RX",
+        "targetFunction": "USART0_RX",
+        "sourceFunctionPresent": true,
+        "targetFunctionPresent": true,
+        "pathVerifiedFromRealTopology": true,
+        "disposition": "待人工确认",
+        "executionGate": "BLOCKED",
+        "reason": "GD32 将 USART1 编号为 USART0；具体固件外设实例/波特率/驱动兼容性不由脚位手册证明。",
+        "sourceEvidence": {
+          "page": 31,
+          "pdfPage": 31,
+          "excerpt": "D10 | C12 | 31 | C6 | 43 | 69 | 22 | PA10 | I/O | FT | PA10 | USART1_RX(9)/ TIM1_CH3(9) | -",
+          "excerptSha256": "b90fd62e8fc967eec013d22fcb3be8b2f6dbd7290d1f4df092073515d9c4c92b",
+          "confidence": 0.99
+        },
+        "targetEvidence": {
+          "page": 43,
+          "pdfPage": 44,
+          "excerpt": "PA10 | 31 | I/O | 5VT | Default: PA10 Alternate: USART0_RX, TIMER0_CH2",
+          "excerptSha256": "3340d856b13e2cdd3e794a785796e7f13ff60497a01df2ed3bb935c4b4f3ccec",
+          "confidence": 0.99
+        },
+        "topologyEvidence": {
+          "topologySha256": "4c6fb9d5c6e92c2f888b96bbbb007491a996f2b91917605b1028002f9c25bcf6",
+          "connectedPins": [
+            {
+              "componentId": "gge19",
+              "designator": "H4",
+              "pinName": "14",
+              "pinNumber": "14"
+            },
+            {
+              "componentId": "gge1",
+              "designator": "U1",
+              "pinName": "PA10",
+              "pinNumber": "31"
+            },
+            {
+              "componentId": "gge8",
+              "designator": "U4",
+              "pinName": "TXD",
+              "pinNumber": "6"
+            }
+          ]
+        }
+      }
+    ]
+  },
   "ncClassification": {
     "actualUnconnectedPinCount": 18,
     "classifiedPinCount": 18,

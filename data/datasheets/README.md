@@ -11,6 +11,8 @@
 
 解析器从厂商 pin-definition 表格读取 LQFP48/`GD32F103Cx LQFP48` 列，严格要求 pin 1–48 各出现且仅出现一次；页码或引脚不唯一时命令失败，不输出通过证据。当前表格行被完整结构化提取时记录 0.99 置信度。任何有复用功能或 alternate/remap 的 GPIO 都标为 `pending_review`；此标记要求把实际拓扑信号与功能模式交由工程师核对。它不是两厂芯片互换兼容结论，`documented` 也仅表示该脚的表格定义有据可查，不等价于映射已获批准。
 
+关键引脚与板级接口的独立审查结果见 `critical_pin_evidence.json` 和 `CRITICAL_PIN_EVIDENCE.md`。证据绑定到真实 `project_topology.json` 与上述逐脚 PDF 摘录；源/目标的 `pending_review` 标记原样保留。即使脚号、LQFP48 封装、功能和摘录哈希均匹配，裁决也仅为“待人工确认”，执行门仍为 `BLOCKED`。
+
 复现：在仓库根目录安装 `pip install -e ".[pdf,test]"`，分别执行：
 
 ```powershell

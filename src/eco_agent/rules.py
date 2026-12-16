@@ -210,6 +210,7 @@ def evaluate_real_topology(
     baseline_pcb_drc_path: Path,
     candidate_erc_path: Path | None = None,
     candidate_pcb_drc_path: Path | None = None,
+    critical_evidence_path: Path | None = None,
 ) -> dict[str, Any]:
     """Evaluate the real 37-component project and fail closed on uncertainty."""
     topology_path = Path(topology_path)
@@ -219,6 +220,12 @@ def evaluate_real_topology(
     nc = _read(nc_classification_path)
     if (candidate_erc_path is None) != (candidate_pcb_drc_path is None):
         raise ValueError("Post-ECO ERC and PCB DRC reports must be supplied together.")
+    critical_evidence = _read(critical_evidence_path) if critical_evidence_path else None
+    if critical_evidence is not None:
+        if critical_evidence.get("project", {}).get("topologySha256") != _sha256(topology_path):
+            raise ValueError("Critical-pin evidence was generated from a different real topology.")
+        if critical_evidence.get("criticalDisposition", {}).get("executionGate") != "BLOCKED":
+            raise ValueError("Critical-pin evidence must preserve the execution BLOCKED gate.")
     nc_topology_hash = nc.get("source", {}).get("entryTopologySha256")
     if nc_topology_hash and nc_topology_hash != _sha256(topology_path):
         raise ValueError("NC classification was generated from a different topology file.")
@@ -341,6 +348,17 @@ def evaluate_real_topology(
                 }
             )
 
+    evidence_by_pair = {
+        (str(item.get("role")), str(item.get("pinNumber"))): item
+        for item in (critical_evidence or {}).get("criticalPins", [])
+    }
+    for check in critical:
+        evidence = evidence_by_pair.get((str(check.get("role")), str(check.get("pin"))))
+        if evidence:
+            check["evidenceDisposition"] = evidence.get("disposition")
+            check["evidenceExecutionGate"] = evidence.get("executionGate")
+            check["evidenceReason"] = evidence.get("reason")
+
     nc_actual = [
         {"designator": component["designator"], "pinNumber": str(pin["number"])}
         for component in schematic_components
@@ -380,11 +398,15 @@ def evaluate_real_topology(
             "sourceDatasheet": {"partNumber": source_pins["partNumber"], "sha256": source_pdf_sha},
             "targetDatasheet": {"partNumber": target_pins["partNumber"], "sha256": target_pdf_sha},
             "ncClassificationPath": str(nc_classification_path),
+            "criticalPinEvidencePath": str(critical_evidence_path) if critical_evidence_path else None,
             "schematicSummary": topology["schematic"]["summary"],
         },
         "sourceComponent": {"designator": source_mcu["designator"], "model": source_mcu["model"], "footprint": source_mcu["footprint"]},
         "proposedPinMappings": pin_mappings,
         "criticalPinChecks": critical,
+        "criticalPinEvidenceDisposition": critical_evidence.get("criticalDisposition") if critical_evidence else None,
+        "actualUsbInterface": critical_evidence.get("actualUsbInterface") if critical_evidence else None,
+        "actualUartInterface": critical_evidence.get("actualUartInterface") if critical_evidence else None,
         "ncClassification": {
             "actualUnconnectedPinCount": len(nc_actual),
             "classifiedPinCount": len(nc_declared),
