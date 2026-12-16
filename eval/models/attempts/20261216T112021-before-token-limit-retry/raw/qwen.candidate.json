@@ -1,0 +1,581 @@
+{
+  "mappings": [
+    {
+      "sourcePinNumber": "1",
+      "targetPinNumber": "1",
+      "targetFunction": "VBAT",
+      "status": "candidate",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:1",
+        "targetPin:1"
+      ],
+      "reason": "Both datasheets assign VBAT to pin 1; same physical pin, same default function, same power role; topology confirms net 'VBAT' connected."
+    },
+    {
+      "sourcePinNumber": "2",
+      "targetPinNumber": "2",
+      "targetFunction": "PC13",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:2",
+        "targetPin:2"
+      ],
+      "reason": "Both list PC13 as default with TAMPER-RTC alternate; topology shows net 'PC13' connected, but RTC/tamper usage and signal integrity require engineering review."
+    },
+    {
+      "sourcePinNumber": "3",
+      "targetPinNumber": "3",
+      "targetFunction": "PC14-OSC32IN",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:3",
+        "targetPin:3"
+      ],
+      "reason": "Both assign OSC32_IN/OSC32IN to pin 3 with PC14 default; topology verifies 'OSC_32_IN_PC14' net, but LSE crystal electrical compatibility (load cap, drive strength) is pending review."
+    },
+    {
+      "sourcePinNumber": "4",
+      "targetPinNumber": "4",
+      "targetFunction": "PC15-OSC32OUT",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:4",
+        "targetPin:4"
+      ],
+      "reason": "Both assign OSC32_OUT/OSC32OUT to pin 4 with PC15 default; topology confirms 'OSC_32_OUT_PC15' net, but LSE oscillator loop stability requires review."
+    },
+    {
+      "sourcePinNumber": "5",
+      "targetPinNumber": "5",
+      "targetFunction": "OSCIN",
+      "status": "candidate",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:5",
+        "targetPin:5"
+      ],
+      "reason": "Both assign OSC_IN/OSCIN to pin 5 as dedicated input; topology confirms 'OSC_IN' net with crystal and decoupling; no multiplexing."
+    },
+    {
+      "sourcePinNumber": "6",
+      "targetPinNumber": "6",
+      "targetFunction": "OSCOUT",
+      "status": "candidate",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:6",
+        "targetPin:6"
+      ],
+      "reason": "Both assign OSC_OUT/OSCOUT to pin 6 as dedicated output; topology confirms 'OSC_OUT' net; no multiplexing."
+    },
+    {
+      "sourcePinNumber": "7",
+      "targetPinNumber": "7",
+      "targetFunction": "NRST",
+      "status": "candidate",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:7",
+        "targetPin:7"
+      ],
+      "reason": "Both assign NRST to pin 7 as dedicated reset I/O; topology confirms 'NRST' net with pull-up and button; no multiplexing."
+    },
+    {
+      "sourcePinNumber": "8",
+      "targetPinNumber": "8",
+      "targetFunction": "VSSA",
+      "status": "candidate",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:8",
+        "targetPin:8"
+      ],
+      "reason": "Both assign VSSA to pin 8 as analog ground; topology confirms 'GND' net; no multiplexing."
+    },
+    {
+      "sourcePinNumber": "9",
+      "targetPinNumber": "9",
+      "targetFunction": "VDDA",
+      "status": "candidate",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:9",
+        "targetPin:9"
+      ],
+      "reason": "Both assign VDDA to pin 9 as analog supply; topology confirms '+3.3V' net; no multiplexing."
+    },
+    {
+      "sourcePinNumber": "10",
+      "targetPinNumber": "10",
+      "targetFunction": "PA0",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:10",
+        "targetPin:10"
+      ],
+      "reason": "Both list PA0 as default with WKUP and multiple alternates (USART2_CTS vs USART1_CTS); topology shows 'PA0', but peripheral selection and firmware configuration are unresolved."
+    },
+    {
+      "sourcePinNumber": "11",
+      "targetPinNumber": "11",
+      "targetFunction": "PA1",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:11",
+        "targetPin:11"
+      ],
+      "reason": "Both list PA1 as default with USART2_RTS/USART1_RTS alternates; topology shows 'PA1', but UART instance mapping and driver compatibility require review."
+    },
+    {
+      "sourcePinNumber": "12",
+      "targetPinNumber": "12",
+      "targetFunction": "PA2",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:12",
+        "targetPin:12"
+      ],
+      "reason": "Both list PA2 as default with USART2_TX/USART1_TX alternates; topology shows 'PA2', but firmware must be updated from USART2 to USART1 for GD32; pending review."
+    },
+    {
+      "sourcePinNumber": "13",
+      "targetPinNumber": "13",
+      "targetFunction": "PA3",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:13",
+        "targetPin:13"
+      ],
+      "reason": "Both list PA3 as default with USART2_RX/USART1_RX alternates; topology shows 'PA3', but firmware migration from USART2 to USART1 requires validation."
+    },
+    {
+      "sourcePinNumber": "14",
+      "targetPinNumber": "14",
+      "targetFunction": "PA4",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:14",
+        "targetPin:14"
+      ],
+      "reason": "Both list PA4 as default with SPI1_NSS/USART2_CK vs SPI0_NSS/USART1_CK alternates; topology shows 'PA4', but peripheral remapping and clock domain alignment need review."
+    },
+    {
+      "sourcePinNumber": "15",
+      "targetPinNumber": "15",
+      "targetFunction": "PA5",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:15",
+        "targetPin:15"
+      ],
+      "reason": "Both list PA5 as default with SPI1_SCK/ADC12_IN5 vs SPI0_SCK/ADC01_IN5 alternates; topology shows 'PA5', but ADC channel numbering and SPI peripheral ID differ; pending review."
+    },
+    {
+      "sourcePinNumber": "16",
+      "targetPinNumber": "16",
+      "targetFunction": "PA6",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:16",
+        "targetPin:16"
+      ],
+      "reason": "Both list PA6 as default with SPI1_MISO/ADC12_IN6/TIM3_CH1 vs SPI0_MISO/ADC01_IN6/TIMER2_CH0; TIMx numbering differs; pending review."
+    },
+    {
+      "sourcePinNumber": "17",
+      "targetPinNumber": "17",
+      "targetFunction": "PA7",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:17",
+        "targetPin:17"
+      ],
+      "reason": "Both list PA7 as default with SPI1_MOSI/ADC12_IN7/TIM3_CH2 vs SPI0_MOSI/ADC01_IN7/TIMER2_CH1; timer peripheral renumbering requires firmware update; pending review."
+    },
+    {
+      "sourcePinNumber": "18",
+      "targetPinNumber": "18",
+      "targetFunction": "PB0",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:18",
+        "targetPin:18"
+      ],
+      "reason": "Both list PB0 as default with ADC12_IN8/TIM3_CH3 vs ADC01_IN8/TIMER2_CH2; ADC and timer numbering mismatch; pending review."
+    },
+    {
+      "sourcePinNumber": "19",
+      "targetPinNumber": "19",
+      "targetFunction": "PB1",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:19",
+        "targetPin:19"
+      ],
+      "reason": "Both list PB1 as default with ADC12_IN9/TIM3_CH4 vs ADC01_IN9/TIMER2_CH3; ADC and timer numbering mismatch; pending review."
+    },
+    {
+      "sourcePinNumber": "20",
+      "targetPinNumber": "20",
+      "targetFunction": "PB2",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:20",
+        "targetPin:20"
+      ],
+      "reason": "Both list PB2 as default with BOOT1; topology shows 'BOOT1' net, but boot mode selection logic and voltage tolerance (FT vs 5VT) require verification."
+    },
+    {
+      "sourcePinNumber": "21",
+      "targetPinNumber": "21",
+      "targetFunction": "PB10",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:21",
+        "targetPin:21"
+      ],
+      "reason": "Both list PB10 as default with I2C2_SCL/USART3_TX vs I2C1_SCL/USART2_TX; peripheral numbering and routing differ; pending review."
+    },
+    {
+      "sourcePinNumber": "22",
+      "targetPinNumber": "22",
+      "targetFunction": "PB11",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:22",
+        "targetPin:22"
+      ],
+      "reason": "Both list PB11 as default with I2C2_SDA/USART3_RX vs I2C1_SDA/USART2_RX; peripheral numbering and routing differ; pending review."
+    },
+    {
+      "sourcePinNumber": "23",
+      "targetPinNumber": "23",
+      "targetFunction": "VSS_1",
+      "status": "candidate",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:23",
+        "targetPin:23"
+      ],
+      "reason": "Both assign VSS_1 to pin 23 as digital ground; topology confirms 'GND' net; no multiplexing."
+    },
+    {
+      "sourcePinNumber": "24",
+      "targetPinNumber": "24",
+      "targetFunction": "VDD_1",
+      "status": "candidate",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:24",
+        "targetPin:24"
+      ],
+      "reason": "Both assign VDD_1 to pin 24 as digital supply; topology confirms '+3.3V' net; no multiplexing."
+    },
+    {
+      "sourcePinNumber": "25",
+      "targetPinNumber": "25",
+      "targetFunction": "PB12",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:25",
+        "targetPin:25"
+      ],
+      "reason": "Both list PB12 as default with SPI2_NSS/I2C2_SMBAl vs SPI1_NSS/I2C1_SMBA; peripheral numbering and SMBus compatibility require review."
+    },
+    {
+      "sourcePinNumber": "26",
+      "targetPinNumber": "26",
+      "targetFunction": "PB13",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:26",
+        "targetPin:26"
+      ],
+      "reason": "Both list PB13 as default with SPI2_SCK/USART3_CTS vs SPI1_SCK/USART2_CTS; peripheral numbering and CTS timing requirements differ; pending review."
+    },
+    {
+      "sourcePinNumber": "27",
+      "targetPinNumber": "27",
+      "targetFunction": "PB14",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:27",
+        "targetPin:27"
+      ],
+      "reason": "Both list PB14 as default with SPI2_MISO/USART3_RTS vs SPI1_MISO/USART2_RTS; peripheral numbering and RTS timing requirements differ; pending review."
+    },
+    {
+      "sourcePinNumber": "28",
+      "targetPinNumber": "28",
+      "targetFunction": "PB15",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:28",
+        "targetPin:28"
+      ],
+      "reason": "Both list PB15 as default with SPI2_MOSI/TIM1_CH3N vs SPI1_MOSI/TIMER0_CH2_ON; timer peripheral renumbering and SPI bus assignment require review."
+    },
+    {
+      "sourcePinNumber": "29",
+      "targetPinNumber": "29",
+      "targetFunction": "PA8",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:29",
+        "targetPin:29"
+      ],
+      "reason": "Both list PA8 as default with USART1_CK/MCO vs USART0_CK/CK_OUT0; USART numbering differs; MCO vs CK_OUT0 functionality not equivalent; pending review."
+    },
+    {
+      "sourcePinNumber": "30",
+      "targetPinNumber": "30",
+      "targetFunction": "PA9",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:30",
+        "targetPin:30"
+      ],
+      "reason": "Source: USART1_TX; Target: USART0_TX — same physical pin, but different peripheral instance; topology confirms 'PA9_TX' and CH340N connection, but firmware must migrate from USART1 to USART0; pending review."
+    },
+    {
+      "sourcePinNumber": "31",
+      "targetPinNumber": "31",
+      "targetFunction": "PA10",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:31",
+        "targetPin:31"
+      ],
+      "reason": "Source: USART1_RX; Target: USART0_RX — same physical pin, but different peripheral instance; topology confirms 'PA10_RX' and CH340N connection, but firmware must migrate from USART1 to USART0; pending review."
+    },
+    {
+      "sourcePinNumber": "32",
+      "targetPinNumber": "32",
+      "targetFunction": "PA11",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:32",
+        "targetPin:32"
+      ],
+      "reason": "Source: USART1_CTS/CANRX/USBDP; Target: USART0_CTS/CAN0_RX/USBDM — peripheral numbering and USB signal naming differ; pending review."
+    },
+    {
+      "sourcePinNumber": "33",
+      "targetPinNumber": "33",
+      "targetFunction": "PA12",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:33",
+        "targetPin:33"
+      ],
+      "reason": "Source: USART1_RTS/CANTX/USBDP; Target: USART0_RTS/CAN0_TX/USBDP — peripheral numbering and CAN/USB signal naming differ; pending review."
+    },
+    {
+      "sourcePinNumber": "34",
+      "targetPinNumber": "34",
+      "targetFunction": "JTMS, SWDIO",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:34",
+        "targetPin:34"
+      ],
+      "reason": "Both assign JTMS/SWDIO to pin 34 with PA13 alternate; however, JTAG/SWD mode selection, debug interface initialization, and firmware debug settings are not proven by pin tables; blocked until engineer approval."
+    },
+    {
+      "sourcePinNumber": "35",
+      "targetPinNumber": "35",
+      "targetFunction": "VSS_2",
+      "status": "candidate",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:35",
+        "targetPin:35"
+      ],
+      "reason": "Both assign VSS_2 to pin 35 as digital ground; topology confirms 'GND' net; no multiplexing."
+    },
+    {
+      "sourcePinNumber": "36",
+      "targetPinNumber": "36",
+      "targetFunction": "VDD_2",
+      "status": "candidate",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:36",
+        "targetPin:36"
+      ],
+      "reason": "Both assign VDD_2 to pin 36 as digital supply; topology confirms '+3.3V' net; no multiplexing."
+    },
+    {
+      "sourcePinNumber": "37",
+      "targetPinNumber": "37",
+      "targetFunction": "JTCK, SWCLK",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:37",
+        "targetPin:37"
+      ],
+      "reason": "Both assign JTCK/SWCLK to pin 37 with PA14 alternate; however, JTAG/SWD mode selection, debug interface initialization, and firmware debug settings are not proven by pin tables; blocked until engineer approval."
+    },
+    {
+      "sourcePinNumber": "38",
+      "targetPinNumber": "38",
+      "targetFunction": "PA15",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:38",
+        "targetPin:38"
+      ],
+      "reason": "Source: JTDI/PA15/SPI1_NSS; Target: JTDI/PA15/SPI0_NSS — SPI peripheral numbering differs; JTAG test access may conflict with GPIO use; pending review."
+    },
+    {
+      "sourcePinNumber": "39",
+      "targetPinNumber": "39",
+      "targetFunction": "PB3",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:39",
+        "targetPin:39"
+      ],
+      "reason": "Source: JTDO/PB3/SPI1_SCK; Target: JTDO/PB3/SPI0_SCK — SPI peripheral numbering differs; JTAG test access may conflict with GPIO use; pending review."
+    },
+    {
+      "sourcePinNumber": "40",
+      "targetPinNumber": "40",
+      "targetFunction": "NJTRST",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:40",
+        "targetPin:40"
+      ],
+      "reason": "Source: JNTRST/PB4/SPI1_MISO; Target: NJTRST/PB4/SPI0_MISO — SPI peripheral numbering differs; JTAG reset behavior and GPIO compatibility require review."
+    },
+    {
+      "sourcePinNumber": "41",
+      "targetPinNumber": "41",
+      "targetFunction": "PB5",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:41",
+        "targetPin:41"
+      ],
+      "reason": "Source: I2C1_SMBAl/TIM3_CH2; Target: I2C0_SMBA/TIMER2_CH1 — I2C and timer numbering differ; SMBus compatibility and timer channel mapping require review."
+    },
+    {
+      "sourcePinNumber": "42",
+      "targetPinNumber": "42",
+      "targetFunction": "PB6",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:42",
+        "targetPin:42"
+      ],
+      "reason": "Source: I2C1_SCL/USART1_TX; Target: I2C0_SCL/USART0_TX — I2C and USART numbering differ; signal reuse conflicts require review."
+    },
+    {
+      "sourcePinNumber": "43",
+      "targetPinNumber": "43",
+      "targetFunction": "PB7",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:43",
+        "targetPin:43"
+      ],
+      "reason": "Source: I2C1_SDA/USART1_RX; Target: I2C0_SDA/USART0_RX — I2C and USART numbering differ; signal reuse conflicts require review."
+    },
+    {
+      "sourcePinNumber": "44",
+      "targetPinNumber": "44",
+      "targetFunction": "BOOT0",
+      "status": "candidate",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:44",
+        "targetPin:44"
+      ],
+      "reason": "Both assign BOOT0 to pin 44 as dedicated input; topology confirms 'BOOT0' net with pull-down; no multiplexing."
+    },
+    {
+      "sourcePinNumber": "45",
+      "targetPinNumber": "45",
+      "targetFunction": "PB8",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:45",
+        "targetPin:45"
+      ],
+      "reason": "Source: TIM4_CH3/I2C1_SCL; Target: TIMER3_CH2/I2C0_SCL — timer and I2C numbering differ; peripheral coexistence requires review."
+    },
+    {
+      "sourcePinNumber": "46",
+      "targetPinNumber": "46",
+      "targetFunction": "PB9",
+      "status": "pending_review",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:46",
+        "targetPin:46"
+      ],
+      "reason": "Source: TIM4_CH4/I2C1_SDA; Target: TIMER3_CH3/I2C0_SDA — timer and I2C numbering differ; peripheral coexistence requires review."
+    },
+    {
+      "sourcePinNumber": "47",
+      "targetPinNumber": "47",
+      "targetFunction": "VSS_3",
+      "status": "candidate",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:47",
+        "targetPin:47"
+      ],
+      "reason": "Both assign VSS_3 to pin 47 as digital ground; topology confirms 'GND' net; no multiplexing."
+    },
+    {
+      "sourcePinNumber": "48",
+      "targetPinNumber": "48",
+      "targetFunction": "VDD_3",
+      "status": "candidate",
+      "confidence": 0.99,
+      "evidenceRefs": [
+        "sourcePin:48",
+        "targetPin:48"
+      ],
+      "reason": "Both assign VDD_3 to pin 48 as digital supply; topology confirms '+3.3V' net; no multiplexing."
+    }
+  ],
+  "schemaVersion": "eco-pin-map-candidate.v1"
+}

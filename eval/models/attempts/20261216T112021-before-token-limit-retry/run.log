@@ -1,0 +1,2 @@
+provider=deepseek event=failed error=JSONDecodeError detail=Unterminated string starting at: line 289 column 17 (char 9186)
+provider=qwen event=completed model=qwen-plus latency_ms=131204 prompt_tokens=74160 completion_tokens=5537

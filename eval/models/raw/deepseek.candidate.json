@@ -1,0 +1,581 @@
+{
+  "mappings": [
+    {
+      "confidence": 0.85,
+      "evidenceRefs": [
+        "sourcePin:1",
+        "targetPin:1"
+      ],
+      "reason": "Same LQFP48 pin 1 and both datasheets document VBAT; backup-supply electrical conditions still require engineer confirmation.",
+      "sourcePinNumber": "1",
+      "status": "pending_review",
+      "targetFunction": "VBAT",
+      "targetPinNumber": "1"
+    },
+    {
+      "confidence": 0.65,
+      "evidenceRefs": [
+        "sourcePin:2",
+        "targetPin:2"
+      ],
+      "reason": "Same physical pin and PC13/TAMPER-RTC mux exists on both devices; firmware pin-function selection is not proven.",
+      "sourcePinNumber": "2",
+      "status": "pending_review",
+      "targetFunction": "PC13-TAMPER-RTC",
+      "targetPinNumber": "2"
+    },
+    {
+      "confidence": 0.55,
+      "evidenceRefs": [
+        "sourcePin:3",
+        "targetPin:3"
+      ],
+      "reason": "PC14/OSC32_IN is muxed and the 32.768 kHz LSE path is present; oscillator electrical/load compatibility requires review.",
+      "sourcePinNumber": "3",
+      "status": "pending_review",
+      "targetFunction": "PC14-OSC32IN",
+      "targetPinNumber": "3"
+    },
+    {
+      "confidence": 0.55,
+      "evidenceRefs": [
+        "sourcePin:4",
+        "targetPin:4"
+      ],
+      "reason": "PC15/OSC32_OUT is muxed and the 32.768 kHz LSE path is present; oscillator electrical/load compatibility requires review.",
+      "sourcePinNumber": "4",
+      "status": "pending_review",
+      "targetFunction": "PC15-OSC32OUT",
+      "targetPinNumber": "4"
+    },
+    {
+      "confidence": 0.55,
+      "evidenceRefs": [
+        "sourcePin:5",
+        "targetPin:5"
+      ],
+      "reason": "OSC_IN to OSCIN matches on the same pin and X2 path is verified, but HSE electrical/load compatibility is not proven by pin tables.",
+      "sourcePinNumber": "5",
+      "status": "pending_review",
+      "targetFunction": "OSCIN",
+      "targetPinNumber": "5"
+    },
+    {
+      "confidence": 0.55,
+      "evidenceRefs": [
+        "sourcePin:6",
+        "targetPin:6"
+      ],
+      "reason": "OSC_OUT to OSCOUT matches on the same pin and X2 path is verified, but HSE electrical/load compatibility is not proven by pin tables.",
+      "sourcePinNumber": "6",
+      "status": "pending_review",
+      "targetFunction": "OSCOUT",
+      "targetPinNumber": "6"
+    },
+    {
+      "confidence": 0.8,
+      "evidenceRefs": [
+        "sourcePin:7",
+        "targetPin:7"
+      ],
+      "reason": "Same pin and both datasheets document NRST; reset electrical compatibility and board reset-network suitability remain for engineer review.",
+      "sourcePinNumber": "7",
+      "status": "pending_review",
+      "targetFunction": "NRST",
+      "targetPinNumber": "7"
+    },
+    {
+      "confidence": 0.85,
+      "evidenceRefs": [
+        "sourcePin:8",
+        "targetPin:8"
+      ],
+      "reason": "Same pin and both datasheets document VSSA; analog-ground electrical conditions still require confirmation.",
+      "sourcePinNumber": "8",
+      "status": "pending_review",
+      "targetFunction": "VSSA",
+      "targetPinNumber": "8"
+    },
+    {
+      "confidence": 0.85,
+      "evidenceRefs": [
+        "sourcePin:9",
+        "targetPin:9"
+      ],
+      "reason": "Same pin and both datasheets document VDDA; analog-supply electrical conditions still require confirmation.",
+      "sourcePinNumber": "9",
+      "status": "pending_review",
+      "targetFunction": "VDDA",
+      "targetPinNumber": "9"
+    },
+    {
+      "confidence": 0.65,
+      "evidenceRefs": [
+        "sourcePin:10",
+        "targetPin:10"
+      ],
+      "reason": "PA0/WKUP is multiplexed on both devices; firmware function selection and peripheral remapping are not proven.",
+      "sourcePinNumber": "10",
+      "status": "pending_review",
+      "targetFunction": "PA0-WKUP",
+      "targetPinNumber": "10"
+    },
+    {
+      "confidence": 0.65,
+      "evidenceRefs": [
+        "sourcePin:11",
+        "targetPin:11"
+      ],
+      "reason": "PA1 is multiplexed on both devices; firmware function selection and peripheral remapping are not proven.",
+      "sourcePinNumber": "11",
+      "status": "pending_review",
+      "targetFunction": "PA1",
+      "targetPinNumber": "11"
+    },
+    {
+      "confidence": 0.6,
+      "evidenceRefs": [
+        "sourcePin:12",
+        "targetPin:12"
+      ],
+      "reason": "PA2 is multiplexed and the serial peripheral numbering/remap differs between datasheets; firmware selection requires review.",
+      "sourcePinNumber": "12",
+      "status": "pending_review",
+      "targetFunction": "PA2",
+      "targetPinNumber": "12"
+    },
+    {
+      "confidence": 0.6,
+      "evidenceRefs": [
+        "sourcePin:13",
+        "targetPin:13"
+      ],
+      "reason": "PA3 is multiplexed and the serial peripheral numbering/remap differs between datasheets; firmware selection requires review.",
+      "sourcePinNumber": "13",
+      "status": "pending_review",
+      "targetFunction": "PA3",
+      "targetPinNumber": "13"
+    },
+    {
+      "confidence": 0.65,
+      "evidenceRefs": [
+        "sourcePin:14",
+        "targetPin:14"
+      ],
+      "reason": "PA4 is multiplexed on both devices; firmware SPI/USART selection and remap behavior are not proven.",
+      "sourcePinNumber": "14",
+      "status": "pending_review",
+      "targetFunction": "PA4",
+      "targetPinNumber": "14"
+    },
+    {
+      "confidence": 0.65,
+      "evidenceRefs": [
+        "sourcePin:15",
+        "targetPin:15"
+      ],
+      "reason": "PA5 is multiplexed on both devices; firmware SPI/ADC selection and remap behavior are not proven.",
+      "sourcePinNumber": "15",
+      "status": "pending_review",
+      "targetFunction": "PA5",
+      "targetPinNumber": "15"
+    },
+    {
+      "confidence": 0.65,
+      "evidenceRefs": [
+        "sourcePin:16",
+        "targetPin:16"
+      ],
+      "reason": "PA6 is multiplexed on both devices; firmware SPI/ADC/timer selection and remap behavior are not proven.",
+      "sourcePinNumber": "16",
+      "status": "pending_review",
+      "targetFunction": "PA6",
+      "targetPinNumber": "16"
+    },
+    {
+      "confidence": 0.65,
+      "evidenceRefs": [
+        "sourcePin:17",
+        "targetPin:17"
+      ],
+      "reason": "PA7 is multiplexed on both devices; firmware SPI/ADC/timer selection and remap behavior are not proven.",
+      "sourcePinNumber": "17",
+      "status": "pending_review",
+      "targetFunction": "PA7",
+      "targetPinNumber": "17"
+    },
+    {
+      "confidence": 0.65,
+      "evidenceRefs": [
+        "sourcePin:18",
+        "targetPin:18"
+      ],
+      "reason": "PB0 is multiplexed on both devices; firmware ADC/timer selection and remap behavior are not proven.",
+      "sourcePinNumber": "18",
+      "status": "pending_review",
+      "targetFunction": "PB0",
+      "targetPinNumber": "18"
+    },
+    {
+      "confidence": 0.65,
+      "evidenceRefs": [
+        "sourcePin:19",
+        "targetPin:19"
+      ],
+      "reason": "PB1 is multiplexed on both devices; firmware ADC/timer selection and remap behavior are not proven.",
+      "sourcePinNumber": "19",
+      "status": "pending_review",
+      "targetFunction": "PB1",
+      "targetPinNumber": "19"
+    },
+    {
+      "confidence": 0.6,
+      "evidenceRefs": [
+        "sourcePin:20",
+        "targetPin:20"
+      ],
+      "reason": "PB2/BOOT1 shares boot and GPIO roles on both devices; boot-strapping behavior and firmware use require review.",
+      "sourcePinNumber": "20",
+      "status": "pending_review",
+      "targetFunction": "PB2",
+      "targetPinNumber": "20"
+    },
+    {
+      "confidence": 0.65,
+      "evidenceRefs": [
+        "sourcePin:21",
+        "targetPin:21"
+      ],
+      "reason": "PB10 is multiplexed on both devices; firmware I2C/USART/timer selection and remap behavior are not proven.",
+      "sourcePinNumber": "21",
+      "status": "pending_review",
+      "targetFunction": "PB10",
+      "targetPinNumber": "21"
+    },
+    {
+      "confidence": 0.65,
+      "evidenceRefs": [
+        "sourcePin:22",
+        "targetPin:22"
+      ],
+      "reason": "PB11 is multiplexed on both devices; firmware I2C/USART/timer selection and remap behavior are not proven.",
+      "sourcePinNumber": "22",
+      "status": "pending_review",
+      "targetFunction": "PB11",
+      "targetPinNumber": "22"
+    },
+    {
+      "confidence": 0.85,
+      "evidenceRefs": [
+        "sourcePin:23",
+        "targetPin:23"
+      ],
+      "reason": "Same pin and both datasheets document VSS_1; ground electrical conditions still require confirmation.",
+      "sourcePinNumber": "23",
+      "status": "pending_review",
+      "targetFunction": "VSS_1",
+      "targetPinNumber": "23"
+    },
+    {
+      "confidence": 0.85,
+      "evidenceRefs": [
+        "sourcePin:24",
+        "targetPin:24"
+      ],
+      "reason": "Same pin and both datasheets document VDD_1; supply electrical conditions still require confirmation.",
+      "sourcePinNumber": "24",
+      "status": "pending_review",
+      "targetFunction": "VDD_1",
+      "targetPinNumber": "24"
+    },
+    {
+      "confidence": 0.65,
+      "evidenceRefs": [
+        "sourcePin:25",
+        "targetPin:25"
+      ],
+      "reason": "PB12 is multiplexed on both devices; firmware SPI/I2C/USART/timer selection and remap behavior are not proven.",
+      "sourcePinNumber": "25",
+      "status": "pending_review",
+      "targetFunction": "PB12",
+      "targetPinNumber": "25"
+    },
+    {
+      "confidence": 0.65,
+      "evidenceRefs": [
+        "sourcePin:26",
+        "targetPin:26"
+      ],
+      "reason": "PB13 is multiplexed on both devices; firmware SPI/I2C/USART/timer selection and remap behavior are not proven.",
+      "sourcePinNumber": "26",
+      "status": "pending_review",
+      "targetFunction": "PB13",
+      "targetPinNumber": "26"
+    },
+    {
+      "confidence": 0.65,
+      "evidenceRefs": [
+        "sourcePin:27",
+        "targetPin:27"
+      ],
+      "reason": "PB14 is multiplexed on both devices; firmware SPI/I2C/USART/timer selection and remap behavior are not proven.",
+      "sourcePinNumber": "27",
+      "status": "pending_review",
+      "targetFunction": "PB14",
+      "targetPinNumber": "27"
+    },
+    {
+      "confidence": 0.65,
+      "evidenceRefs": [
+        "sourcePin:28",
+        "targetPin:28"
+      ],
+      "reason": "PB15 is multiplexed on both devices; firmware SPI/timer selection and remap behavior are not proven.",
+      "sourcePinNumber": "28",
+      "status": "pending_review",
+      "targetFunction": "PB15",
+      "targetPinNumber": "28"
+    },
+    {
+      "confidence": 0.6,
+      "evidenceRefs": [
+        "sourcePin:29",
+        "targetPin:29"
+      ],
+      "reason": "PA8 is multiplexed and the USART/timer numbering differs between datasheets; firmware selection requires review.",
+      "sourcePinNumber": "29",
+      "status": "pending_review",
+      "targetFunction": "PA8",
+      "targetPinNumber": "29"
+    },
+    {
+      "confidence": 0.6,
+      "evidenceRefs": [
+        "sourcePin:30",
+        "targetPin:30"
+      ],
+      "reason": "Board PA9_TX routes to CH340N RXD; target has USART0_TX on this pad where source names USART1_TX, so firmware instance migration requires review.",
+      "sourcePinNumber": "30",
+      "status": "pending_review",
+      "targetFunction": "USART0_TX",
+      "targetPinNumber": "30"
+    },
+    {
+      "confidence": 0.6,
+      "evidenceRefs": [
+        "sourcePin:31",
+        "targetPin:31"
+      ],
+      "reason": "Board PA10_RX routes to CH340N TXD; target has USART0_RX on this pad where source names USART1_RX, so firmware instance migration requires review.",
+      "sourcePinNumber": "31",
+      "status": "pending_review",
+      "targetFunction": "USART0_RX",
+      "targetPinNumber": "31"
+    },
+    {
+      "confidence": 0.65,
+      "evidenceRefs": [
+        "sourcePin:32",
+        "targetPin:32"
+      ],
+      "reason": "PA11 exists on the same pin and is multiplexed; actual USB D+/D- is routed through CH340N, not MCU U1, so no native MCU USB route is claimed.",
+      "sourcePinNumber": "32",
+      "status": "pending_review",
+      "targetFunction": "PA11",
+      "targetPinNumber": "32"
+    },
+    {
+      "confidence": 0.65,
+      "evidenceRefs": [
+        "sourcePin:33",
+        "targetPin:33"
+      ],
+      "reason": "PA12 exists on the same pin and is multiplexed; actual USB D+/D- is routed through CH340N, not MCU U1, so no native MCU USB route is claimed.",
+      "sourcePinNumber": "33",
+      "status": "pending_review",
+      "targetFunction": "PA12",
+      "targetPinNumber": "33"
+    },
+    {
+      "confidence": 0.5,
+      "evidenceRefs": [
+        "sourcePin:34",
+        "targetPin:34"
+      ],
+      "reason": "SWDIO is shared with JTAG/debug and GPIO multiplexing on both devices; firmware/debug-mode selection is not proven.",
+      "sourcePinNumber": "34",
+      "status": "pending_review",
+      "targetFunction": "JTMS, SWDIO",
+      "targetPinNumber": "34"
+    },
+    {
+      "confidence": 0.85,
+      "evidenceRefs": [
+        "sourcePin:35",
+        "targetPin:35"
+      ],
+      "reason": "Same pin and both datasheets document VSS_2; ground electrical conditions still require confirmation.",
+      "sourcePinNumber": "35",
+      "status": "pending_review",
+      "targetFunction": "VSS_2",
+      "targetPinNumber": "35"
+    },
+    {
+      "confidence": 0.85,
+      "evidenceRefs": [
+        "sourcePin:36",
+        "targetPin:36"
+      ],
+      "reason": "Same pin and both datasheets document VDD_2; supply electrical conditions still require confirmation.",
+      "sourcePinNumber": "36",
+      "status": "pending_review",
+      "targetFunction": "VDD_2",
+      "targetPinNumber": "36"
+    },
+    {
+      "confidence": 0.5,
+      "evidenceRefs": [
+        "sourcePin:37",
+        "targetPin:37"
+      ],
+      "reason": "SWCLK is shared with JTAG/debug and GPIO multiplexing on both devices; firmware/debug-mode selection is not proven.",
+      "sourcePinNumber": "37",
+      "status": "pending_review",
+      "targetFunction": "JTCK, SWCLK",
+      "targetPinNumber": "37"
+    },
+    {
+      "confidence": 0.55,
+      "evidenceRefs": [
+        "sourcePin:38",
+        "targetPin:38"
+      ],
+      "reason": "PA15/JTDI is shared with JTAG and remappable GPIO/peripheral functions on both devices; debug and firmware selection are unresolved.",
+      "sourcePinNumber": "38",
+      "status": "pending_review",
+      "targetFunction": "JTDI",
+      "targetPinNumber": "38"
+    },
+    {
+      "confidence": 0.55,
+      "evidenceRefs": [
+        "sourcePin:39",
+        "targetPin:39"
+      ],
+      "reason": "PB3/JTDO is shared with JTAG and remappable GPIO/peripheral functions on both devices; debug and firmware selection are unresolved.",
+      "sourcePinNumber": "39",
+      "status": "pending_review",
+      "targetFunction": "JTDO",
+      "targetPinNumber": "39"
+    },
+    {
+      "confidence": 0.55,
+      "evidenceRefs": [
+        "sourcePin:40",
+        "targetPin:40"
+      ],
+      "reason": "PB4/NJTRST is shared with JTAG and remappable GPIO/peripheral functions on both devices; debug and firmware selection are unresolved.",
+      "sourcePinNumber": "40",
+      "status": "pending_review",
+      "targetFunction": "NJTRST",
+      "targetPinNumber": "40"
+    },
+    {
+      "confidence": 0.65,
+      "evidenceRefs": [
+        "sourcePin:41",
+        "targetPin:41"
+      ],
+      "reason": "PB5 is multiplexed on both devices; firmware I2C/timer/SPI selection and remap behavior are not proven.",
+      "sourcePinNumber": "41",
+      "status": "pending_review",
+      "targetFunction": "PB5",
+      "targetPinNumber": "41"
+    },
+    {
+      "confidence": 0.6,
+      "evidenceRefs": [
+        "sourcePin:42",
+        "targetPin:42"
+      ],
+      "reason": "PB6 is multiplexed and USART numbering/remap differs between datasheets; firmware selection requires review.",
+      "sourcePinNumber": "42",
+      "status": "pending_review",
+      "targetFunction": "PB6",
+      "targetPinNumber": "42"
+    },
+    {
+      "confidence": 0.6,
+      "evidenceRefs": [
+        "sourcePin:43",
+        "targetPin:43"
+      ],
+      "reason": "PB7 is multiplexed and USART numbering/remap differs between datasheets; firmware selection requires review.",
+      "sourcePinNumber": "43",
+      "status": "pending_review",
+      "targetFunction": "PB7",
+      "targetPinNumber": "43"
+    },
+    {
+      "confidence": 0.8,
+      "evidenceRefs": [
+        "sourcePin:44",
+        "targetPin:44"
+      ],
+      "reason": "Same pin and both datasheets document BOOT0; boot configuration and board strap compatibility still require engineer review.",
+      "sourcePinNumber": "44",
+      "status": "pending_review",
+      "targetFunction": "BOOT0",
+      "targetPinNumber": "44"
+    },
+    {
+      "confidence": 0.65,
+      "evidenceRefs": [
+        "sourcePin:45",
+        "targetPin:45"
+      ],
+      "reason": "PB8 is multiplexed on both devices; firmware timer/I2C/CAN selection and remap behavior are not proven.",
+      "sourcePinNumber": "45",
+      "status": "pending_review",
+      "targetFunction": "PB8",
+      "targetPinNumber": "45"
+    },
+    {
+      "confidence": 0.65,
+      "evidenceRefs": [
+        "sourcePin:46",
+        "targetPin:46"
+      ],
+      "reason": "PB9 is multiplexed on both devices; firmware timer/I2C/CAN selection and remap behavior are not proven.",
+      "sourcePinNumber": "46",
+      "status": "pending_review",
+      "targetFunction": "PB9",
+      "targetPinNumber": "46"
+    },
+    {
+      "confidence": 0.85,
+      "evidenceRefs": [
+        "sourcePin:47",
+        "targetPin:47"
+      ],
+      "reason": "Same pin and both datasheets document VSS_3; ground electrical conditions still require confirmation.",
+      "sourcePinNumber": "47",
+      "status": "pending_review",
+      "targetFunction": "VSS_3",
+      "targetPinNumber": "47"
+    },
+    {
+      "confidence": 0.85,
+      "evidenceRefs": [
+        "sourcePin:48",
+        "targetPin:48"
+      ],
+      "reason": "Same pin and both datasheets document VDD_3; supply electrical conditions still require confirmation.",
+      "sourcePinNumber": "48",
+      "status": "pending_review",
+      "targetFunction": "VDD_3",
+      "targetPinNumber": "48"
+    }
+  ],
+  "schemaVersion": "eco-pin-map-candidate.v1"
+}

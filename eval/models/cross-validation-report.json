@@ -1,28 +1,28 @@
 {
   "schemaVersion": "model-cross-validation.v1",
-  "createdAtUtc": "2026-12-16T05:50:33.718373+00:00",
-  "status": "BLOCKED_MISSING_CREDENTIALS",
+  "createdAtUtc": "2026-12-16T11:26:47.681849+00:00",
+  "status": "COMPLETED_HUMAN_REVIEW_REQUIRED",
   "inputs": {
     "project_topology.json": "4c6fb9d5c6e92c2f888b96bbbb007491a996f2b91917605b1028002f9c25bcf6",
     "stm32f103c8t6_pins.json": "171dbfc7e8b3d0aa5a5ab4f84e13f4b29c809651807055d7dfabb89f3727cbc8",
     "gd32f103c8t6_pins.json": "73ee40bae02073004dba272f3cb04d456115886d28f35227f3a80761f0111338",
     "critical_pin_evidence.json": "8a658eb955236b2cc56ef66ec1c937680ee88529ac5acddbad218be9198cb7d2"
   },
-  "promptSha256": "3d47b62a5299a8b5e4b0684f8b57e3d8cc5b8da0a629d1848b5dce4d11072ed2",
+  "promptSha256": "f44a076aedb4a7f51491ec4b2e1a9cf2566862c31bf02f3ea4d372445de371aa",
   "providers": {
     "deepseek": {
       "model": "deepseek-flash",
       "endpoint": "https://api.deepseek.com/chat/completions",
       "credentialEnv": "DEEPSEEK_API_KEY",
-      "credentialPresent": false,
+      "credentialPresent": true,
       "requestParameters": {
         "temperature": 0,
-        "max_tokens": 8192,
+        "max_tokens": 32768,
         "response_format": {
           "type": "json_object"
         }
       },
-      "promptSha256": "3d47b62a5299a8b5e4b0684f8b57e3d8cc5b8da0a629d1848b5dce4d11072ed2",
+      "promptSha256": "f44a076aedb4a7f51491ec4b2e1a9cf2566862c31bf02f3ea4d372445de371aa",
       "inputSourceSha256": {
         "project_topology.json": "4c6fb9d5c6e92c2f888b96bbbb007491a996f2b91917605b1028002f9c25bcf6",
         "stm32f103c8t6_pins.json": "171dbfc7e8b3d0aa5a5ab4f84e13f4b29c809651807055d7dfabb89f3727cbc8",
@@ -32,17 +32,17 @@
     },
     "qwen": {
       "model": "qwen-plus",
-      "endpoint": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1/chat/completions",
+      "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
       "credentialEnv": "DASHSCOPE_API_KEY",
-      "credentialPresent": false,
+      "credentialPresent": true,
       "requestParameters": {
         "temperature": 0,
-        "max_tokens": 8192,
+        "max_tokens": 32768,
         "response_format": {
           "type": "json_object"
         }
       },
-      "promptSha256": "3d47b62a5299a8b5e4b0684f8b57e3d8cc5b8da0a629d1848b5dce4d11072ed2",
+      "promptSha256": "f44a076aedb4a7f51491ec4b2e1a9cf2566862c31bf02f3ea4d372445de371aa",
       "inputSourceSha256": {
         "project_topology.json": "4c6fb9d5c6e92c2f888b96bbbb007491a996f2b91917605b1028002f9c25bcf6",
         "stm32f103c8t6_pins.json": "171dbfc7e8b3d0aa5a5ab4f84e13f4b29c809651807055d7dfabb89f3727cbc8",
@@ -51,40 +51,1957 @@
       }
     }
   },
-  "missingCredentialEnvironmentVariables": [
-    "DEEPSEEK_API_KEY",
-    "DASHSCOPE_API_KEY"
-  ],
+  "missingCredentialEnvironmentVariables": [],
   "calls": {
     "deepseek": {
-      "state": "skipped_missing_credentials",
-      "latencyMs": null,
-      "usage": null,
-      "candidate": null,
+      "state": "completed",
+      "responseId": "ae02166c-7cdc-452a-af49-d75b13a7d41e",
+      "returnedModel": "deepseek-flash",
+      "finishReason": "stop",
+      "latencyMs": 19434,
+      "usage": {
+        "promptTokens": 36925,
+        "completionTokens": 7337,
+        "totalTokens": 44262
+      },
+      "candidateFile": "raw/deepseek.candidate.json",
+      "rawResponseFile": "raw/deepseek.response.json",
       "summary": {
-        "returnedPinCount": null,
-        "missingPinNumbers": null,
-        "pendingReviewCount": null,
-        "confidence": null
+        "returnedPinCount": 48,
+        "missingPinNumbers": [],
+        "pendingReviewCount": 48,
+        "confidence": {
+          "type": "model_self_reported_not_calibrated",
+          "reportedCount": 48,
+          "mean": 0.6646,
+          "below_0_50": 0,
+          "from_0_50_to_0_79": 37,
+          "at_least_0_80": 11
+        }
       }
     },
     "qwen": {
-      "state": "skipped_missing_credentials",
-      "latencyMs": null,
-      "usage": null,
-      "candidate": null,
+      "state": "completed",
+      "responseId": "chatcmpl-fc1268ab-6075-9850-bb7c-7bd9956729da",
+      "returnedModel": "qwen-plus",
+      "finishReason": "stop",
+      "latencyMs": 145851,
+      "usage": {
+        "promptTokens": 40272,
+        "completionTokens": 6439,
+        "totalTokens": 46711
+      },
+      "candidateFile": "raw/qwen.candidate.json",
+      "rawResponseFile": "raw/qwen.response.json",
       "summary": {
-        "returnedPinCount": null,
-        "missingPinNumbers": null,
-        "pendingReviewCount": null,
-        "confidence": null
+        "returnedPinCount": 48,
+        "missingPinNumbers": [],
+        "pendingReviewCount": 34,
+        "confidence": {
+          "type": "model_self_reported_not_calibrated",
+          "reportedCount": 48,
+          "mean": 0.9621,
+          "below_0_50": 0,
+          "from_0_50_to_0_79": 0,
+          "at_least_0_80": 48
+        }
       }
     }
   },
   "comparison": {
-    "state": "not_run",
-    "comparedSourcePinCount": null,
-    "agreementRate": null,
-    "conflictCount": null
+    "comparedSourcePinCount": 48,
+    "identicalDecisionCount": 28,
+    "agreementRate": 0.5833,
+    "conflictCount": 20,
+    "conflicts": [
+      {
+        "sourcePinNumber": "1",
+        "deepseek": {
+          "confidence": 0.85,
+          "evidenceRefs": [
+            "sourcePin:1",
+            "targetPin:1"
+          ],
+          "reason": "Same LQFP48 pin 1 and both datasheets document VBAT; backup-supply electrical conditions still require engineer confirmation.",
+          "sourcePinNumber": "1",
+          "status": "pending_review",
+          "targetFunction": "VBAT",
+          "targetPinNumber": "1"
+        },
+        "qwen": {
+          "sourcePinNumber": "1",
+          "targetPinNumber": "1",
+          "targetFunction": "VBAT",
+          "status": "candidate",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:1",
+            "targetPin:1"
+          ],
+          "reason": "Both datasheets assign VBAT to pin 1; same physical pin, same default function, same power-supply role; evidence hashes and page references verified."
+        }
+      },
+      {
+        "sourcePinNumber": "2",
+        "deepseek": {
+          "confidence": 0.65,
+          "evidenceRefs": [
+            "sourcePin:2",
+            "targetPin:2"
+          ],
+          "reason": "Same physical pin and PC13/TAMPER-RTC mux exists on both devices; firmware pin-function selection is not proven.",
+          "sourcePinNumber": "2",
+          "status": "pending_review",
+          "targetFunction": "PC13-TAMPER-RTC",
+          "targetPinNumber": "2"
+        },
+        "qwen": {
+          "sourcePinNumber": "2",
+          "targetPinNumber": "2",
+          "targetFunction": "PC13",
+          "status": "pending_review",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:2",
+            "targetPin:2"
+          ],
+          "reason": "Source: PC13-TAMPER-RTC(5) with alternate TAMPER-RTC; target: PC13-TAMPER-RTC with same alternate. Physical pin match confirmed, but RTC/tamper electrical behavior and firmware initialization compatibility require review."
+        }
+      },
+      {
+        "sourcePinNumber": "3",
+        "deepseek": {
+          "confidence": 0.55,
+          "evidenceRefs": [
+            "sourcePin:3",
+            "targetPin:3"
+          ],
+          "reason": "PC14/OSC32_IN is muxed and the 32.768 kHz LSE path is present; oscillator electrical/load compatibility requires review.",
+          "sourcePinNumber": "3",
+          "status": "pending_review",
+          "targetFunction": "PC14-OSC32IN",
+          "targetPinNumber": "3"
+        },
+        "qwen": {
+          "sourcePinNumber": "3",
+          "targetPinNumber": "3",
+          "targetFunction": "PC14",
+          "status": "pending_review",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:3",
+            "targetPin:3"
+          ],
+          "reason": "Source: PC14-OSC32_IN(5), alternate OSC32_IN; target: PC14-OSC32IN, alternate OSC32IN. Pin-level topology matches, but LSE oscillator load capacitance, drive strength, and startup timing are not confirmed by datasheet excerpts alone."
+        }
+      },
+      {
+        "sourcePinNumber": "4",
+        "deepseek": {
+          "confidence": 0.55,
+          "evidenceRefs": [
+            "sourcePin:4",
+            "targetPin:4"
+          ],
+          "reason": "PC15/OSC32_OUT is muxed and the 32.768 kHz LSE path is present; oscillator electrical/load compatibility requires review.",
+          "sourcePinNumber": "4",
+          "status": "pending_review",
+          "targetFunction": "PC15-OSC32OUT",
+          "targetPinNumber": "4"
+        },
+        "qwen": {
+          "sourcePinNumber": "4",
+          "targetPinNumber": "4",
+          "targetFunction": "PC15",
+          "status": "pending_review",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:4",
+            "targetPin:4"
+          ],
+          "reason": "Source: PC15-OSC32_OUT(5), alternate OSC32_OUT; target: PC15-OSC32OUT, alternate OSC32OUT. Physical and functional mapping is consistent, but output buffer characteristics and crystal network interaction remain unverified."
+        }
+      },
+      {
+        "sourcePinNumber": "5",
+        "deepseek": {
+          "confidence": 0.55,
+          "evidenceRefs": [
+            "sourcePin:5",
+            "targetPin:5"
+          ],
+          "reason": "OSC_IN to OSCIN matches on the same pin and X2 path is verified, but HSE electrical/load compatibility is not proven by pin tables.",
+          "sourcePinNumber": "5",
+          "status": "pending_review",
+          "targetFunction": "OSCIN",
+          "targetPinNumber": "5"
+        },
+        "qwen": {
+          "sourcePinNumber": "5",
+          "targetPinNumber": "5",
+          "targetFunction": "OSCIN",
+          "status": "candidate",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:5",
+            "targetPin:5"
+          ],
+          "reason": "Source: OSC_IN (I); target: OSCIN (I). Both define pin 5 as dedicated HSE input with no alternate functions claimed in excerpted rows; topology confirms net OSC_IN connects to X2 pin 2."
+        }
+      },
+      {
+        "sourcePinNumber": "6",
+        "deepseek": {
+          "confidence": 0.55,
+          "evidenceRefs": [
+            "sourcePin:6",
+            "targetPin:6"
+          ],
+          "reason": "OSC_OUT to OSCOUT matches on the same pin and X2 path is verified, but HSE electrical/load compatibility is not proven by pin tables.",
+          "sourcePinNumber": "6",
+          "status": "pending_review",
+          "targetFunction": "OSCOUT",
+          "targetPinNumber": "6"
+        },
+        "qwen": {
+          "sourcePinNumber": "6",
+          "targetPinNumber": "6",
+          "targetFunction": "OSCOUT",
+          "status": "candidate",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:6",
+            "targetPin:6"
+          ],
+          "reason": "Source: OSC_OUT (O); target: OSCOUT (O). Both define pin 6 as dedicated HSE output; topology confirms net OSC_OUT connects to X2 pin 1. No alternate functions conflict."
+        }
+      },
+      {
+        "sourcePinNumber": "7",
+        "deepseek": {
+          "confidence": 0.8,
+          "evidenceRefs": [
+            "sourcePin:7",
+            "targetPin:7"
+          ],
+          "reason": "Same pin and both datasheets document NRST; reset electrical compatibility and board reset-network suitability remain for engineer review.",
+          "sourcePinNumber": "7",
+          "status": "pending_review",
+          "targetFunction": "NRST",
+          "targetPinNumber": "7"
+        },
+        "qwen": {
+          "sourcePinNumber": "7",
+          "targetPinNumber": "7",
+          "targetFunction": "NRST",
+          "status": "candidate",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:7",
+            "targetPin:7"
+          ],
+          "reason": "Source: NRST (I/O); target: NRST (I/O). Identical default function, no alternates in evidence rows; topology shows direct connection to R3 and SW3 — no signal integrity or reset timing concerns indicated in excerpts."
+        }
+      },
+      {
+        "sourcePinNumber": "8",
+        "deepseek": {
+          "confidence": 0.85,
+          "evidenceRefs": [
+            "sourcePin:8",
+            "targetPin:8"
+          ],
+          "reason": "Same pin and both datasheets document VSSA; analog-ground electrical conditions still require confirmation.",
+          "sourcePinNumber": "8",
+          "status": "pending_review",
+          "targetFunction": "VSSA",
+          "targetPinNumber": "8"
+        },
+        "qwen": {
+          "sourcePinNumber": "8",
+          "targetPinNumber": "8",
+          "targetFunction": "VSSA",
+          "status": "candidate",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:8",
+            "targetPin:8"
+          ],
+          "reason": "Source: V SSA (S); target: VSSA (P). Both designate pin 8 as analog ground supply; 'S' vs 'P' labeling difference is semantic (power vs supply), and topology confirms GND net connection."
+        }
+      },
+      {
+        "sourcePinNumber": "9",
+        "deepseek": {
+          "confidence": 0.85,
+          "evidenceRefs": [
+            "sourcePin:9",
+            "targetPin:9"
+          ],
+          "reason": "Same pin and both datasheets document VDDA; analog-supply electrical conditions still require confirmation.",
+          "sourcePinNumber": "9",
+          "status": "pending_review",
+          "targetFunction": "VDDA",
+          "targetPinNumber": "9"
+        },
+        "qwen": {
+          "sourcePinNumber": "9",
+          "targetPinNumber": "9",
+          "targetFunction": "VDDA",
+          "status": "candidate",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:9",
+            "targetPin:9"
+          ],
+          "reason": "Source: V DDA (S); target: VDDA (P). Both designate pin 9 as analog power supply; topology confirms +3.3V net connection; no electrical mismatch evident from excerpts."
+        }
+      },
+      {
+        "sourcePinNumber": "10",
+        "deepseek": {
+          "confidence": 0.65,
+          "evidenceRefs": [
+            "sourcePin:10",
+            "targetPin:10"
+          ],
+          "reason": "PA0/WKUP is multiplexed on both devices; firmware function selection and peripheral remapping are not proven.",
+          "sourcePinNumber": "10",
+          "status": "pending_review",
+          "targetFunction": "PA0-WKUP",
+          "targetPinNumber": "10"
+        },
+        "qwen": {
+          "sourcePinNumber": "10",
+          "targetPinNumber": "10",
+          "targetFunction": "PA0",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:10",
+            "targetPin:10"
+          ],
+          "reason": "Source: PA0-WKUP with multiple alternates including USART2_CTS/ADC/TIM2; target: PA0-WKUP with alternates USART1_CTS/ADC/TIMER1. Peripheral numbering differs (USART2 vs USART1), and timer instance mapping is ambiguous. Firmware reconfiguration required."
+        }
+      },
+      {
+        "sourcePinNumber": "20",
+        "deepseek": {
+          "confidence": 0.6,
+          "evidenceRefs": [
+            "sourcePin:20",
+            "targetPin:20"
+          ],
+          "reason": "PB2/BOOT1 shares boot and GPIO roles on both devices; boot-strapping behavior and firmware use require review.",
+          "sourcePinNumber": "20",
+          "status": "pending_review",
+          "targetFunction": "PB2",
+          "targetPinNumber": "20"
+        },
+        "qwen": {
+          "sourcePinNumber": "20",
+          "targetPinNumber": "20",
+          "targetFunction": "PB2",
+          "status": "candidate",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:20",
+            "targetPin:20"
+          ],
+          "reason": "Source: PB2/BOOT1 (I/O); target: PB2, BOOT1 (I/O). Both list BOOT1 as secondary role; topology shows BOOT1 net connected only to R1 — no active pull-up/down conflict observed."
+        }
+      },
+      {
+        "sourcePinNumber": "23",
+        "deepseek": {
+          "confidence": 0.85,
+          "evidenceRefs": [
+            "sourcePin:23",
+            "targetPin:23"
+          ],
+          "reason": "Same pin and both datasheets document VSS_1; ground electrical conditions still require confirmation.",
+          "sourcePinNumber": "23",
+          "status": "pending_review",
+          "targetFunction": "VSS_1",
+          "targetPinNumber": "23"
+        },
+        "qwen": {
+          "sourcePinNumber": "23",
+          "targetPinNumber": "23",
+          "targetFunction": "VSS_1",
+          "status": "candidate",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:23",
+            "targetPin:23"
+          ],
+          "reason": "Source: V SS_1 (S); target: VSS_1 (P). Both designate pin 23 as digital ground supply; topology confirms GND net connection; no electrical conflict indicated."
+        }
+      },
+      {
+        "sourcePinNumber": "24",
+        "deepseek": {
+          "confidence": 0.85,
+          "evidenceRefs": [
+            "sourcePin:24",
+            "targetPin:24"
+          ],
+          "reason": "Same pin and both datasheets document VDD_1; supply electrical conditions still require confirmation.",
+          "sourcePinNumber": "24",
+          "status": "pending_review",
+          "targetFunction": "VDD_1",
+          "targetPinNumber": "24"
+        },
+        "qwen": {
+          "sourcePinNumber": "24",
+          "targetPinNumber": "24",
+          "targetFunction": "VDD_1",
+          "status": "candidate",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:24",
+            "targetPin:24"
+          ],
+          "reason": "Source: V DD_1 (S); target: VDD_1 (P). Both designate pin 24 as primary digital power supply; topology confirms +3.3V net connection; no voltage or current rating mismatch evident."
+        }
+      },
+      {
+        "sourcePinNumber": "30",
+        "deepseek": {
+          "confidence": 0.6,
+          "evidenceRefs": [
+            "sourcePin:30",
+            "targetPin:30"
+          ],
+          "reason": "Board PA9_TX routes to CH340N RXD; target has USART0_TX on this pad where source names USART1_TX, so firmware instance migration requires review.",
+          "sourcePinNumber": "30",
+          "status": "pending_review",
+          "targetFunction": "USART0_TX",
+          "targetPinNumber": "30"
+        },
+        "qwen": {
+          "sourcePinNumber": "30",
+          "targetPinNumber": "30",
+          "targetFunction": "PA9",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:30",
+            "targetPin:30"
+          ],
+          "reason": "Source: PA9 with USART1_TX/TIM1_CH2; target: PA9 with USART0_TX/TIMER0_CH1. Confirmed in topology as PA9_TX → CH340N RXD. But USART1→USART0 migration requires firmware reconfiguration; no evidence of automatic remap or aliasing."
+        }
+      },
+      {
+        "sourcePinNumber": "31",
+        "deepseek": {
+          "confidence": 0.6,
+          "evidenceRefs": [
+            "sourcePin:31",
+            "targetPin:31"
+          ],
+          "reason": "Board PA10_RX routes to CH340N TXD; target has USART0_RX on this pad where source names USART1_RX, so firmware instance migration requires review.",
+          "sourcePinNumber": "31",
+          "status": "pending_review",
+          "targetFunction": "USART0_RX",
+          "targetPinNumber": "31"
+        },
+        "qwen": {
+          "sourcePinNumber": "31",
+          "targetPinNumber": "31",
+          "targetFunction": "PA10",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:31",
+            "targetPin:31"
+          ],
+          "reason": "Source: PA10 with USART1_RX/TIM1_CH3; target: PA10 with USART0_RX/TIMER0_CH2. Matches topology (PA10_RX → CH340N TXD), but USART1→USART0 migration is not trivial — clock, IRQ, and register base differ."
+        }
+      },
+      {
+        "sourcePinNumber": "35",
+        "deepseek": {
+          "confidence": 0.85,
+          "evidenceRefs": [
+            "sourcePin:35",
+            "targetPin:35"
+          ],
+          "reason": "Same pin and both datasheets document VSS_2; ground electrical conditions still require confirmation.",
+          "sourcePinNumber": "35",
+          "status": "pending_review",
+          "targetFunction": "VSS_2",
+          "targetPinNumber": "35"
+        },
+        "qwen": {
+          "sourcePinNumber": "35",
+          "targetPinNumber": "35",
+          "targetFunction": "VSS_2",
+          "status": "candidate",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:35",
+            "targetPin:35"
+          ],
+          "reason": "Source: V SS_2 (S); target: VSS_2 (P). Both designate pin 35 as digital ground; topology confirms GND net connection; no electrical conflict indicated."
+        }
+      },
+      {
+        "sourcePinNumber": "36",
+        "deepseek": {
+          "confidence": 0.85,
+          "evidenceRefs": [
+            "sourcePin:36",
+            "targetPin:36"
+          ],
+          "reason": "Same pin and both datasheets document VDD_2; supply electrical conditions still require confirmation.",
+          "sourcePinNumber": "36",
+          "status": "pending_review",
+          "targetFunction": "VDD_2",
+          "targetPinNumber": "36"
+        },
+        "qwen": {
+          "sourcePinNumber": "36",
+          "targetPinNumber": "36",
+          "targetFunction": "VDD_2",
+          "status": "candidate",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:36",
+            "targetPin:36"
+          ],
+          "reason": "Source: V DD_2 (S); target: VDD_2 (P). Both designate pin 36 as secondary digital power supply; topology confirms +3.3V net; no voltage/current mismatch evident."
+        }
+      },
+      {
+        "sourcePinNumber": "44",
+        "deepseek": {
+          "confidence": 0.8,
+          "evidenceRefs": [
+            "sourcePin:44",
+            "targetPin:44"
+          ],
+          "reason": "Same pin and both datasheets document BOOT0; boot configuration and board strap compatibility still require engineer review.",
+          "sourcePinNumber": "44",
+          "status": "pending_review",
+          "targetFunction": "BOOT0",
+          "targetPinNumber": "44"
+        },
+        "qwen": {
+          "sourcePinNumber": "44",
+          "targetPinNumber": "44",
+          "targetFunction": "BOOT0",
+          "status": "candidate",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:44",
+            "targetPin:44"
+          ],
+          "reason": "Source: BOOT0 (I); target: BOOT0 (I). Both designate pin 44 as boot mode select; topology confirms net BOOT0 connects to R2 and SW2 — no electrical or functional conflict indicated."
+        }
+      },
+      {
+        "sourcePinNumber": "47",
+        "deepseek": {
+          "confidence": 0.85,
+          "evidenceRefs": [
+            "sourcePin:47",
+            "targetPin:47"
+          ],
+          "reason": "Same pin and both datasheets document VSS_3; ground electrical conditions still require confirmation.",
+          "sourcePinNumber": "47",
+          "status": "pending_review",
+          "targetFunction": "VSS_3",
+          "targetPinNumber": "47"
+        },
+        "qwen": {
+          "sourcePinNumber": "47",
+          "targetPinNumber": "47",
+          "targetFunction": "VSS_3",
+          "status": "candidate",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:47",
+            "targetPin:47"
+          ],
+          "reason": "Source: V SS_3 (S); target: VSS_3 (P). Both designate pin 47 as digital ground supply; topology confirms GND net connection; no electrical conflict indicated."
+        }
+      },
+      {
+        "sourcePinNumber": "48",
+        "deepseek": {
+          "confidence": 0.85,
+          "evidenceRefs": [
+            "sourcePin:48",
+            "targetPin:48"
+          ],
+          "reason": "Same pin and both datasheets document VDD_3; supply electrical conditions still require confirmation.",
+          "sourcePinNumber": "48",
+          "status": "pending_review",
+          "targetFunction": "VDD_3",
+          "targetPinNumber": "48"
+        },
+        "qwen": {
+          "sourcePinNumber": "48",
+          "targetPinNumber": "48",
+          "targetFunction": "VDD_3",
+          "status": "candidate",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:48",
+            "targetPin:48"
+          ],
+          "reason": "Source: V DD_3 (S); target: VDD_3 (P). Both designate pin 48 as tertiary digital power supply; topology confirms +3.3V net; no voltage or current rating mismatch evident."
+        }
+      }
+    ],
+    "adjudicationTable": [
+      {
+        "sourcePinNumber": "1",
+        "decision": "BLOCKED_CONFLICT",
+        "deepseek": {
+          "confidence": 0.85,
+          "evidenceRefs": [
+            "sourcePin:1",
+            "targetPin:1"
+          ],
+          "reason": "Same LQFP48 pin 1 and both datasheets document VBAT; backup-supply electrical conditions still require engineer confirmation.",
+          "sourcePinNumber": "1",
+          "status": "pending_review",
+          "targetFunction": "VBAT",
+          "targetPinNumber": "1"
+        },
+        "qwen": {
+          "sourcePinNumber": "1",
+          "targetPinNumber": "1",
+          "targetFunction": "VBAT",
+          "status": "candidate",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:1",
+            "targetPin:1"
+          ],
+          "reason": "Both datasheets assign VBAT to pin 1; same physical pin, same default function, same power-supply role; evidence hashes and page references verified."
+        }
+      },
+      {
+        "sourcePinNumber": "2",
+        "decision": "BLOCKED_CONFLICT",
+        "deepseek": {
+          "confidence": 0.65,
+          "evidenceRefs": [
+            "sourcePin:2",
+            "targetPin:2"
+          ],
+          "reason": "Same physical pin and PC13/TAMPER-RTC mux exists on both devices; firmware pin-function selection is not proven.",
+          "sourcePinNumber": "2",
+          "status": "pending_review",
+          "targetFunction": "PC13-TAMPER-RTC",
+          "targetPinNumber": "2"
+        },
+        "qwen": {
+          "sourcePinNumber": "2",
+          "targetPinNumber": "2",
+          "targetFunction": "PC13",
+          "status": "pending_review",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:2",
+            "targetPin:2"
+          ],
+          "reason": "Source: PC13-TAMPER-RTC(5) with alternate TAMPER-RTC; target: PC13-TAMPER-RTC with same alternate. Physical pin match confirmed, but RTC/tamper electrical behavior and firmware initialization compatibility require review."
+        }
+      },
+      {
+        "sourcePinNumber": "3",
+        "decision": "BLOCKED_CONFLICT",
+        "deepseek": {
+          "confidence": 0.55,
+          "evidenceRefs": [
+            "sourcePin:3",
+            "targetPin:3"
+          ],
+          "reason": "PC14/OSC32_IN is muxed and the 32.768 kHz LSE path is present; oscillator electrical/load compatibility requires review.",
+          "sourcePinNumber": "3",
+          "status": "pending_review",
+          "targetFunction": "PC14-OSC32IN",
+          "targetPinNumber": "3"
+        },
+        "qwen": {
+          "sourcePinNumber": "3",
+          "targetPinNumber": "3",
+          "targetFunction": "PC14",
+          "status": "pending_review",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:3",
+            "targetPin:3"
+          ],
+          "reason": "Source: PC14-OSC32_IN(5), alternate OSC32_IN; target: PC14-OSC32IN, alternate OSC32IN. Pin-level topology matches, but LSE oscillator load capacitance, drive strength, and startup timing are not confirmed by datasheet excerpts alone."
+        }
+      },
+      {
+        "sourcePinNumber": "4",
+        "decision": "BLOCKED_CONFLICT",
+        "deepseek": {
+          "confidence": 0.55,
+          "evidenceRefs": [
+            "sourcePin:4",
+            "targetPin:4"
+          ],
+          "reason": "PC15/OSC32_OUT is muxed and the 32.768 kHz LSE path is present; oscillator electrical/load compatibility requires review.",
+          "sourcePinNumber": "4",
+          "status": "pending_review",
+          "targetFunction": "PC15-OSC32OUT",
+          "targetPinNumber": "4"
+        },
+        "qwen": {
+          "sourcePinNumber": "4",
+          "targetPinNumber": "4",
+          "targetFunction": "PC15",
+          "status": "pending_review",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:4",
+            "targetPin:4"
+          ],
+          "reason": "Source: PC15-OSC32_OUT(5), alternate OSC32_OUT; target: PC15-OSC32OUT, alternate OSC32OUT. Physical and functional mapping is consistent, but output buffer characteristics and crystal network interaction remain unverified."
+        }
+      },
+      {
+        "sourcePinNumber": "5",
+        "decision": "BLOCKED_CONFLICT",
+        "deepseek": {
+          "confidence": 0.55,
+          "evidenceRefs": [
+            "sourcePin:5",
+            "targetPin:5"
+          ],
+          "reason": "OSC_IN to OSCIN matches on the same pin and X2 path is verified, but HSE electrical/load compatibility is not proven by pin tables.",
+          "sourcePinNumber": "5",
+          "status": "pending_review",
+          "targetFunction": "OSCIN",
+          "targetPinNumber": "5"
+        },
+        "qwen": {
+          "sourcePinNumber": "5",
+          "targetPinNumber": "5",
+          "targetFunction": "OSCIN",
+          "status": "candidate",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:5",
+            "targetPin:5"
+          ],
+          "reason": "Source: OSC_IN (I); target: OSCIN (I). Both define pin 5 as dedicated HSE input with no alternate functions claimed in excerpted rows; topology confirms net OSC_IN connects to X2 pin 2."
+        }
+      },
+      {
+        "sourcePinNumber": "6",
+        "decision": "BLOCKED_CONFLICT",
+        "deepseek": {
+          "confidence": 0.55,
+          "evidenceRefs": [
+            "sourcePin:6",
+            "targetPin:6"
+          ],
+          "reason": "OSC_OUT to OSCOUT matches on the same pin and X2 path is verified, but HSE electrical/load compatibility is not proven by pin tables.",
+          "sourcePinNumber": "6",
+          "status": "pending_review",
+          "targetFunction": "OSCOUT",
+          "targetPinNumber": "6"
+        },
+        "qwen": {
+          "sourcePinNumber": "6",
+          "targetPinNumber": "6",
+          "targetFunction": "OSCOUT",
+          "status": "candidate",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:6",
+            "targetPin:6"
+          ],
+          "reason": "Source: OSC_OUT (O); target: OSCOUT (O). Both define pin 6 as dedicated HSE output; topology confirms net OSC_OUT connects to X2 pin 1. No alternate functions conflict."
+        }
+      },
+      {
+        "sourcePinNumber": "7",
+        "decision": "BLOCKED_CONFLICT",
+        "deepseek": {
+          "confidence": 0.8,
+          "evidenceRefs": [
+            "sourcePin:7",
+            "targetPin:7"
+          ],
+          "reason": "Same pin and both datasheets document NRST; reset electrical compatibility and board reset-network suitability remain for engineer review.",
+          "sourcePinNumber": "7",
+          "status": "pending_review",
+          "targetFunction": "NRST",
+          "targetPinNumber": "7"
+        },
+        "qwen": {
+          "sourcePinNumber": "7",
+          "targetPinNumber": "7",
+          "targetFunction": "NRST",
+          "status": "candidate",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:7",
+            "targetPin:7"
+          ],
+          "reason": "Source: NRST (I/O); target: NRST (I/O). Identical default function, no alternates in evidence rows; topology shows direct connection to R3 and SW3 — no signal integrity or reset timing concerns indicated in excerpts."
+        }
+      },
+      {
+        "sourcePinNumber": "8",
+        "decision": "BLOCKED_CONFLICT",
+        "deepseek": {
+          "confidence": 0.85,
+          "evidenceRefs": [
+            "sourcePin:8",
+            "targetPin:8"
+          ],
+          "reason": "Same pin and both datasheets document VSSA; analog-ground electrical conditions still require confirmation.",
+          "sourcePinNumber": "8",
+          "status": "pending_review",
+          "targetFunction": "VSSA",
+          "targetPinNumber": "8"
+        },
+        "qwen": {
+          "sourcePinNumber": "8",
+          "targetPinNumber": "8",
+          "targetFunction": "VSSA",
+          "status": "candidate",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:8",
+            "targetPin:8"
+          ],
+          "reason": "Source: V SSA (S); target: VSSA (P). Both designate pin 8 as analog ground supply; 'S' vs 'P' labeling difference is semantic (power vs supply), and topology confirms GND net connection."
+        }
+      },
+      {
+        "sourcePinNumber": "9",
+        "decision": "BLOCKED_CONFLICT",
+        "deepseek": {
+          "confidence": 0.85,
+          "evidenceRefs": [
+            "sourcePin:9",
+            "targetPin:9"
+          ],
+          "reason": "Same pin and both datasheets document VDDA; analog-supply electrical conditions still require confirmation.",
+          "sourcePinNumber": "9",
+          "status": "pending_review",
+          "targetFunction": "VDDA",
+          "targetPinNumber": "9"
+        },
+        "qwen": {
+          "sourcePinNumber": "9",
+          "targetPinNumber": "9",
+          "targetFunction": "VDDA",
+          "status": "candidate",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:9",
+            "targetPin:9"
+          ],
+          "reason": "Source: V DDA (S); target: VDDA (P). Both designate pin 9 as analog power supply; topology confirms +3.3V net connection; no electrical mismatch evident from excerpts."
+        }
+      },
+      {
+        "sourcePinNumber": "10",
+        "decision": "BLOCKED_CONFLICT",
+        "deepseek": {
+          "confidence": 0.65,
+          "evidenceRefs": [
+            "sourcePin:10",
+            "targetPin:10"
+          ],
+          "reason": "PA0/WKUP is multiplexed on both devices; firmware function selection and peripheral remapping are not proven.",
+          "sourcePinNumber": "10",
+          "status": "pending_review",
+          "targetFunction": "PA0-WKUP",
+          "targetPinNumber": "10"
+        },
+        "qwen": {
+          "sourcePinNumber": "10",
+          "targetPinNumber": "10",
+          "targetFunction": "PA0",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:10",
+            "targetPin:10"
+          ],
+          "reason": "Source: PA0-WKUP with multiple alternates including USART2_CTS/ADC/TIM2; target: PA0-WKUP with alternates USART1_CTS/ADC/TIMER1. Peripheral numbering differs (USART2 vs USART1), and timer instance mapping is ambiguous. Firmware reconfiguration required."
+        }
+      },
+      {
+        "sourcePinNumber": "11",
+        "decision": "BLOCKED_REVIEW_REQUIRED",
+        "deepseek": {
+          "confidence": 0.65,
+          "evidenceRefs": [
+            "sourcePin:11",
+            "targetPin:11"
+          ],
+          "reason": "PA1 is multiplexed on both devices; firmware function selection and peripheral remapping are not proven.",
+          "sourcePinNumber": "11",
+          "status": "pending_review",
+          "targetFunction": "PA1",
+          "targetPinNumber": "11"
+        },
+        "qwen": {
+          "sourcePinNumber": "11",
+          "targetPinNumber": "11",
+          "targetFunction": "PA1",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:11",
+            "targetPin:11"
+          ],
+          "reason": "Source: PA1 with USART2_RTS; target: PA1 with USART1_RTS. UART peripheral numbering mismatch (USART2 → USART1) implies firmware peripheral instance change; no evidence of remap register usage or clock domain alignment."
+        }
+      },
+      {
+        "sourcePinNumber": "12",
+        "decision": "BLOCKED_REVIEW_REQUIRED",
+        "deepseek": {
+          "confidence": 0.6,
+          "evidenceRefs": [
+            "sourcePin:12",
+            "targetPin:12"
+          ],
+          "reason": "PA2 is multiplexed and the serial peripheral numbering/remap differs between datasheets; firmware selection requires review.",
+          "sourcePinNumber": "12",
+          "status": "pending_review",
+          "targetFunction": "PA2",
+          "targetPinNumber": "12"
+        },
+        "qwen": {
+          "sourcePinNumber": "12",
+          "targetPinNumber": "12",
+          "targetFunction": "PA2",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:12",
+            "targetPin:12"
+          ],
+          "reason": "Source: PA2 with USART2_TX; target: PA2 with USART1_TX. Requires firmware migration from USART2 to USART1 instance; clock source, IRQ number, and register base differ — not resolved by pin evidence alone."
+        }
+      },
+      {
+        "sourcePinNumber": "13",
+        "decision": "BLOCKED_REVIEW_REQUIRED",
+        "deepseek": {
+          "confidence": 0.6,
+          "evidenceRefs": [
+            "sourcePin:13",
+            "targetPin:13"
+          ],
+          "reason": "PA3 is multiplexed and the serial peripheral numbering/remap differs between datasheets; firmware selection requires review.",
+          "sourcePinNumber": "13",
+          "status": "pending_review",
+          "targetFunction": "PA3",
+          "targetPinNumber": "13"
+        },
+        "qwen": {
+          "sourcePinNumber": "13",
+          "targetPinNumber": "13",
+          "targetFunction": "PA3",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:13",
+            "targetPin:13"
+          ],
+          "reason": "Source: PA3 with USART2_RX; target: PA3 with USART1_RX. Same as PA2/PA1: UART instance shift requires full driver porting; no datasheet excerpt confirms functional equivalence under identical firmware context."
+        }
+      },
+      {
+        "sourcePinNumber": "14",
+        "decision": "BLOCKED_REVIEW_REQUIRED",
+        "deepseek": {
+          "confidence": 0.65,
+          "evidenceRefs": [
+            "sourcePin:14",
+            "targetPin:14"
+          ],
+          "reason": "PA4 is multiplexed on both devices; firmware SPI/USART selection and remap behavior are not proven.",
+          "sourcePinNumber": "14",
+          "status": "pending_review",
+          "targetFunction": "PA4",
+          "targetPinNumber": "14"
+        },
+        "qwen": {
+          "sourcePinNumber": "14",
+          "targetPinNumber": "14",
+          "targetFunction": "PA4",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:14",
+            "targetPin:14"
+          ],
+          "reason": "Source: PA4 with SPI1_NSS/USART2_CK; target: PA4 with SPI0_NSS/USART1_CK. SPI and USART peripheral numbering differs (SPI1→SPI0, USART2→USART1); clock tree and peripheral enable registers are not cross-compatible without modification."
+        }
+      },
+      {
+        "sourcePinNumber": "15",
+        "decision": "BLOCKED_REVIEW_REQUIRED",
+        "deepseek": {
+          "confidence": 0.65,
+          "evidenceRefs": [
+            "sourcePin:15",
+            "targetPin:15"
+          ],
+          "reason": "PA5 is multiplexed on both devices; firmware SPI/ADC selection and remap behavior are not proven.",
+          "sourcePinNumber": "15",
+          "status": "pending_review",
+          "targetFunction": "PA5",
+          "targetPinNumber": "15"
+        },
+        "qwen": {
+          "sourcePinNumber": "15",
+          "targetPinNumber": "15",
+          "targetFunction": "PA5",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:15",
+            "targetPin:15"
+          ],
+          "reason": "Source: PA5 with SPI1_SCK/ADC12_IN5; target: PA5 with SPI0_SCK/ADC01_IN5. SPI instance change (1→0) and ADC channel naming shift (12→01) indicate register map and initialization differences requiring firmware update."
+        }
+      },
+      {
+        "sourcePinNumber": "16",
+        "decision": "BLOCKED_REVIEW_REQUIRED",
+        "deepseek": {
+          "confidence": 0.65,
+          "evidenceRefs": [
+            "sourcePin:16",
+            "targetPin:16"
+          ],
+          "reason": "PA6 is multiplexed on both devices; firmware SPI/ADC/timer selection and remap behavior are not proven.",
+          "sourcePinNumber": "16",
+          "status": "pending_review",
+          "targetFunction": "PA6",
+          "targetPinNumber": "16"
+        },
+        "qwen": {
+          "sourcePinNumber": "16",
+          "targetPinNumber": "16",
+          "targetFunction": "PA6",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:16",
+            "targetPin:16"
+          ],
+          "reason": "Source: PA6 with SPI1_MISO/ADC12_IN6/TIM3_CH1; target: PA6 with SPI0_MISO/ADC01_IN6/TIMER2_CH0. Timer and ADC numbering mismatch (TIM3→TIMER2, ADC12→ADC01) implies non-trivial peripheral reinitialization."
+        }
+      },
+      {
+        "sourcePinNumber": "17",
+        "decision": "BLOCKED_REVIEW_REQUIRED",
+        "deepseek": {
+          "confidence": 0.65,
+          "evidenceRefs": [
+            "sourcePin:17",
+            "targetPin:17"
+          ],
+          "reason": "PA7 is multiplexed on both devices; firmware SPI/ADC/timer selection and remap behavior are not proven.",
+          "sourcePinNumber": "17",
+          "status": "pending_review",
+          "targetFunction": "PA7",
+          "targetPinNumber": "17"
+        },
+        "qwen": {
+          "sourcePinNumber": "17",
+          "targetPinNumber": "17",
+          "targetFunction": "PA7",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:17",
+            "targetPin:17"
+          ],
+          "reason": "Source: PA7 with SPI1_MOSI/ADC12_IN7/TIM3_CH2; target: PA7 with SPI0_MOSI/ADC01_IN7/TIMER2_CH1. Consistent with PA6: peripheral instance numbers differ, requiring firmware adaptation beyond pin remapping."
+        }
+      },
+      {
+        "sourcePinNumber": "18",
+        "decision": "BLOCKED_REVIEW_REQUIRED",
+        "deepseek": {
+          "confidence": 0.65,
+          "evidenceRefs": [
+            "sourcePin:18",
+            "targetPin:18"
+          ],
+          "reason": "PB0 is multiplexed on both devices; firmware ADC/timer selection and remap behavior are not proven.",
+          "sourcePinNumber": "18",
+          "status": "pending_review",
+          "targetFunction": "PB0",
+          "targetPinNumber": "18"
+        },
+        "qwen": {
+          "sourcePinNumber": "18",
+          "targetPinNumber": "18",
+          "targetFunction": "PB0",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:18",
+            "targetPin:18"
+          ],
+          "reason": "Source: PB0 with ADC12_IN8/TIM3_CH3; target: PB0 with ADC01_IN8/TIMER2_CH2. ADC and timer instance numbering differs; no evidence that ADC channel 8 maps identically across devices or that TIMER2_CH2 behaves like TIM3_CH3."
+        }
+      },
+      {
+        "sourcePinNumber": "19",
+        "decision": "BLOCKED_REVIEW_REQUIRED",
+        "deepseek": {
+          "confidence": 0.65,
+          "evidenceRefs": [
+            "sourcePin:19",
+            "targetPin:19"
+          ],
+          "reason": "PB1 is multiplexed on both devices; firmware ADC/timer selection and remap behavior are not proven.",
+          "sourcePinNumber": "19",
+          "status": "pending_review",
+          "targetFunction": "PB1",
+          "targetPinNumber": "19"
+        },
+        "qwen": {
+          "sourcePinNumber": "19",
+          "targetPinNumber": "19",
+          "targetFunction": "PB1",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:19",
+            "targetPin:19"
+          ],
+          "reason": "Source: PB1 with ADC12_IN9/TIM3_CH4; target: PB1 with ADC01_IN9/TIMER2_CH3. Same pattern: peripheral numbering shift (ADC12→ADC01, TIM3→TIMER2) invalidates direct firmware reuse."
+        }
+      },
+      {
+        "sourcePinNumber": "20",
+        "decision": "BLOCKED_CONFLICT",
+        "deepseek": {
+          "confidence": 0.6,
+          "evidenceRefs": [
+            "sourcePin:20",
+            "targetPin:20"
+          ],
+          "reason": "PB2/BOOT1 shares boot and GPIO roles on both devices; boot-strapping behavior and firmware use require review.",
+          "sourcePinNumber": "20",
+          "status": "pending_review",
+          "targetFunction": "PB2",
+          "targetPinNumber": "20"
+        },
+        "qwen": {
+          "sourcePinNumber": "20",
+          "targetPinNumber": "20",
+          "targetFunction": "PB2",
+          "status": "candidate",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:20",
+            "targetPin:20"
+          ],
+          "reason": "Source: PB2/BOOT1 (I/O); target: PB2, BOOT1 (I/O). Both list BOOT1 as secondary role; topology shows BOOT1 net connected only to R1 — no active pull-up/down conflict observed."
+        }
+      },
+      {
+        "sourcePinNumber": "21",
+        "decision": "BLOCKED_REVIEW_REQUIRED",
+        "deepseek": {
+          "confidence": 0.65,
+          "evidenceRefs": [
+            "sourcePin:21",
+            "targetPin:21"
+          ],
+          "reason": "PB10 is multiplexed on both devices; firmware I2C/USART/timer selection and remap behavior are not proven.",
+          "sourcePinNumber": "21",
+          "status": "pending_review",
+          "targetFunction": "PB10",
+          "targetPinNumber": "21"
+        },
+        "qwen": {
+          "sourcePinNumber": "21",
+          "targetPinNumber": "21",
+          "targetFunction": "PB10",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:21",
+            "targetPin:21"
+          ],
+          "reason": "Source: PB10 with I2C2_SCL/USART3_TX; target: PB10 with I2C1_SCL/USART2_TX. Peripheral numbering differs (I2C2→I2C1, USART3→USART2); clock source, address map, and IRQ vectors are incompatible without firmware changes."
+        }
+      },
+      {
+        "sourcePinNumber": "22",
+        "decision": "BLOCKED_REVIEW_REQUIRED",
+        "deepseek": {
+          "confidence": 0.65,
+          "evidenceRefs": [
+            "sourcePin:22",
+            "targetPin:22"
+          ],
+          "reason": "PB11 is multiplexed on both devices; firmware I2C/USART/timer selection and remap behavior are not proven.",
+          "sourcePinNumber": "22",
+          "status": "pending_review",
+          "targetFunction": "PB11",
+          "targetPinNumber": "22"
+        },
+        "qwen": {
+          "sourcePinNumber": "22",
+          "targetPinNumber": "22",
+          "targetFunction": "PB11",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:22",
+            "targetPin:22"
+          ],
+          "reason": "Source: PB11 with I2C2_SDA/USART3_RX; target: PB11 with I2C1_SDA/USART2_RX. Same as PB10: peripheral instance shift invalidates drop-in replacement; no evidence of register-level compatibility."
+        }
+      },
+      {
+        "sourcePinNumber": "23",
+        "decision": "BLOCKED_CONFLICT",
+        "deepseek": {
+          "confidence": 0.85,
+          "evidenceRefs": [
+            "sourcePin:23",
+            "targetPin:23"
+          ],
+          "reason": "Same pin and both datasheets document VSS_1; ground electrical conditions still require confirmation.",
+          "sourcePinNumber": "23",
+          "status": "pending_review",
+          "targetFunction": "VSS_1",
+          "targetPinNumber": "23"
+        },
+        "qwen": {
+          "sourcePinNumber": "23",
+          "targetPinNumber": "23",
+          "targetFunction": "VSS_1",
+          "status": "candidate",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:23",
+            "targetPin:23"
+          ],
+          "reason": "Source: V SS_1 (S); target: VSS_1 (P). Both designate pin 23 as digital ground supply; topology confirms GND net connection; no electrical conflict indicated."
+        }
+      },
+      {
+        "sourcePinNumber": "24",
+        "decision": "BLOCKED_CONFLICT",
+        "deepseek": {
+          "confidence": 0.85,
+          "evidenceRefs": [
+            "sourcePin:24",
+            "targetPin:24"
+          ],
+          "reason": "Same pin and both datasheets document VDD_1; supply electrical conditions still require confirmation.",
+          "sourcePinNumber": "24",
+          "status": "pending_review",
+          "targetFunction": "VDD_1",
+          "targetPinNumber": "24"
+        },
+        "qwen": {
+          "sourcePinNumber": "24",
+          "targetPinNumber": "24",
+          "targetFunction": "VDD_1",
+          "status": "candidate",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:24",
+            "targetPin:24"
+          ],
+          "reason": "Source: V DD_1 (S); target: VDD_1 (P). Both designate pin 24 as primary digital power supply; topology confirms +3.3V net connection; no voltage or current rating mismatch evident."
+        }
+      },
+      {
+        "sourcePinNumber": "25",
+        "decision": "BLOCKED_REVIEW_REQUIRED",
+        "deepseek": {
+          "confidence": 0.65,
+          "evidenceRefs": [
+            "sourcePin:25",
+            "targetPin:25"
+          ],
+          "reason": "PB12 is multiplexed on both devices; firmware SPI/I2C/USART/timer selection and remap behavior are not proven.",
+          "sourcePinNumber": "25",
+          "status": "pending_review",
+          "targetFunction": "PB12",
+          "targetPinNumber": "25"
+        },
+        "qwen": {
+          "sourcePinNumber": "25",
+          "targetPinNumber": "25",
+          "targetFunction": "PB12",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:25",
+            "targetPin:25"
+          ],
+          "reason": "Source: PB12 with SPI2_NSS/I2C2_SMBAl/USART3_CK; target: PB12 with SPI1_NSS/I2C1_SMBA/USART2_CK. Peripheral numbering shift (SPI2→SPI1, I2C2→I2C1, USART3→USART2) requires full peripheral reinitialization."
+        }
+      },
+      {
+        "sourcePinNumber": "26",
+        "decision": "BLOCKED_REVIEW_REQUIRED",
+        "deepseek": {
+          "confidence": 0.65,
+          "evidenceRefs": [
+            "sourcePin:26",
+            "targetPin:26"
+          ],
+          "reason": "PB13 is multiplexed on both devices; firmware SPI/I2C/USART/timer selection and remap behavior are not proven.",
+          "sourcePinNumber": "26",
+          "status": "pending_review",
+          "targetFunction": "PB13",
+          "targetPinNumber": "26"
+        },
+        "qwen": {
+          "sourcePinNumber": "26",
+          "targetPinNumber": "26",
+          "targetFunction": "PB13",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:26",
+            "targetPin:26"
+          ],
+          "reason": "Source: PB13 with SPI2_SCK/USART3_CTS; target: PB13 with SPI1_SCK/USART2_CTS. Same pattern: peripheral instance mismatch (SPI2→SPI1, USART3→USART2) prevents direct firmware reuse."
+        }
+      },
+      {
+        "sourcePinNumber": "27",
+        "decision": "BLOCKED_REVIEW_REQUIRED",
+        "deepseek": {
+          "confidence": 0.65,
+          "evidenceRefs": [
+            "sourcePin:27",
+            "targetPin:27"
+          ],
+          "reason": "PB14 is multiplexed on both devices; firmware SPI/I2C/USART/timer selection and remap behavior are not proven.",
+          "sourcePinNumber": "27",
+          "status": "pending_review",
+          "targetFunction": "PB14",
+          "targetPinNumber": "27"
+        },
+        "qwen": {
+          "sourcePinNumber": "27",
+          "targetPinNumber": "27",
+          "targetFunction": "PB14",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:27",
+            "targetPin:27"
+          ],
+          "reason": "Source: PB14 with SPI2_MISO/USART3_RTS; target: PB14 with SPI1_MISO/USART2_RTS. Peripheral numbering inconsistency (SPI2→SPI1, USART3→USART2) invalidates register-level compatibility."
+        }
+      },
+      {
+        "sourcePinNumber": "28",
+        "decision": "BLOCKED_REVIEW_REQUIRED",
+        "deepseek": {
+          "confidence": 0.65,
+          "evidenceRefs": [
+            "sourcePin:28",
+            "targetPin:28"
+          ],
+          "reason": "PB15 is multiplexed on both devices; firmware SPI/timer selection and remap behavior are not proven.",
+          "sourcePinNumber": "28",
+          "status": "pending_review",
+          "targetFunction": "PB15",
+          "targetPinNumber": "28"
+        },
+        "qwen": {
+          "sourcePinNumber": "28",
+          "targetPinNumber": "28",
+          "targetFunction": "PB15",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:28",
+            "targetPin:28"
+          ],
+          "reason": "Source: PB15 with SPI2_MOSI/TIM1_CH3N; target: PB15 with SPI1_MOSI/TIMER0_CH2_ON. SPI instance shift (SPI2→SPI1) and timer remap (TIM1→TIMER0) imply non-trivial firmware adaptation."
+        }
+      },
+      {
+        "sourcePinNumber": "29",
+        "decision": "BLOCKED_REVIEW_REQUIRED",
+        "deepseek": {
+          "confidence": 0.6,
+          "evidenceRefs": [
+            "sourcePin:29",
+            "targetPin:29"
+          ],
+          "reason": "PA8 is multiplexed and the USART/timer numbering differs between datasheets; firmware selection requires review.",
+          "sourcePinNumber": "29",
+          "status": "pending_review",
+          "targetFunction": "PA8",
+          "targetPinNumber": "29"
+        },
+        "qwen": {
+          "sourcePinNumber": "29",
+          "targetPinNumber": "29",
+          "targetFunction": "PA8",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:29",
+            "targetPin:29"
+          ],
+          "reason": "Source: PA8 with USART1_CK/TIM1_CH1/MCO; target: PA8 with USART0_CK/TIMER0_CH0/CK_OUT0. USART1→USART0 and TIM1→TIMER0 shifts indicate incompatible peripheral instances and clock routing."
+        }
+      },
+      {
+        "sourcePinNumber": "30",
+        "decision": "BLOCKED_CONFLICT",
+        "deepseek": {
+          "confidence": 0.6,
+          "evidenceRefs": [
+            "sourcePin:30",
+            "targetPin:30"
+          ],
+          "reason": "Board PA9_TX routes to CH340N RXD; target has USART0_TX on this pad where source names USART1_TX, so firmware instance migration requires review.",
+          "sourcePinNumber": "30",
+          "status": "pending_review",
+          "targetFunction": "USART0_TX",
+          "targetPinNumber": "30"
+        },
+        "qwen": {
+          "sourcePinNumber": "30",
+          "targetPinNumber": "30",
+          "targetFunction": "PA9",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:30",
+            "targetPin:30"
+          ],
+          "reason": "Source: PA9 with USART1_TX/TIM1_CH2; target: PA9 with USART0_TX/TIMER0_CH1. Confirmed in topology as PA9_TX → CH340N RXD. But USART1→USART0 migration requires firmware reconfiguration; no evidence of automatic remap or aliasing."
+        }
+      },
+      {
+        "sourcePinNumber": "31",
+        "decision": "BLOCKED_CONFLICT",
+        "deepseek": {
+          "confidence": 0.6,
+          "evidenceRefs": [
+            "sourcePin:31",
+            "targetPin:31"
+          ],
+          "reason": "Board PA10_RX routes to CH340N TXD; target has USART0_RX on this pad where source names USART1_RX, so firmware instance migration requires review.",
+          "sourcePinNumber": "31",
+          "status": "pending_review",
+          "targetFunction": "USART0_RX",
+          "targetPinNumber": "31"
+        },
+        "qwen": {
+          "sourcePinNumber": "31",
+          "targetPinNumber": "31",
+          "targetFunction": "PA10",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:31",
+            "targetPin:31"
+          ],
+          "reason": "Source: PA10 with USART1_RX/TIM1_CH3; target: PA10 with USART0_RX/TIMER0_CH2. Matches topology (PA10_RX → CH340N TXD), but USART1→USART0 migration is not trivial — clock, IRQ, and register base differ."
+        }
+      },
+      {
+        "sourcePinNumber": "32",
+        "decision": "BLOCKED_REVIEW_REQUIRED",
+        "deepseek": {
+          "confidence": 0.65,
+          "evidenceRefs": [
+            "sourcePin:32",
+            "targetPin:32"
+          ],
+          "reason": "PA11 exists on the same pin and is multiplexed; actual USB D+/D- is routed through CH340N, not MCU U1, so no native MCU USB route is claimed.",
+          "sourcePinNumber": "32",
+          "status": "pending_review",
+          "targetFunction": "PA11",
+          "targetPinNumber": "32"
+        },
+        "qwen": {
+          "sourcePinNumber": "32",
+          "targetPinNumber": "32",
+          "targetFunction": "PA11",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:32",
+            "targetPin:32"
+          ],
+          "reason": "Source: PA11 with USART1_CTS/CANRX/USBDP; target: PA11 with USART0_CTS/CAN0_RX/USBDM. USART1→USART0 and CAN→CAN0 shifts indicate peripheral instance renumbering; USB differential pair naming (USBDP vs USBDM) suggests polarity or routing awareness needed."
+        }
+      },
+      {
+        "sourcePinNumber": "33",
+        "decision": "BLOCKED_REVIEW_REQUIRED",
+        "deepseek": {
+          "confidence": 0.65,
+          "evidenceRefs": [
+            "sourcePin:33",
+            "targetPin:33"
+          ],
+          "reason": "PA12 exists on the same pin and is multiplexed; actual USB D+/D- is routed through CH340N, not MCU U1, so no native MCU USB route is claimed.",
+          "sourcePinNumber": "33",
+          "status": "pending_review",
+          "targetFunction": "PA12",
+          "targetPinNumber": "33"
+        },
+        "qwen": {
+          "sourcePinNumber": "33",
+          "targetPinNumber": "33",
+          "targetFunction": "PA12",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:33",
+            "targetPin:33"
+          ],
+          "reason": "Source: PA12 with USART1_RTS/CANTX/USBDP; target: PA12 with USART0_RTS/CAN0_TX/USBDP. Same as PA11: USART1→USART0 and CAN→CAN0 require firmware updates; USBDP appears consistent but USB PHY enablement is not verified."
+        }
+      },
+      {
+        "sourcePinNumber": "34",
+        "decision": "BLOCKED_REVIEW_REQUIRED",
+        "deepseek": {
+          "confidence": 0.5,
+          "evidenceRefs": [
+            "sourcePin:34",
+            "targetPin:34"
+          ],
+          "reason": "SWDIO is shared with JTAG/debug and GPIO multiplexing on both devices; firmware/debug-mode selection is not proven.",
+          "sourcePinNumber": "34",
+          "status": "pending_review",
+          "targetFunction": "JTMS, SWDIO",
+          "targetPinNumber": "34"
+        },
+        "qwen": {
+          "sourcePinNumber": "34",
+          "targetPinNumber": "34",
+          "targetFunction": "JTMS, SWDIO",
+          "status": "pending_review",
+          "confidence": 0.9,
+          "evidenceRefs": [
+            "sourcePin:34",
+            "targetPin:34"
+          ],
+          "reason": "Both devices multiplex SWDIO on PA13 with JTAG (JTMS/JTDI). Topology confirms net SWDIO connects to H5 pin 2, but debug mode selection (SWD vs JTAG) depends on firmware configuration and boot state — not provable from pin tables alone."
+        }
+      },
+      {
+        "sourcePinNumber": "35",
+        "decision": "BLOCKED_CONFLICT",
+        "deepseek": {
+          "confidence": 0.85,
+          "evidenceRefs": [
+            "sourcePin:35",
+            "targetPin:35"
+          ],
+          "reason": "Same pin and both datasheets document VSS_2; ground electrical conditions still require confirmation.",
+          "sourcePinNumber": "35",
+          "status": "pending_review",
+          "targetFunction": "VSS_2",
+          "targetPinNumber": "35"
+        },
+        "qwen": {
+          "sourcePinNumber": "35",
+          "targetPinNumber": "35",
+          "targetFunction": "VSS_2",
+          "status": "candidate",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:35",
+            "targetPin:35"
+          ],
+          "reason": "Source: V SS_2 (S); target: VSS_2 (P). Both designate pin 35 as digital ground; topology confirms GND net connection; no electrical conflict indicated."
+        }
+      },
+      {
+        "sourcePinNumber": "36",
+        "decision": "BLOCKED_CONFLICT",
+        "deepseek": {
+          "confidence": 0.85,
+          "evidenceRefs": [
+            "sourcePin:36",
+            "targetPin:36"
+          ],
+          "reason": "Same pin and both datasheets document VDD_2; supply electrical conditions still require confirmation.",
+          "sourcePinNumber": "36",
+          "status": "pending_review",
+          "targetFunction": "VDD_2",
+          "targetPinNumber": "36"
+        },
+        "qwen": {
+          "sourcePinNumber": "36",
+          "targetPinNumber": "36",
+          "targetFunction": "VDD_2",
+          "status": "candidate",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:36",
+            "targetPin:36"
+          ],
+          "reason": "Source: V DD_2 (S); target: VDD_2 (P). Both designate pin 36 as secondary digital power supply; topology confirms +3.3V net; no voltage/current mismatch evident."
+        }
+      },
+      {
+        "sourcePinNumber": "37",
+        "decision": "BLOCKED_REVIEW_REQUIRED",
+        "deepseek": {
+          "confidence": 0.5,
+          "evidenceRefs": [
+            "sourcePin:37",
+            "targetPin:37"
+          ],
+          "reason": "SWCLK is shared with JTAG/debug and GPIO multiplexing on both devices; firmware/debug-mode selection is not proven.",
+          "sourcePinNumber": "37",
+          "status": "pending_review",
+          "targetFunction": "JTCK, SWCLK",
+          "targetPinNumber": "37"
+        },
+        "qwen": {
+          "sourcePinNumber": "37",
+          "targetPinNumber": "37",
+          "targetFunction": "JTCK, SWCLK",
+          "status": "pending_review",
+          "confidence": 0.9,
+          "evidenceRefs": [
+            "sourcePin:37",
+            "targetPin:37"
+          ],
+          "reason": "Both devices multiplex SWCLK on PA14 with JTAG (JTCK/JTDI). Topology confirms net SWCLK connects to H5 pin 3, but debug interface mode (SWD vs JTAG) is firmware- and boot-dependent — not resolvable from pin evidence."
+        }
+      },
+      {
+        "sourcePinNumber": "38",
+        "decision": "BLOCKED_REVIEW_REQUIRED",
+        "deepseek": {
+          "confidence": 0.55,
+          "evidenceRefs": [
+            "sourcePin:38",
+            "targetPin:38"
+          ],
+          "reason": "PA15/JTDI is shared with JTAG and remappable GPIO/peripheral functions on both devices; debug and firmware selection are unresolved.",
+          "sourcePinNumber": "38",
+          "status": "pending_review",
+          "targetFunction": "JTDI",
+          "targetPinNumber": "38"
+        },
+        "qwen": {
+          "sourcePinNumber": "38",
+          "targetPinNumber": "38",
+          "targetFunction": "JTDI",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:38",
+            "targetPin:38"
+          ],
+          "reason": "Source: PA15 with JTDI/TIM2_CH1_ETR/SPI1_NSS; target: PA15 with JTDI/TIMER1_CH0/TIMER1_ETI/SPI0_NSS. JTAG function preserved, but peripheral numbering shift (TIM2→TIMER1, SPI1→SPI0) indicates register map divergence."
+        }
+      },
+      {
+        "sourcePinNumber": "39",
+        "decision": "BLOCKED_REVIEW_REQUIRED",
+        "deepseek": {
+          "confidence": 0.55,
+          "evidenceRefs": [
+            "sourcePin:39",
+            "targetPin:39"
+          ],
+          "reason": "PB3/JTDO is shared with JTAG and remappable GPIO/peripheral functions on both devices; debug and firmware selection are unresolved.",
+          "sourcePinNumber": "39",
+          "status": "pending_review",
+          "targetFunction": "JTDO",
+          "targetPinNumber": "39"
+        },
+        "qwen": {
+          "sourcePinNumber": "39",
+          "targetPinNumber": "39",
+          "targetFunction": "JTDO",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:39",
+            "targetPin:39"
+          ],
+          "reason": "Source: PB3 with JTDO/TIM2_CH2/TRACESWO/SPI1_SCK; target: PB3 with JTDO/TIMER1_CH1/SPI0_SCK. JTAG function preserved, but peripheral instance shift (TIM2→TIMER1, SPI1→SPI0) invalidates register-level compatibility."
+        }
+      },
+      {
+        "sourcePinNumber": "40",
+        "decision": "BLOCKED_REVIEW_REQUIRED",
+        "deepseek": {
+          "confidence": 0.55,
+          "evidenceRefs": [
+            "sourcePin:40",
+            "targetPin:40"
+          ],
+          "reason": "PB4/NJTRST is shared with JTAG and remappable GPIO/peripheral functions on both devices; debug and firmware selection are unresolved.",
+          "sourcePinNumber": "40",
+          "status": "pending_review",
+          "targetFunction": "NJTRST",
+          "targetPinNumber": "40"
+        },
+        "qwen": {
+          "sourcePinNumber": "40",
+          "targetPinNumber": "40",
+          "targetFunction": "NJTRST",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:40",
+            "targetPin:40"
+          ],
+          "reason": "Source: PB4 with JNTRST/TIM3_CH1/SPI1_MISO; target: PB4 with NJTRST/TIMER2_CH0/SPI0_MISO. JTAG reset function preserved, but peripheral numbering shift (TIM3→TIMER2, SPI1→SPI0) requires firmware adaptation."
+        }
+      },
+      {
+        "sourcePinNumber": "41",
+        "decision": "BLOCKED_REVIEW_REQUIRED",
+        "deepseek": {
+          "confidence": 0.65,
+          "evidenceRefs": [
+            "sourcePin:41",
+            "targetPin:41"
+          ],
+          "reason": "PB5 is multiplexed on both devices; firmware I2C/timer/SPI selection and remap behavior are not proven.",
+          "sourcePinNumber": "41",
+          "status": "pending_review",
+          "targetFunction": "PB5",
+          "targetPinNumber": "41"
+        },
+        "qwen": {
+          "sourcePinNumber": "41",
+          "targetPinNumber": "41",
+          "targetFunction": "PB5",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:41",
+            "targetPin:41"
+          ],
+          "reason": "Source: PB5 with I2C1_SMBAl/TIM3_CH2/SPI1_MOSI; target: PB5 with I2C0_SMBA/TIMER2_CH1/SPI0_MOSI. Peripheral numbering shift (I2C1→I2C0, TIM3→TIMER2, SPI1→SPI0) invalidates drop-in replacement."
+        }
+      },
+      {
+        "sourcePinNumber": "42",
+        "decision": "BLOCKED_REVIEW_REQUIRED",
+        "deepseek": {
+          "confidence": 0.6,
+          "evidenceRefs": [
+            "sourcePin:42",
+            "targetPin:42"
+          ],
+          "reason": "PB6 is multiplexed and USART numbering/remap differs between datasheets; firmware selection requires review.",
+          "sourcePinNumber": "42",
+          "status": "pending_review",
+          "targetFunction": "PB6",
+          "targetPinNumber": "42"
+        },
+        "qwen": {
+          "sourcePinNumber": "42",
+          "targetPinNumber": "42",
+          "targetFunction": "PB6",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:42",
+            "targetPin:42"
+          ],
+          "reason": "Source: PB6 with I2C1_SCL/TIM4_CH1/USART1_TX; target: PB6 with I2C0_SCL/TIMER3_CH0/USART0_TX. Multiple peripheral shifts (I2C1→I2C0, TIM4→TIMER3, USART1→USART0) indicate comprehensive firmware porting required."
+        }
+      },
+      {
+        "sourcePinNumber": "43",
+        "decision": "BLOCKED_REVIEW_REQUIRED",
+        "deepseek": {
+          "confidence": 0.6,
+          "evidenceRefs": [
+            "sourcePin:43",
+            "targetPin:43"
+          ],
+          "reason": "PB7 is multiplexed and USART numbering/remap differs between datasheets; firmware selection requires review.",
+          "sourcePinNumber": "43",
+          "status": "pending_review",
+          "targetFunction": "PB7",
+          "targetPinNumber": "43"
+        },
+        "qwen": {
+          "sourcePinNumber": "43",
+          "targetPinNumber": "43",
+          "targetFunction": "PB7",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:43",
+            "targetPin:43"
+          ],
+          "reason": "Source: PB7 with I2C1_SDA/TIM4_CH2/USART1_RX; target: PB7 with I2C0_SDA/TIMER3_CH1/USART0_RX. Same as PB6: triple peripheral instance shift (I2C1→I2C0, TIM4→TIMER3, USART1→USART0) precludes direct reuse."
+        }
+      },
+      {
+        "sourcePinNumber": "44",
+        "decision": "BLOCKED_CONFLICT",
+        "deepseek": {
+          "confidence": 0.8,
+          "evidenceRefs": [
+            "sourcePin:44",
+            "targetPin:44"
+          ],
+          "reason": "Same pin and both datasheets document BOOT0; boot configuration and board strap compatibility still require engineer review.",
+          "sourcePinNumber": "44",
+          "status": "pending_review",
+          "targetFunction": "BOOT0",
+          "targetPinNumber": "44"
+        },
+        "qwen": {
+          "sourcePinNumber": "44",
+          "targetPinNumber": "44",
+          "targetFunction": "BOOT0",
+          "status": "candidate",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:44",
+            "targetPin:44"
+          ],
+          "reason": "Source: BOOT0 (I); target: BOOT0 (I). Both designate pin 44 as boot mode select; topology confirms net BOOT0 connects to R2 and SW2 — no electrical or functional conflict indicated."
+        }
+      },
+      {
+        "sourcePinNumber": "45",
+        "decision": "BLOCKED_REVIEW_REQUIRED",
+        "deepseek": {
+          "confidence": 0.65,
+          "evidenceRefs": [
+            "sourcePin:45",
+            "targetPin:45"
+          ],
+          "reason": "PB8 is multiplexed on both devices; firmware timer/I2C/CAN selection and remap behavior are not proven.",
+          "sourcePinNumber": "45",
+          "status": "pending_review",
+          "targetFunction": "PB8",
+          "targetPinNumber": "45"
+        },
+        "qwen": {
+          "sourcePinNumber": "45",
+          "targetPinNumber": "45",
+          "targetFunction": "PB8",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:45",
+            "targetPin:45"
+          ],
+          "reason": "Source: PB8 with TIM4_CH3/I2C1_SCL/CANRX; target: PB8 with TIMER3_CH2/I2C0_SCL/CAN0_RX. Peripheral numbering shift (TIM4→TIMER3, I2C1→I2C0, CAN→CAN0) invalidates register compatibility."
+        }
+      },
+      {
+        "sourcePinNumber": "46",
+        "decision": "BLOCKED_REVIEW_REQUIRED",
+        "deepseek": {
+          "confidence": 0.65,
+          "evidenceRefs": [
+            "sourcePin:46",
+            "targetPin:46"
+          ],
+          "reason": "PB9 is multiplexed on both devices; firmware timer/I2C/CAN selection and remap behavior are not proven.",
+          "sourcePinNumber": "46",
+          "status": "pending_review",
+          "targetFunction": "PB9",
+          "targetPinNumber": "46"
+        },
+        "qwen": {
+          "sourcePinNumber": "46",
+          "targetPinNumber": "46",
+          "targetFunction": "PB9",
+          "status": "pending_review",
+          "confidence": 0.95,
+          "evidenceRefs": [
+            "sourcePin:46",
+            "targetPin:46"
+          ],
+          "reason": "Source: PB9 with TIM4_CH4/I2C1_SDA/CANTX; target: PB9 with TIMER3_CH3/I2C0_SDA/CAN0_TX. Same pattern: TIM4→TIMER3, I2C1→I2C0, CAN→CAN0 shifts require full firmware porting."
+        }
+      },
+      {
+        "sourcePinNumber": "47",
+        "decision": "BLOCKED_CONFLICT",
+        "deepseek": {
+          "confidence": 0.85,
+          "evidenceRefs": [
+            "sourcePin:47",
+            "targetPin:47"
+          ],
+          "reason": "Same pin and both datasheets document VSS_3; ground electrical conditions still require confirmation.",
+          "sourcePinNumber": "47",
+          "status": "pending_review",
+          "targetFunction": "VSS_3",
+          "targetPinNumber": "47"
+        },
+        "qwen": {
+          "sourcePinNumber": "47",
+          "targetPinNumber": "47",
+          "targetFunction": "VSS_3",
+          "status": "candidate",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:47",
+            "targetPin:47"
+          ],
+          "reason": "Source: V SS_3 (S); target: VSS_3 (P). Both designate pin 47 as digital ground supply; topology confirms GND net connection; no electrical conflict indicated."
+        }
+      },
+      {
+        "sourcePinNumber": "48",
+        "decision": "BLOCKED_CONFLICT",
+        "deepseek": {
+          "confidence": 0.85,
+          "evidenceRefs": [
+            "sourcePin:48",
+            "targetPin:48"
+          ],
+          "reason": "Same pin and both datasheets document VDD_3; supply electrical conditions still require confirmation.",
+          "sourcePinNumber": "48",
+          "status": "pending_review",
+          "targetFunction": "VDD_3",
+          "targetPinNumber": "48"
+        },
+        "qwen": {
+          "sourcePinNumber": "48",
+          "targetPinNumber": "48",
+          "targetFunction": "VDD_3",
+          "status": "candidate",
+          "confidence": 0.99,
+          "evidenceRefs": [
+            "sourcePin:48",
+            "targetPin:48"
+          ],
+          "reason": "Source: V DD_3 (S); target: VDD_3 (P). Both designate pin 48 as tertiary digital power supply; topology confirms +3.3V net; no voltage or current rating mismatch evident."
+        }
+      }
+    ],
+    "executionEligiblePins": [],
+    "note": "Agreement only advances candidates to human review. No model result grants execution approval."
   }
 }

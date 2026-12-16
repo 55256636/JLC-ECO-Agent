@@ -17,6 +17,11 @@ eco-agent cross-validate-models `
 
 Every candidate remains subject to human review. A self-reported confidence value is not a calibrated probability; a pin is not even promoted to human review unless both outputs agree, both cite the supplied pin evidence, both mark it as a candidate, and both report confidence at least 0.80. No output becomes execution approval. Missing credentials, malformed responses, conflicts, and low confidence fail closed.
 
-## Current run
+## Current real evaluation
 
-This repository currently records a real preflight only. Neither `DEEPSEEK_API_KEY` nor `DASHSCOPE_API_KEY` was available to the runner, so it made zero HTTP requests and wrote no model response or candidate result. Agreement, conflicts, pending-review counts, latency, and token usage are consequently `null`, not zero. The sanitized request payloads and missing-credential reason are preserved for a reproducible rerun once both credentials are available.
+Both providers returned a complete 48-pin result using the same 37-component topology and the same evidence prompt (`promptSha256` is in the report). DeepSeek `deepseek-flash` completed in 19,434 ms with 36,925 prompt and 7,337 completion tokens. Qwen `qwen-plus` on the Beijing endpoint completed in 145,851 ms with 40,272 prompt and 6,439 completion tokens. Both returned all 48 pins with `finish_reason=stop`.
+
+The model-disposition agreement is 28/48 (58.33%); 20 pins have differing target function or disposition and remain blocked for per-pin adjudication. DeepSeek marks 48 pins pending human review under the conservative status/confidence/evidence-citation rule; Qwen marks 34 pending. These are model-derived review counts, not approval. SWDIO 34 and SWCLK 37 remain `BLOCKED_REVIEW_REQUIRED` and `pending_review` in both outputs. No pin is execution-eligible. Raw API responses, parsed candidates, sanitized requests, token usage, latency, conflict list, and per-pin adjudication are committed under this directory.
+
+An earlier live attempt is preserved at `attempts/20261216T112021-before-token-limit-retry/`: Qwen completed, while DeepSeek hit its 8,192-token output limit and returned truncated JSON. That failed candidate is not included in the comparison. The final run used `max_tokens=32768` and completed both responses without truncation.
+

@@ -1,0 +1,41 @@
+{
+  "status": "INCOMPLETE_MODEL_RUN",
+  "reason": "DeepSeek completion reached max_tokens 8192 and JSON was truncated; Qwen returned a valid 48-pin candidate. Preserved before retry.",
+  "files": [
+    {
+      "path": "cross-validation-report.json",
+      "sizeBytes": 5140,
+      "sha256": "8789f048ae47397d18e54977c77d525b914252eb9cf3af1f5f66e45b8fdbb41d"
+    },
+    {
+      "path": "raw/deepseek.response.json",
+      "sizeBytes": 30967,
+      "sha256": "1375d97a13ba875c438c2f0f9940e6ea0c0a9e5ad544ba09fb513f6e477c37ff"
+    },
+    {
+      "path": "raw/qwen.candidate.json",
+      "sizeBytes": 20079,
+      "sha256": "ce0f406b8e50149d19d67661135408fe9488948ae18b8e71436a0b43dffe690c"
+    },
+    {
+      "path": "raw/qwen.response.json",
+      "sizeBytes": 20620,
+      "sha256": "a61929760eb8332c3a3f18bf13b6487bc9908da146ba46ad10fbb1fca2134bf3"
+    },
+    {
+      "path": "requests/deepseek.request.json",
+      "sizeBytes": 201527,
+      "sha256": "91bb5f2b23d8baa380400bc82d901cf7bbf87c0a98fa9656536d8cf52b0d2820"
+    },
+    {
+      "path": "requests/qwen.request.json",
+      "sizeBytes": 201522,
+      "sha256": "924b26340bb9f538dec6ea31459a104eead2efb2f794f7de36fe2b9327b73e94"
+    },
+    {
+      "path": "run.log",
+      "sizeBytes": 233,
+      "sha256": "7abaa719df5de697d5a664681dc10299b850c92390ecc47e218bebcf48039da9"
+    }
+  ]
+}

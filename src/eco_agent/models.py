@@ -29,7 +29,7 @@ PROVIDERS = {
         "defaultBaseUrl": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
     },
 }
-REQUEST_PARAMETERS = {"temperature": 0, "max_tokens": 8192, "response_format": {"type": "json_object"}}
+REQUEST_PARAMETERS = {"temperature": 0, "max_tokens": 32768, "response_format": {"type": "json_object"}}
 
 
 def _read(path: Path) -> Any:
@@ -65,6 +65,99 @@ def _build_messages(
         "电气兼容性无法由材料确认时，必须标记 pending_review 或 blocked。置信度是你的主观估计，不是校准概率。"
         "请只返回符合用户 JSON 结构的 JSON 对象，不输出 Markdown。"
     )
+    compact_topology = {
+        "schemaVersion": topology.get("schemaVersion"),
+        "source": topology.get("source"),
+        "summary": topology["schematic"]["summary"],
+        "components": [
+            {
+                "designator": component["designator"],
+                "model": component.get("model"),
+                "value": component.get("value"),
+                "footprint": component.get("footprint"),
+                "pins": [
+                    {"number": pin["number"], "name": pin["name"], "net": pin.get("net")}
+                    for pin in component.get("pins", [])
+                ],
+            }
+            for component in topology["schematic"]["components"]
+        ],
+        "nets": [
+            {
+                "name": net["name"],
+                "pins": [
+                    {"designator": pin["designator"], "pinNumber": pin["pinNumber"], "pinName": pin.get("pinName")}
+                    for pin in net.get("pins", [])
+                ],
+            }
+            for net in topology["schematic"]["nets"]
+        ],
+        "bom": topology["schematic"].get("bom"),
+    }
+
+    def compact_datasheet(document: dict[str, Any]) -> dict[str, Any]:
+        return {
+            "partNumber": document["partNumber"],
+            "manufacturer": document.get("manufacturer"),
+            "package": document["package"],
+            "datasheet": document["datasheet"],
+            "pins": [
+                {
+                    "number": pin["number"],
+                    "name": pin["name"],
+                    "type": pin.get("type"),
+                    "ioLevel": pin.get("ioLevel"),
+                    "defaultFunction": pin.get("defaultFunction"),
+                    "alternateFunctions": pin.get("alternateFunctions", []),
+                    "reviewStatus": pin.get("reviewStatus"),
+                    "evidence": {
+                        key: pin["evidence"].get(key)
+                        for key in ("page", "excerpt", "excerptSha256", "confidence")
+                    },
+                }
+                for pin in document["pins"]
+            ],
+        }
+
+    compact_critical = {
+        "project": critical_evidence["project"],
+        "criticalPins": [
+            {
+                key: item.get(key)
+                for key in (
+                    "role", "pinNumber", "projectNet", "sourceName", "targetName",
+                    "sourceDefaultFunction", "targetDefaultFunction", "sourceAlternateFunctions",
+                    "targetAlternateFunctions", "sourceStatusPreserved", "targetStatusPreserved",
+                    "evidenceConditions", "disposition", "executionGate", "reason",
+                    "sourceEvidence", "targetEvidence",
+                )
+            }
+            for item in critical_evidence["criticalPins"]
+        ],
+        "actualUsbInterface": {
+            "summary": critical_evidence["actualUsbInterface"]["summary"],
+            "paths": [
+                {key: path.get(key) for key in ("net", "connector", "usbBridge", "mcuPinsOnThisNet", "pathVerifiedFromRealTopology")}
+                for path in critical_evidence["actualUsbInterface"]["paths"]
+            ],
+        },
+        "actualClockInterfaces": {
+            "summary": critical_evidence["actualClockInterfaces"]["summary"],
+            "paths": [
+                {key: path.get(key) for key in ("interface", "crystal", "mcuInputPin", "mcuOutputPin", "inputNet", "outputNet", "pathVerifiedFromRealTopology", "executionGate")}
+                for path in critical_evidence["actualClockInterfaces"]["paths"]
+            ],
+        },
+        "actualUartInterface": {
+            "summary": critical_evidence["actualUartInterface"]["summary"],
+            "paths": [
+                {key: path.get(key) for key in ("net", "mcuPin", "usbBridgePin", "sourceFunction", "targetFunction", "pathVerifiedFromRealTopology", "disposition", "executionGate")}
+                for path in critical_evidence["actualUartInterface"]["paths"]
+            ],
+        },
+        "criticalDisposition": critical_evidence["criticalDisposition"],
+    }
+
     payload = {
         "task": "为真实 STM32F103C8T6 到 GD32F103C8T6 ECO 生成完整 48 脚候选映射；相同物理焊盘号只是候选，严禁自动批准。",
         "requiredOutput": {
@@ -90,10 +183,10 @@ def _build_messages(
             "The actual USB-C D+/D- route is through CH340N and not MCU U1; do not invent native MCU USB routing.",
             "Use confidence from 0 to 1 as a self-rating only; use low confidence or pending_review when uncertain.",
         ],
-        "realProjectTopology": topology,
-        "sourceDatasheetPinEvidence": source_pins,
-        "targetDatasheetPinEvidence": target_pins,
-        "criticalPinAndInterfaceEvidence": critical_evidence,
+        "realProjectTopology": compact_topology,
+        "sourceDatasheetPinEvidence": compact_datasheet(source_pins),
+        "targetDatasheetPinEvidence": compact_datasheet(target_pins),
+        "criticalPinAndInterfaceEvidence": compact_critical,
     }
     return [
         {"role": "system", "content": system},
@@ -220,7 +313,12 @@ def _compare_candidates(deepseek: dict[str, Any], qwen: dict[str, Any]) -> dict[
         else:
             conflicts.append({"sourcePinNumber": pin, "deepseek": left, "qwen": right})
         confidence_ok = bool(left and right) and all(_row_is_review_ready(row) for row in (left, right))
-        decision = "AWAITING_HUMAN_REVIEW" if same and confidence_ok else ("BLOCKED_CONFLICT" if left and right and not same else "BLOCKED_UNRESOLVED")
+        decision = (
+            "AWAITING_HUMAN_REVIEW" if same and confidence_ok
+            else "BLOCKED_REVIEW_REQUIRED" if same
+            else "BLOCKED_CONFLICT" if left and right
+            else "BLOCKED_UNRESOLVED"
+        )
         adjudications.append({"sourcePinNumber": pin, "decision": decision, "deepseek": left, "qwen": right})
     return {
         "comparedSourcePinCount": 48,
