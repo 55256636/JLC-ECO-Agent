@@ -1,0 +1,2 @@
+
+{"ok":true,"value":{"status":"INJECTED_FAILURE_AFTER_PARTIAL_MUTATION","steps":[{"operation":"readback after actual remove","u1Present":false,"manufacturerPart":null}],"failure":{"message":"INJECTED_FAILURE_AFTER_SUCCESSFUL_U1_DELETE","code":"INJECTED_FAILURE"}},"logs":[],"durationMs":15}

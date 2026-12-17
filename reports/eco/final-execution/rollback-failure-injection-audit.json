@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "eco-final-failure-injection-rollback.v1",
+  "clone": "D:\\JLC-ECO-Agent\\data\\baseline\\eco_runs\\gd32-final-rollback-test\\project",
+  "snapshot": "D:\\JLC-ECO-Agent\\data\\baseline\\eco_runs\\gd32-final-20261217\\snapshot",
+  "injection": {
+    "status": "INJECTED_FAILURE_AFTER_PARTIAL_MUTATION",
+    "steps": [
+      {
+        "operation": "readback after actual remove",
+        "u1Present": false,
+        "manufacturerPart": null
+      }
+    ],
+    "failure": {
+      "message": "INJECTED_FAILURE_AFTER_SUCCESSFUL_U1_DELETE",
+      "code": "INJECTED_FAILURE"
+    }
+  },
+  "failedAttempt": {
+    "operation": "invalid target add was ignored by CLI as a no-op; controlled workflow exception injected immediately after confirmed U1 deletion",
+    "code": "INJECTED_FAILURE",
+    "mutationBeforeFailure": "U1 schematic component removed with real CLI and saved on isolated clone",
+    "rollback": "closed the isolated CLI session then restored each of the five snapshot files byte-for-byte"
+  },
+  "beforeRestore": {
+    "definition": "SHA256 of UTF-8 compact sorted-key JSON slash-relative file manifest",
+    "treeSha256": "01b4f78c289edf730ee602a0475da5f892e7961960774f3e8a86ce2e4c3051d0",
+    "fileCount": 5,
+    "files": [
+      {
+        "path": "STM32f103c8t6最小系统板.eprj3",
+        "sizeBytes": 1929,
+        "sha256": "3a1ce7703b25254a8150055a06cd520566e0ecd02aa1bcb93f7ba5b7673d8401"
+      },
+      {
+        "path": "eprj3-intro.md",
+        "sizeBytes": 5831,
+        "sha256": "562c143f175d6d8f86f9566f28444a5154caa9d4c01ee4d57eea092910486c5f"
+      },
+      {
+        "path": "pcb/PCB1.epcb2",
+        "sizeBytes": 1997740,
+        "sha256": "eb309940453cf970ca48b00374c144f073a245b23579043ad225656d6e1566d8"
+      },
+      {
+        "path": "sch/Schematic1/P1.esch2",
+        "sizeBytes": 961980,
+        "sha256": "2c7e5f7d5a16f914910520058d96e2a18040b122a14ba14e1f7ec3bae74b405d"
+      },
+      {
+        "path": "sch/Schematic1/Schematic1.ecfg",
+        "sizeBytes": 440,
+        "sha256": "d9243ea7cbd372550809ccadfbc2f840fa3868aa41c27ae01114bd3c87b461cf"
+      }
+    ]
+  },
+  "restored": {
+    "definition": "SHA256 of UTF-8 compact sorted-key JSON slash-relative file manifest",
+    "treeSha256": "b4429ac63c7dc5411386840644d9dcf1a59fb8cddf54ad9788c1e644b1b63738",
+    "fileCount": 5,
+    "files": [
+      {
+        "path": "STM32f103c8t6最小系统板.eprj3",
+        "sizeBytes": 1929,
+        "sha256": "3a1ce7703b25254a8150055a06cd520566e0ecd02aa1bcb93f7ba5b7673d8401"
+      },
+      {
+        "path": "eprj3-intro.md",
+        "sizeBytes": 5831,
+        "sha256": "562c143f175d6d8f86f9566f28444a5154caa9d4c01ee4d57eea092910486c5f"
+      },
+      {
+        "path": "pcb/PCB1.epcb2",
+        "sizeBytes": 1997740,
+        "sha256": "eb309940453cf970ca48b00374c144f073a245b23579043ad225656d6e1566d8"
+      },
+      {
+        "path": "sch/Schematic1/P1.esch2",
+        "sizeBytes": 1136715,
+        "sha256": "ecf91dcaa6950b82a9cb3fb119dab83ef06aac558ee323dfb3dfd32f6e1f2fa5"
+      },
+      {
+        "path": "sch/Schematic1/Schematic1.ecfg",
+        "sizeBytes": 440,
+        "sha256": "d9243ea7cbd372550809ccadfbc2f840fa3868aa41c27ae01114bd3c87b461cf"
+      }
+    ]
+  },
+  "expectedSnapshot": {
+    "definition": "SHA256 of UTF-8 compact sorted-key JSON slash-relative file manifest",
+    "treeSha256": "b4429ac63c7dc5411386840644d9dcf1a59fb8cddf54ad9788c1e644b1b63738",
+    "fileCount": 5,
+    "files": [
+      {
+        "path": "STM32f103c8t6最小系统板.eprj3",
+        "sizeBytes": 1929,
+        "sha256": "3a1ce7703b25254a8150055a06cd520566e0ecd02aa1bcb93f7ba5b7673d8401"
+      },
+      {
+        "path": "eprj3-intro.md",
+        "sizeBytes": 5831,
+        "sha256": "562c143f175d6d8f86f9566f28444a5154caa9d4c01ee4d57eea092910486c5f"
+      },
+      {
+        "path": "pcb/PCB1.epcb2",
+        "sizeBytes": 1997740,
+        "sha256": "eb309940453cf970ca48b00374c144f073a245b23579043ad225656d6e1566d8"
+      },
+      {
+        "path": "sch/Schematic1/P1.esch2",
+        "sizeBytes": 1136715,
+        "sha256": "ecf91dcaa6950b82a9cb3fb119dab83ef06aac558ee323dfb3dfd32f6e1f2fa5"
+      },
+      {
+        "path": "sch/Schematic1/Schematic1.ecfg",
+        "sizeBytes": 440,
+        "sha256": "d9243ea7cbd372550809ccadfbc2f840fa3868aa41c27ae01114bd3c87b461cf"
+      }
+    ]
+  },
+  "exactSnapshotMatch": true,
+  "originalEcoProjectUntouched": true
+}

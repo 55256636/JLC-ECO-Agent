@@ -1,0 +1,15 @@
+{
+  "command": [
+    "C:\\Program Files\\lceda-pro\\lceda-pro.exe",
+    "invoke",
+    "--session",
+    "322ea208-88c6-4d21-bf8c-16e9d05fc439",
+    "--code-file",
+    "D:\\JLC-ECO-Agent\\reports\\eco\\final-execution\\rollback_failure_injection.js",
+    "--timeout",
+    "180000"
+  ],
+  "exitCode": 0,
+  "durationSeconds": 2.0,
+  "stdoutSha256": "3f6c1101442c314263d2f386febd6afe096110c903b22d55ff41a2568b050dae"
+}
