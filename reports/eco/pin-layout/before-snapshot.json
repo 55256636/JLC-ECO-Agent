@@ -1,0 +1,42 @@
+{
+  "recordedAtUtc": "2026-12-17T11:49:23.717946+00:00",
+  "definition": "SHA256 of UTF-8 sorted-key compact JSON file manifest with slash-relative paths",
+  "treeSha256": "c6b6beb9485e44e4ef7e018ec7ab9fa705d4ab91a2a08fe64f169beefaccd763",
+  "files": [
+    {
+      "path": "eprj3-intro.md",
+      "sizeBytes": 5831,
+      "sha256": "562c143f175d6d8f86f9566f28444a5154caa9d4c01ee4d57eea092910486c5f"
+    },
+    {
+      "path": "pcb/PCB1.epcb2",
+      "sizeBytes": 1997740,
+      "sha256": "eb309940453cf970ca48b00374c144f073a245b23579043ad225656d6e1566d8"
+    },
+    {
+      "path": "sch/Schematic1/P1.esch2",
+      "sizeBytes": 1136715,
+      "sha256": "ecf91dcaa6950b82a9cb3fb119dab83ef06aac558ee323dfb3dfd32f6e1f2fa5"
+    },
+    {
+      "path": "sch/Schematic1/Schematic1.ecfg",
+      "sizeBytes": 440,
+      "sha256": "d9243ea7cbd372550809ccadfbc2f840fa3868aa41c27ae01114bd3c87b461cf"
+    },
+    {
+      "path": "STM32f103c8t6最小系统板.eprj3",
+      "sizeBytes": 1929,
+      "sha256": "3a1ce7703b25254a8150055a06cd520566e0ecd02aa1bcb93f7ba5b7673d8401"
+    }
+  ],
+  "preservedEvidence": {
+    "eval/models/review/human_approval.json": "1a64aa8a0bd3d224010bd787b2c49510c82b5376156d467d531ba2f0d6179fe8",
+    "data/datasheets/gd32f103c8t6_pins.json": "73ee40bae02073004dba272f3cb04d456115886d28f35227f3a80761f0111338",
+    "reports/eco/mapped-u1-rejection-audit.json": "553fc640968d59ac5905d902cf10eb8e3aea4d079303de2dc3bbac32d982a7d1",
+    "reports/eco/replace-u1-mapped-gd32.log": "7516c21417fd430e946ed5b23c376afe381b20edb929bc99bb227fc1b27fad7d",
+    "reports/eco/derived-symbol/derived-replace-rejection-audit.json": "4949502bace8150da240e6ddf8c79c51cbd6993c8ca35e59496856b4029769de",
+    "reports/eco/replace-u1-derived-gd32.log": "21c3e08067cab8566364dd5677e3fe240999d65f69b73e0dd77f9177681bc24b"
+  },
+  "snapshotPath": "D:\\JLC-ECO-Agent\\data\\baseline\\eco_runs\\gd32-pin-layout-20261217\\snapshot",
+  "sourceProject": "D:\\JLC-ECO-Agent\\data\\baseline\\eco_runs\\gd32f103c8t6-20261217\\project"
+}

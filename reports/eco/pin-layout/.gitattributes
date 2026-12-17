@@ -1,0 +1,4 @@
+*.log -text
+*.stderr -text
+*.json -text
+*.esym-source -text

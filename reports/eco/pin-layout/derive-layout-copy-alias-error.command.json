@@ -1,0 +1,16 @@
+{
+  "command": [
+    "C:\\Program Files\\lceda-pro\\lceda-pro.exe",
+    "invoke",
+    "--session",
+    "87a1199e-b385-42ae-b7c4-d630dc9c791e",
+    "--code-file",
+    "reports/eco/pin-layout/derive_pin_layout.js",
+    "--timeout",
+    "180000"
+  ],
+  "exitCode": 1,
+  "durationSeconds": 2.844,
+  "stdoutBytes": 129,
+  "stderrBytes": 59
+}
