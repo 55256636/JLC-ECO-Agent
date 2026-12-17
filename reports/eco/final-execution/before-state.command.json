@@ -1,0 +1,15 @@
+{
+  "command": [
+    "C:\\Program Files\\lceda-pro\\lceda-pro.exe",
+    "invoke",
+    "--session",
+    "87a1199e-b385-42ae-b7c4-d630dc9c791e",
+    "--code-file",
+    "D:\\JLC-ECO-Agent\\reports\\eco\\pin-layout\\capture_state.js",
+    "--timeout",
+    "180000"
+  ],
+  "exitCode": 0,
+  "durationSeconds": 4.562,
+  "stdoutSha256": "b7638990f1c3bf466638b6377bc14c159c483d97c40e7bc5a6f4d1cff95fc415"
+}

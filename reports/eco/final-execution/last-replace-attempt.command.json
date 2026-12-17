@@ -1,0 +1,15 @@
+{
+  "command": [
+    "C:\\Program Files\\lceda-pro\\lceda-pro.exe",
+    "invoke",
+    "--session",
+    "87a1199e-b385-42ae-b7c4-d630dc9c791e",
+    "--code-file",
+    "D:\\JLC-ECO-Agent\\reports\\eco\\pin-layout\\replace_u1.js",
+    "--timeout",
+    "180000"
+  ],
+  "exitCode": 0,
+  "durationSeconds": 1.516,
+  "stdoutSha256": "ec0c563d6b286421ad7d796e648d8f8ff5f0a08f60b7fc09cb1c342c2647d8e1"
+}

@@ -1,0 +1,18 @@
+{
+  "status": "REPLACE_REJECTED",
+  "operation": {
+    "ok": false,
+    "error": {
+      "code": "REPLACE_REJECTED",
+      "message": "符号外框高度偏差超过 5%（当前 250，目标 230）（目标器件 libraryUuid=0047f4b4413763fd63a0b9355bd01c41b03620b8946be1315ceb0a42c6f597d3 name=ECO_GD32F103C8T6_PINLAYOUT_W150_KEEP_LQFP48，当前器件 primitiveId=e9507）"
+    }
+  },
+  "actualFullBBox": {
+    "minX": -75,
+    "minY": -115,
+    "maxX": 75,
+    "maxY": 115
+  },
+  "lastAuthorizedAttemptConsumed": true,
+  "furtherReplaceAttemptsAllowed": false
+}
