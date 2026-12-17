@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "eco-derived-symbol-replace-rejection-audit.v1",
+  "recordedAtUtc": "2026-12-17T11:10:00.486187Z",
+  "status": "BLOCKED_REPLACE_REJECTED",
+  "authorizationScope": {
+    "projectLocalDerivedSymbolOnly": true,
+    "noSystemLibraryChanges": true,
+    "noPinNumberNameElectricalTypeOrFunctionChanges": true,
+    "noApprovalGateChanges": true,
+    "noFurtherGeometryAdjustmentOrRetryAfterThisRejection": true
+  },
+  "priorRejectionPreserved": {
+    "reportPath": "reports/eco/mapped-u1-rejection-audit.json",
+    "reportSha256": "553fc640968d59ac5905d902cf10eb8e3aea4d079303de2dc3bbac32d982a7d1",
+    "rawLogPath": "reports/eco/replace-u1-mapped-gd32.log",
+    "rawLogSha256": "7516c21417fd430e946ed5b23c376afe381b20edb929bc99bb227fc1b27fad7d",
+    "errorCode": "REPLACE_REJECTED",
+    "sourceWidth": 150,
+    "originalTargetWidth": 270,
+    "deviationPercent": 80.0,
+    "tolerancePercent": 5,
+    "retainedFootprintGeometrySha256": "a5c5dff44e1cf2f5f66d24319377aeaf260b2be17c2fc5fcf25a8a9322eef1d6"
+  },
+  "derivedAttempt": {
+    "command": "lceda-pro invoke --session 87a1199e-b385-42ae-b7c4-d630dc9c791e --code-file reports/eco/replace_u1_with_derived_gd32.js --timeout 180000",
+    "cliOuterEnvelopeOk": true,
+    "operationSucceeded": false,
+    "errorCode": "REPLACE_REJECTED",
+    "errorMessage": "符号外框宽度偏差超过 5%（当前 150，目标 290）（目标器件 libraryUuid=0047f4b4413763fd63a0b9355bd01c41b03620b8946be1315ceb0a42c6f597d3 name=ECO_GD32F103C8T6_DRAWING_W150_KEEP_LQFP48，当前器件 primitiveId=e9507）",
+    "sourceEffectiveWidth": 150,
+    "derivedBodyWidth": 150,
+    "derivedFullBBox": {
+      "minX": -145,
+      "minY": -145,
+      "maxX": 145,
+      "maxY": 145
+    },
+    "derivedEffectiveWidth": 290,
+    "effectiveWidthDeviationPercent": 93.333333,
+    "allowedTolerancePercent": 5,
+    "rootCause": "The derived body width is 150, but the GD32 side pin coordinates remain at x=-145 and x=145; EDA measures the full symbol outer frame as 290 and rejects it against the 150-wide source."
+  },
+  "geometryEvidence": {
+    "sourceBodyBBox": {
+      "minX": -75,
+      "minY": -125,
+      "maxX": 75,
+      "maxY": 125
+    },
+    "derivedBodyBBox": {
+      "minX": -75,
+      "minY": -135,
+      "maxX": 75,
+      "maxY": 135
+    },
+    "derivedFullBBox": {
+      "minX": -145,
+      "minY": -145,
+      "maxX": 145,
+      "maxY": 145
+    },
+    "targetPinGeometryDifferenceCountVersusSTM32Source": 48,
+    "derivedPinNumberNameElectricalTypeAndFunctionConsistency": true,
+    "derivedPinCoordinatesWereNotChangedByDrawingWidthEdit": true,
+    "declaration": "This drawing-only adjustment was made in the isolated project's local library to satisfy the requested EDA replace width tolerance; it does not alter the electrical pin definitions. It did not make the full measured symbol width compliant."
+  },
+  "footprintInvariant": {
+    "footprintUuid": "b54faa56988440b3bc8f4ec657d1dca3",
+    "sourceExpectedGeometrySha256": "a5c5dff44e1cf2f5f66d24319377aeaf260b2be17c2fc5fcf25a8a9322eef1d6",
+    "postRejectReadbackGeometrySha256": "a5c5dff44e1cf2f5f66d24319377aeaf260b2be17c2fc5fcf25a8a9322eef1d6",
+    "padCount": 48,
+    "schematicAndPcbUseSameFootprintUuid": true,
+    "geometryExactlyMatched": true
+  },
+  "readbackAfterReject": {
+    "schematicU1ManufacturerPart": "STM32F103C8T6",
+    "pcbU1ManufacturerPart": "STM32F103C8T6",
+    "pcbU1PinAssignmentCount": 48,
+    "pcbU1PinAssignmentSha256": "5ce6aca801012d809a9bf897eac5cf7bf540e7a9467a8838053b972bff523540",
+    "pcbNetlistWasReadFromRealEdaApi": true,
+    "schematicNetlistApiReturn": "",
+    "schematicNetlistExportAvailable": false,
+    "projectFileSetUnchanged": true,
+    "allProjectFilesByteForByteUnchanged": true,
+    "projectFilesBeforeAndAfter": {
+      "STM32f103c8t6最小系统板.eprj3": {
+        "sizeBytes": 1929,
+        "sha256Before": "3a1ce7703b25254a8150055a06cd520566e0ecd02aa1bcb93f7ba5b7673d8401",
+        "sha256After": "3a1ce7703b25254a8150055a06cd520566e0ecd02aa1bcb93f7ba5b7673d8401",
+        "identical": true
+      },
+      "eprj3-intro.md": {
+        "sizeBytes": 5831,
+        "sha256Before": "562c143f175d6d8f86f9566f28444a5154caa9d4c01ee4d57eea092910486c5f",
+        "sha256After": "562c143f175d6d8f86f9566f28444a5154caa9d4c01ee4d57eea092910486c5f",
+        "identical": true
+      },
+      "pcb/PCB1.epcb2": {
+        "sizeBytes": 1997740,
+        "sha256Before": "eb309940453cf970ca48b00374c144f073a245b23579043ad225656d6e1566d8",
+        "sha256After": "eb309940453cf970ca48b00374c144f073a245b23579043ad225656d6e1566d8",
+        "identical": true
+      },
+      "sch/Schematic1/P1.esch2": {
+        "sizeBytes": 1136715,
+        "sha256Before": "ecf91dcaa6950b82a9cb3fb119dab83ef06aac558ee323dfb3dfd32f6e1f2fa5",
+        "sha256After": "ecf91dcaa6950b82a9cb3fb119dab83ef06aac558ee323dfb3dfd32f6e1f2fa5",
+        "identical": true
+      },
+      "sch/Schematic1/Schematic1.ecfg": {
+        "sizeBytes": 440,
+        "sha256Before": "d9243ea7cbd372550809ccadfbc2f840fa3868aa41c27ae01114bd3c87b461cf",
+        "sha256After": "d9243ea7cbd372550809ccadfbc2f840fa3868aa41c27ae01114bd3c87b461cf",
+        "identical": true
+      }
+    }
+  },
+  "approvalGate": {
+    "humanApprovalSha256": "1a64aa8a0bd3d224010bd787b2c49510c82b5376156d467d531ba2f0d6179fe8",
+    "automaticPinEvidenceSha256": "73ee40bae02073004dba272f3cb04d456115886d28f35227f3a80761f0111338",
+    "swdio34AutomaticStatus": "pending_review",
+    "swclk37AutomaticStatus": "pending_review",
+    "humanApprovalRetained": true,
+    "automaticReviewDispositionChanged": false,
+    "replacementDidNotProceed": true
+  },
+  "notRunBecauseReplacementWasRejected": [
+    "GD32 post-change schematic netlist export",
+    "post-change BOM export and BOM diff",
+    "post-change ERC/DRC",
+    "ECO rollback failure injection (there was no applied ECO to roll back)",
+    "three-run post-ECO topology/BOM/DRC semantic hash comparison"
+  ],
+  "evidence": {
+    "reports/eco/replace_u1_with_derived_gd32.js": {
+      "sha256": "166cee182f94d86eec9319569118a20fd1501c3d334e2f9e69d1930c750f28c0",
+      "sizeBytes": 3139
+    },
+    "reports/eco/replace-u1-derived-gd32.log": {
+      "sha256": "21c3e08067cab8566364dd5677e3fe240999d65f69b73e0dd77f9177681bc24b",
+      "sizeBytes": 25622
+    },
+    "reports/eco/verify_u1_after_derived_rejection.js": {
+      "sha256": "0b2cd449764e1139051c9d4ec24005bec0ec04eda24d93b0d1e7ea7a40d4e88c",
+      "sizeBytes": 1385
+    },
+    "reports/eco/verify-u1-after-derived-rejection.log": {
+      "sha256": "2d740495cf2aafa217676400095ef0a36b50335d7d755259e8a96c5cf52a8913",
+      "sizeBytes": 132851
+    },
+    "reports/eco/compare_source_target_pin_geometry.js": {
+      "sha256": "4230a41d6a5e02d4e3a0924336eb5b26f464a56eaaa23c8248fbb165f305c06b",
+      "sizeBytes": 1139
+    },
+    "reports/eco/compare-source-target-pin-geometry.log": {
+      "sha256": "37f2ca9629e977a4ba9466caf7b339a3bac763ba31f0bdec508f787e0ce51f34",
+      "sizeBytes": 7973
+    },
+    "reports/eco/mcu-symbol-project-snapshot-before-replace.json": {
+      "sha256": "87d922f44e6667c9f3ad7138791fab17e594aae001af3e81fc2a2a38ebb8f4cc",
+      "sizeBytes": 1058
+    }
+  }
+}
