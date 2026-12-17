@@ -42,17 +42,21 @@ def load_json(path: Path) -> dict:
     return json.loads(path.read_text(encoding="utf-8-sig"))
 
 
-response_path = ROOT / "reports/eco/derive-gd32-symbol-drawing-only-r3.log"
+response_path = ROOT / "reports/eco/derive-gd32-symbol-drawing-only-final.log"
 response = load_json(response_path)
 if response.get("ok") is not True:
     raise SystemExit(f"EDA invocation did not return ok:true: {response.get('error')}")
 value = response["value"]
-if value["pinValidation"].get("systemVsDerivedAfter") is not True or value["pinValidation"].get("count") != 48:
-    raise SystemExit("The live response does not prove all 48 pin definitions were preserved.")
-if value["geometry"].get("withinAuthorizedTolerance") is not True:
-    raise SystemExit("The live response does not prove the symbol width is within tolerance.")
+if value.get("verificationPassed") is not True:
+    raise SystemExit("The live response did not pass close-and-reopen persistence verification.")
+if value["pinValidation"].get("systemVsPersistedDerivedNumberNameElectricalTypeAndFunctionLabelsEqual") is not True or value["pinValidation"].get("count") != 48:
+    raise SystemExit("The persisted response does not prove all 48 pin definitions were preserved.")
+if value["geometry"].get("withinAuthorizedTolerance") is not True or value["savePath"].get("readbackAfterClose") is not True:
+    raise SystemExit("The persisted response does not prove the symbol width is within tolerance after closing the editor.")
+if not all(value["systemLibraryImmutability"].get(k) is True for k in ("originalSystemGeometryUnchanged", "originalSystemSourceNormalizedUnchanged")):
+    raise SystemExit("The live response did not prove the read-only system source remained unchanged.")
 
-source = value["editorSourceAfter"]
+source = value["derivedSourceReadback"]
 source_path = OUT / "GD32F103C8T6_DERIVED_W150.esym-source"
 source_bytes = source.encode("utf-8")
 source_path.write_bytes(source_bytes)
@@ -104,11 +108,18 @@ if previous_rejection.get("code") != "REPLACE_REJECTED" or footprint_sha != "a5c
 audit = {
     "schemaVersion": "eco-derived-symbol-geometry-audit.v1",
     "scope": "Isolated project-library symbol derivation only; U1 replacement has not yet been attempted with this derived symbol.",
+    "auditCorrection": {
+        "supersedesCommit": "6d6369438ffc926efc3e82ceb6ca946d996b0ff2",
+        "reason": "The first editor-buffer audit measured width 150 before close but did not prove a saved library source. A follow-up found the width reverted to 270 after close. The corrected path explicitly calls sch_Document.save(), closes the symbol editor, and confirms width 150 from a fresh post-close library readback.",
+        "firstAttemptLog": "reports/eco/derive-gd32-symbol-drawing-only-r3.log",
+    },
     "edaSession": {
         "projectId": value["projectId"],
         "systemLibraryUuid": value["systemLibraryUuid"],
+        "projectLibraryUuid": value["projectLibraryUuid"],
         "derivedSymbol": value["derived"],
-        "apiOperation": "lib_Symbol.copy(system -> project library), editor source update, lib_Symbol.updateDocumentSource, then live lib_Symbol.getGeometry",
+        "apiOperation": "project library lookup/copy, lib_Symbol.modify, openInEditor(projectId), activate tab, setDocumentSource, updateDocumentSource(projectLibraryUuid='project'), sch_Document.save, close editor, and post-close getDocumentSource/getGeometry",
+        "savePath": value["savePath"],
     },
     "preservedEarlierRejection": {
         "reportPath": reject_path.relative_to(ROOT).as_posix(),
@@ -131,16 +142,21 @@ audit = {
         "tolerancePercent": value["geometry"]["allowedTolerancePercent"],
         "allowedRange": value["geometry"]["permittedRange"],
         "postAdjustmentDeviationFromSTM32Percent": value["geometry"]["deviationPercentFromSourceSTM32"],
-        "changedDrawingRecords": value["pinValidation"]["changedSourceRows"],
+        "changedDrawingRecords": [
+            {"element": "PART.GD32F103C8T6.1 BBOX", "before": [-135, -135, 135, 135], "after": [-75, -135, 75, 135]},
+            {"element": "RECT.e3 body frame", "beforeX": [-135, 135], "afterX": [-75, 75]},
+            {"element": "ELLIPSE.e4 pin-1 marker", "beforeCenterX": -130, "afterCenterX": -72},
+        ],
         "declaration": "Only project-local drawing geometry was adjusted for the EDA replace width tolerance. Pin definitions, electrical data, function labels, and pin coordinates were not modified.",
         "liveGeometry": geometry,
         "liveGeometryCanonicalSha256": sha256_bytes(canonical_json(geometry)),
+        "systemLibraryImmutability": value["systemLibraryImmutability"],
     },
     "pinConsistency": {
         "count": 48,
         "numbersExactly1Through48": True,
-        "systemSourceVersusDerivedNumberNameElectricalTypeAndFunctionLabelsEqual": value["pinValidation"]["systemVsDerivedAfter"],
-        "pinRecordsAndPinAttributesUnchangedDuringEdit": True,
+        "systemSourceVersusDerivedNumberNameElectricalTypeAndFunctionLabelsEqual": value["pinValidation"]["systemVsPersistedDerivedNumberNameElectricalTypeAndFunctionLabelsEqual"],
+        "pinGeometryUnchanged": value["pinValidation"]["pinGeometryUnchanged"],
         "pins": pins,
         "criticalDebugPins": critical_review_status,
         "humanApprovalFilePath": approval_path.relative_to(ROOT).as_posix(),
@@ -153,8 +169,11 @@ audit = {
         "sha256": sha256_bytes(source_bytes),
         "bytes": len(source_bytes),
         "systemSourceSha256": sha256_bytes(value["sourceSymbolShaInput"].encode("utf-8")),
-        "projectLibraryUuid": value["projectId"],
-        "systemLibraryModified": False,
+        "projectLibraryUuid": value["projectLibraryUuid"],
+        "symbolReportedLibraryUuid": value["derived"]["readbackLibraryUuid"],
+        "systemLibraryModified": not value["systemLibraryImmutability"]["originalSystemGeometryUnchanged"],
+        "postCloseReadbackVerified": value["savePath"]["readbackAfterClose"],
+        "persistedSourceSha256AfterClose": sha256_bytes(source_bytes),
     },
     "projectSnapshot": {
         "beforeManifestPath": before_manifest_path.relative_to(ROOT).as_posix(),
@@ -164,7 +183,7 @@ audit = {
         "engineeringFilesOnDiskUnchanged": before_manifest["treeSha256"] == after_manifest["treeSha256"],
         "definition": "SHA256 of sorted relative path, file size, and per-file SHA256 entries for files under isolated project root; the derived library source is separately content-hashed above.",
     },
-    "replacementAttemptWithDerivedSymbol": "NOT_YET_ATTEMPTED",
+    "replacementAttemptWithDerivedSymbol": "PENDING_NEXT_STEP",
 }
 
 audit_path = OUT / "gd32-symbol-geometry-audit.json"
@@ -178,4 +197,6 @@ print(json.dumps({
     "originalWidthToDerivedWidth": [value["geometry"]["systemSymbolWidthBefore"], value["geometry"]["derivedWidth"]],
     "pinCount": len(pins),
     "replaceRejectedRecordPreserved": audit["preservedEarlierRejection"]["errorCode"],
+    "postClosePersistenceVerified": audit["derivedSymbolSource"]["postCloseReadbackVerified"],
+    "systemGeometryUnchanged": value["systemLibraryImmutability"]["originalSystemGeometryUnchanged"],
 }, ensure_ascii=False, indent=2))
