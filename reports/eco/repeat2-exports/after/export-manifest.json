@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "eco-live-eda-export.v1",
+  "capturedAtUtc": "2026-12-17T07:30:40.577478+00:00",
+  "source": {
+    "command": "lceda-pro invoke --session 5d8e7a31-b002-41fe-947d-cafeca943a59 --code-file reports/eco/read_eda_working_copy.js --timeout 180000",
+    "returnCode": 0,
+    "responseLog": "reports/eco/repeat2-capture.log",
+    "projectId": "dbe6c62b09320b38daa552c56b20fb6e786b216aded90545d33291ad10b6057e",
+    "projectName": "STM32f103c8t6最小系统板"
+  },
+  "phase": "after",
+  "summary": {
+    "schematicComponentCount": 37,
+    "pcbComponentCount": 37,
+    "schematicDrcErrors": 0,
+    "schematicDrcWarnings": 2,
+    "schematicDrcWarningRules": [
+      "ATTRMATCHCODE",
+      "CHECKFLOATPIN"
+    ],
+    "pcbDrcState": "passed",
+    "pcbDrcViolations": 0
+  },
+  "artifacts": [
+    {
+      "key": "schematicNetlist",
+      "path": "reports/eco/repeat2-exports/after/schematic-netlist-jlceda.json",
+      "bytes": 102047,
+      "sha256": "97b6aeac78138e530cc73e03400023fb79139009504b7d59ad1eca0ed7681cf2"
+    },
+    {
+      "key": "schematicBom",
+      "path": "reports/eco/repeat2-exports/after/schematic-bom.csv",
+      "bytes": 1469,
+      "sha256": "3b9587129d428c59a8cfc3ff1859bab9c3ee5958be6a0e4c042de0af31efbccd"
+    },
+    {
+      "key": "schematicDrc",
+      "path": "reports/eco/repeat2-exports/after/schematic-drc.json",
+      "bytes": 1391,
+      "sha256": "b32192d10cb252f2090b3b9dfa50c45f5791cec8f52818d780df0cc18575f7d2"
+    },
+    {
+      "key": "pcbNetlist",
+      "path": "reports/eco/repeat2-exports/after/pcb-netlist-jlceda.json",
+      "bytes": 88983,
+      "sha256": "11ad275ad188785a475d457fd57802ced26d6c6e7ecd52896b55680d449c81ca"
+    },
+    {
+      "key": "pcbBom",
+      "path": "reports/eco/repeat2-exports/after/pcb-bom.csv",
+      "bytes": 1469,
+      "sha256": "3b9587129d428c59a8cfc3ff1859bab9c3ee5958be6a0e4c042de0af31efbccd"
+    },
+    {
+      "key": "pcbDrc",
+      "path": "reports/eco/repeat2-exports/after/pcb-drc.json",
+      "bytes": 706,
+      "sha256": "8085f05e42cc86b6f4e1e13131d6807ae776ac08f116ca70ed6afc4cf92d6f0c"
+    }
+  ],
+  "allArtifactsFromSameLiveInvoke": true
+}

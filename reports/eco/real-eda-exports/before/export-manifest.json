@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "eco-live-eda-export.v1",
+  "capturedAtUtc": "2026-12-17T06:43:20.624574+00:00",
+  "source": {
+    "command": "lceda-pro invoke --session 5176881f-8264-45cc-affe-568e274b4d0a --code-file reports/eco/read_eda_working_copy.js --timeout 180000",
+    "returnCode": 0,
+    "responseLog": "reports/eco/read-working-copy-invoke.log",
+    "projectId": "0047f4b4413763fd63a0b9355bd01c41b03620b8946be1315ceb0a42c6f597d3",
+    "projectName": "STM32f103c8t6最小系统板"
+  },
+  "phase": "before",
+  "summary": {
+    "schematicComponentCount": 37,
+    "pcbComponentCount": 37,
+    "schematicDrcErrors": 0,
+    "schematicDrcWarnings": 2,
+    "schematicDrcWarningRules": [
+      "ATTRMATCHCODE",
+      "CHECKFLOATPIN"
+    ],
+    "pcbDrcState": "passed",
+    "pcbDrcViolations": 0
+  },
+  "artifacts": [
+    {
+      "key": "schematicNetlist",
+      "path": "reports/eco/real-eda-exports/before/schematic-netlist-jlceda.json",
+      "bytes": 102431,
+      "sha256": "384cb8ef7b21a720837cae95d202a0916e7a48feb05b7f5f61480b33cbbf0ac4"
+    },
+    {
+      "key": "schematicBom",
+      "path": "reports/eco/real-eda-exports/before/schematic-bom.csv",
+      "bytes": 1402,
+      "sha256": "6c9787b52cd074ceac2549d2a5455c7b1c449927bef35f19dc06b67a5ba2f799"
+    },
+    {
+      "key": "schematicDrc",
+      "path": "reports/eco/real-eda-exports/before/schematic-drc.json",
+      "bytes": 1391,
+      "sha256": "b32192d10cb252f2090b3b9dfa50c45f5791cec8f52818d780df0cc18575f7d2"
+    },
+    {
+      "key": "pcbNetlist",
+      "path": "reports/eco/real-eda-exports/before/pcb-netlist-jlceda.json",
+      "bytes": 89495,
+      "sha256": "8474607fb2b4077aa848811616960fa583c865c9f5df1ef466805af4ab318484"
+    },
+    {
+      "key": "pcbBom",
+      "path": "reports/eco/real-eda-exports/before/pcb-bom.csv",
+      "bytes": 1402,
+      "sha256": "6c9787b52cd074ceac2549d2a5455c7b1c449927bef35f19dc06b67a5ba2f799"
+    },
+    {
+      "key": "pcbDrc",
+      "path": "reports/eco/real-eda-exports/before/pcb-drc.json",
+      "bytes": 706,
+      "sha256": "7d19b8f6b4e42d7c239d713018b00744c95f5e008a631ae9b2860946991cf198"
+    }
+  ],
+  "allArtifactsFromSameLiveInvoke": true
+}

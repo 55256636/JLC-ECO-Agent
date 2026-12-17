@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "eco-live-eda-export.v1",
+  "capturedAtUtc": "2026-12-17T07:24:35.459035+00:00",
+  "source": {
+    "command": "lceda-pro invoke --session 5176881f-8264-45cc-affe-568e274b4d0a --code-file reports/eco/read_eda_working_copy.js --timeout 180000",
+    "returnCode": 0,
+    "responseLog": "reports/eco/capture-clock-cap-eco-after-invoke.log",
+    "projectId": "0047f4b4413763fd63a0b9355bd01c41b03620b8946be1315ceb0a42c6f597d3",
+    "projectName": "STM32f103c8t6最小系统板"
+  },
+  "phase": "after",
+  "summary": {
+    "schematicComponentCount": 37,
+    "pcbComponentCount": 37,
+    "schematicDrcErrors": 0,
+    "schematicDrcWarnings": 2,
+    "schematicDrcWarningRules": [
+      "ATTRMATCHCODE",
+      "CHECKFLOATPIN"
+    ],
+    "pcbDrcState": "passed",
+    "pcbDrcViolations": 0
+  },
+  "artifacts": [
+    {
+      "key": "schematicNetlist",
+      "path": "reports/eco/real-eda-exports/after/schematic-netlist-jlceda.json",
+      "bytes": 102047,
+      "sha256": "9045eaae43a565304c0bbc30c365372c74f803dae95ad59d10bd4e3c02b4e127"
+    },
+    {
+      "key": "schematicBom",
+      "path": "reports/eco/real-eda-exports/after/schematic-bom.csv",
+      "bytes": 1469,
+      "sha256": "3b9587129d428c59a8cfc3ff1859bab9c3ee5958be6a0e4c042de0af31efbccd"
+    },
+    {
+      "key": "schematicDrc",
+      "path": "reports/eco/real-eda-exports/after/schematic-drc.json",
+      "bytes": 1391,
+      "sha256": "b32192d10cb252f2090b3b9dfa50c45f5791cec8f52818d780df0cc18575f7d2"
+    },
+    {
+      "key": "pcbNetlist",
+      "path": "reports/eco/real-eda-exports/after/pcb-netlist-jlceda.json",
+      "bytes": 88983,
+      "sha256": "0511da8a0712c7ff7e8bca51e08c5d2ed4878e8669b9264b8abc975d29548f89"
+    },
+    {
+      "key": "pcbBom",
+      "path": "reports/eco/real-eda-exports/after/pcb-bom.csv",
+      "bytes": 1469,
+      "sha256": "3b9587129d428c59a8cfc3ff1859bab9c3ee5958be6a0e4c042de0af31efbccd"
+    },
+    {
+      "key": "pcbDrc",
+      "path": "reports/eco/real-eda-exports/after/pcb-drc.json",
+      "bytes": 706,
+      "sha256": "9be14eccc002ffd2545634a2d841029f3b515550c3ba7a47837b18b1b8008e37"
+    }
+  ],
+  "allArtifactsFromSameLiveInvoke": true
+}

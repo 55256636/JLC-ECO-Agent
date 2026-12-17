@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "eco-execution-preflight-amendment.v1",
+  "generatedAtUtc": "2026-12-17T07:48:46Z",
+  "basePreflight": "reports/eco/conditional-execution-preflight.json",
+  "approvalAmendment": {
+    "path": "reports/eco/crystal-load-approval-amendment.json",
+    "sha256": "3575d01e506253d26e1c375bcd3396df9f21f620027baf3a36be9bb27ba08373",
+    "amendsCondition": "hse_lse_load_match"
+  },
+  "status": "BLOCKED",
+  "scope": "The approved clock capacitor reselection and validation completed in the isolated working copy. Full MCU replacement remains outside the signed PCB geometry scope.",
+  "conditions": [
+    {
+      "id": "boot0_pull_down",
+      "status": "satisfied",
+      "evidence": "Prior topology-bound approval preflight; original pin-review records unchanged."
+    },
+    {
+      "id": "uart_migration_report",
+      "status": "satisfied_with_risk_transfer",
+      "evidence": "reports/eco/uart-firmware-migration-risk.json; firmware USART1-to-USART0 migration remains listed as a risk."
+    },
+    {
+      "id": "hse_lse_load_match",
+      "status": "satisfied_by_signed_amendment_for_software_eco",
+      "evidence": [
+        "C5/C6 replaced with YAGEO CC0603JRNPO9BN300 30pF (LCSC C113797).",
+        "C7/C8 replaced with YAGEO CC0603JRNPO9BN100 10pF (LCSC C106245).",
+        "All stray-capacitance values remain estimates, not measurements.",
+        "HSE/LSE physical start-up and frequency deviation remain hardware_in_loop_pending."
+      ]
+    },
+    {
+      "id": "pending_pin_exclusion",
+      "status": "satisfied",
+      "evidence": "Original automatic review outputs and six excluded pin decisions were not modified."
+    },
+    {
+      "id": "eda_capacitor_write_and_validation",
+      "status": "satisfied_for_C5_C8_only",
+      "evidence": "Live EDA source replacement, PCB import, schematic/PCB netlists, BOMs, ERC and DRC were captured in reports/eco/real-eda-exports/."
+    }
+  ],
+  "blockers": [
+    {
+      "id": "mcu_pcb_footprint_geometry_scope",
+      "status": "blocking_full_mcu_replacement",
+      "detail": "The exact GD32F103C8T6 system-library footprint has matching pad numbers but geometrically differs on all 48 pads from the calibrated board footprint. The signed approval has allowPcbGeometryChange=false. The U1 replacement was not attempted.",
+      "evidence": "reports/eco/partial-clock-cap-eco-audit.json#mcuGeometryScopeGate"
+    },
+    {
+      "id": "project_library_custom_mapping",
+      "status": "unavailable_in_live_api_probe",
+      "detail": "EDA project-library device copy/create calls returned EXECUTION_ERROR; no custom project-library device was created.",
+      "evidence": [
+        "reports/eco/create-geometry-locked-target-invoke.log",
+        "reports/eco/copy-geometry-locked-target-invoke.log",
+        "reports/eco/verify-geometry-locked-target-invoke.log"
+      ]
+    }
+  ],
+  "readiness": {
+    "originalCalibratedBaselineModified": false,
+    "de05b1cReportsModified": false,
+    "automaticPinReviewRecordsModified": false,
+    "isolatedSnapshotCreatedAndVerified": true,
+    "approvedClockCapsWrittenToIsolatedCopy": true,
+    "liveEdaExportsCompletedForClockCapChange": true,
+    "realErcDrcCompletedForClockCapChange": true,
+    "bomDiffGeneratedForClockCapChange": true,
+    "rollbackFailureInjectionVerifiedForClockCapFlow": true,
+    "threeRunDeterminismVerifiedForClockCapFlow": true,
+    "mcuReplacementCompleted": false,
+    "fullMcuEcoErcDrcCompleted": false
+  },
+  "nextAuthorizationNeeded": "Approve a same-geometry custom footprint mapping for the GD32 target, or amend the signed scope to permit the target footprint geometry change."
+}

@@ -1,0 +1,5 @@
+{
+  "command": "C:\\Program Files\\lceda-pro\\lceda-pro.exe open --path \"D:\\JLC-ECO-Agent\\data\\baseline\\eco_runs\\gd32f103c8t6-20261217\\project\\STM32f103c8t6最小系统板.eprj3\" --headless true",
+  "returnCode": 0,
+  "output": "\r\n{\"ok\":true,\"value\":{\"sessionId\":\"5176881f-8264-45cc-affe-568e274b4d0a\",\"renderId\":4,\"path\":\"D:\\\\JLC-ECO-Agent\\\\data\\\\baseline\\\\eco_runs\\\\gd32f103c8t6-20261217\\\\project\\\\STM32f103c8t6最小系统板.eprj3\",\"headless\":true},\"logs\":[],\"durationMs\":1050}\r\n"
+}

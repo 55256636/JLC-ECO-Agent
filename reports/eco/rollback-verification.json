@@ -1,0 +1,10 @@
+{
+  "target": "C:\\Users\\14614\\AppData\\Local\\Temp\\eco-agent-repeat-check-20261217\\rollback",
+  "injectedFailureCode": "PRIMITIVE_NOT_FOUND",
+  "workingTreeSha256BeforeRestore": "a077634de562e4a3a6342648eceb47a5ee7228b46d95e586f13d374a0e2ae8ae",
+  "snapshotTreeSha256": "aa5a1d1b75e50e7caccf5ba49cd96468801c2b14c1b04ede97b31894d6c9be40",
+  "restoredTreeSha256": "aa5a1d1b75e50e7caccf5ba49cd96468801c2b14c1b04ede97b31894d6c9be40",
+  "exactFileManifestMatch": true,
+  "exactTreeHashMatch": true,
+  "restoredFileCount": 5
+}
