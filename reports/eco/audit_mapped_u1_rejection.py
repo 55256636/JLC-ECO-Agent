@@ -62,6 +62,11 @@ def main() -> None:
     dst_width = dst_box["maxX"] - dst_box["minX"]
     logs = ["create-mapped-gd32-device.log", "probe-project-device-mapping.log", "verify-mapped-gd32-device.log",
             "verify-mapped-footprint-geometry.log", "replace-u1-mapped-gd32.log", "verify-u1-after-rejected-replace.log", "mapped-u1-session-close.log"]
+    # Keep the historical signed-file digest. A Windows checkout can have CRLF
+    # while Git/mirror stores LF; rehashing it would silently rebind the approval.
+    amendment = json.loads((REPORTS / "crystal-load-approval-amendment.json").read_text(encoding="utf-8-sig"))
+    approval_blob = subprocess.check_output(["git", "show", f"{BASE}:eval/models/review/human_approval.json"], cwd=ROOT)
+    assert json.loads(approval_blob) == json.loads((ROOT / "eval/models/review/human_approval.json").read_text(encoding="utf-8-sig"))
     audit = {
         "schemaVersion": "eco-mapped-u1-rejection-audit.v1",
         "recordedAtUtc": "2026-12-17T08:53:54Z",
@@ -69,7 +74,7 @@ def main() -> None:
             "reviewer": "55256636", "source": "Current user request selecting option A; time is audit recording time, not a new signer timestamp.",
             "scope": "Map GD32 symbol to existing PCB footprint. Verify unchanged geometry. Stop upon REPLACE_REJECTED; do not bypass tolerance.",
             "baseApprovalPath": "eval/models/review/human_approval.json",
-            "baseApprovalSha256": digest((ROOT / "eval/models/review/human_approval.json").read_bytes()),
+            "baseApprovalSha256": amendment["baseApprovalSha256"],
             "automaticPinReviewRecordsChanged": False,
         },
         "preAttemptEngineeringSnapshot": {"commit": BASE, "recoverySource": "Exact Git blob bytes of the committed five-file capacitor-ECO project", "allFiveFilesUnchanged": True, "files": manifests},
