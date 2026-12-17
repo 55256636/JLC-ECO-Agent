@@ -1,0 +1,27 @@
+const out={};
+const project=await eda.dmt_Project.getCurrentProjectInfo();
+if(project.uuid!=='0047f4b4413763fd63a0b9355bd01c41b03620b8946be1315ceb0a42c6f597d3')throw new Error('Refusing outside the isolated ECO project.');
+const page=(await eda.dmt_Schematic.getAllSchematicPagesInfo())[0];
+const current=await eda.sch_SourcePrimitiveComponent.get({projectId:project.uuid,schematicName:'Schematic1',pageName:page.name,designator:'U1'});
+const name='ECO_GD32F103C8T6_PINLAYOUT_W150_KEEP_LQFP48';
+const candidate=(await eda.lib_Device.search(name,project.uuid,undefined,undefined,20,1)).find(x=>x.name===name);
+if(current?.value?.properties?.['Manufacturer Part']!=='STM32F103C8T6')throw new Error('U1 is not original STM32F103C8T6; refusing replacement.');
+if(!candidate||candidate.otherProperty?.['Manufacturer Part']!=='GD32F103C8T6'||candidate.otherProperty?.['Supplier Part']!=='C77994')throw new Error('Exact GD32F103C8T6/C77994 candidate not found.');
+if(candidate.symbolUuid!=='f1dc793e8f511a89'||candidate.footprintUuid!==current.value.properties.Footprint)throw new Error('Candidate does not use authorized project symbol and retained source footprint.');
+const geometry=await eda.lib_Symbol.getGeometry(candidate.symbolUuid,'project','GD32F103C8T6.1');
+const footprint=await eda.lib_Footprint.getGeometry(candidate.footprintUuid,'project');
+const width=geometry.fullBBox.maxX-geometry.fullBBox.minX;
+if(width!==150||geometry.pins.length!==48||footprint.pads.length!==48)throw new Error('Pre-replace effective width/pin/footprint gate failed.');
+const priorNetlist=await eda.sch_Netlist.getNetlist('JLCEDA');
+out.projectId=project.uuid;out.pageName=page.name;out.before=current.value;out.candidate=candidate;
+out.preReplace={effectiveWidth:width,fullBBox:geometry.fullBBox,pinCount:geometry.pins.length,footprintPadCount:footprint.pads.length,footprintGeometry:footprint,schematicNetlist:priorNetlist};
+out.operation=await eda.sch_SourcePrimitiveComponent.replace({projectId:project.uuid,schematicName:'Schematic1',pageName:page.name,primitiveId:current.value.primitiveId,libraryUuid:project.uuid,name});
+if(!out.operation?.ok){out.status=out.operation?.error?.code??'REPLACE_FAILED';return out;}
+out.status='REPLACE_ACCEPTED';
+out.persist=await eda.sch_SourceDocument.waitForPersistReady({projectId:project.uuid,timeoutMs:120000});
+out.consistent=await eda.sch_Document.waitForAllDocsConsistent({timeoutMs:120000});
+out.save=await eda.sch_Document.save();
+out.after=await eda.sch_SourcePrimitiveComponent.get({projectId:project.uuid,schematicName:'Schematic1',pageName:page.name,designator:'U1'});
+await new Promise(resolve=>setTimeout(resolve,1200));
+out.schematicNetlistAfter=await eda.sch_Netlist.getNetlist('JLCEDA');
+return out;

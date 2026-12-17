@@ -1,0 +1,1086 @@
+{
+  "schemaVersion": "eco-pin-layout-rejected-replace-audit.v1",
+  "recordedAtUtc": "2026-12-17T12:01:06.853103+00:00",
+  "status": "BLOCKED_REPLACE_REJECTED",
+  "command": "lceda-pro invoke --session 87a1199e-b385-42ae-b7c4-d630dc9c791e --code-file reports/eco/pin-layout/replace_u1.js --timeout 180000",
+  "cliInvocationSucceeded": true,
+  "replaceSucceeded": false,
+  "errorCode": "REPLACE_REJECTED",
+  "rawErrorMessage": "符号外框高度偏差超过 5%（当前 250，目标 230）（目标器件 libraryUuid=0047f4b4413763fd63a0b9355bd01c41b03620b8946be1315ceb0a42c6f597d3 name=ECO_GD32F103C8T6_PINLAYOUT_W150_KEEP_LQFP48，当前器件 primitiveId=e9507）",
+  "rawErrorMessageUnicodeEscaped": "\\u7b26\\u53f7\\u5916\\u6846\\u9ad8\\u5ea6\\u504f\\u5dee\\u8d85\\u8fc7 5%\\uff08\\u5f53\\u524d 250\\uff0c\\u76ee\\u6807 230\\uff09\\uff08\\u76ee\\u6807\\u5668\\u4ef6 libraryUuid=0047f4b4413763fd63a0b9355bd01c41b03620b8946be1315ceb0a42c6f597d3 name=ECO_GD32F103C8T6_PINLAYOUT_W150_KEEP_LQFP48\\uff0c\\u5f53\\u524d\\u5668\\u4ef6 primitiveId=e9507\\uff09",
+  "reportedRejectionDimensions": {
+    "axis": "height",
+    "sourceCurrent": 250,
+    "targetDerived": 230,
+    "reportedTolerancePercent": 5
+  },
+  "preReplaceActualGeometry": {
+    "sourceSTM32FullBBox": {
+      "width": 150,
+      "height": 250
+    },
+    "derivedSymbolBodyBBox": {
+      "minX": -65,
+      "minY": -125,
+      "maxX": 65,
+      "maxY": 125
+    },
+    "derivedSymbolFullBBox": {
+      "minX": -75,
+      "minY": -125,
+      "maxX": 75,
+      "maxY": 125
+    },
+    "effectiveWidth": 150,
+    "effectiveHeight": 250,
+    "widthTolerancePass": true
+  },
+  "layoutAuditPath": "reports/eco/pin-layout/layout-audit.json",
+  "layoutAuditSha256": "24185f2230dea5e6ee6babb4a27979cd240b849f33e9330e102c6e2e69d14266",
+  "isolatedSnapshot": {
+    "path": "data/baseline/eco_runs/gd32-pin-layout-20261217/snapshot",
+    "treeSha256Before": "c6b6beb9485e44e4ef7e018ec7ab9fa705d4ab91a2a08fe64f169beefaccd763",
+    "treeSha256After": "c6b6beb9485e44e4ef7e018ec7ab9fa705d4ab91a2a08fe64f169beefaccd763",
+    "projectFilesUnchanged": true,
+    "fileManifest": [
+      {
+        "path": "eprj3-intro.md",
+        "sizeBytes": 5831,
+        "sha256": "562c143f175d6d8f86f9566f28444a5154caa9d4c01ee4d57eea092910486c5f"
+      },
+      {
+        "path": "pcb/PCB1.epcb2",
+        "sizeBytes": 1997740,
+        "sha256": "eb309940453cf970ca48b00374c144f073a245b23579043ad225656d6e1566d8"
+      },
+      {
+        "path": "sch/Schematic1/P1.esch2",
+        "sizeBytes": 1136715,
+        "sha256": "ecf91dcaa6950b82a9cb3fb119dab83ef06aac558ee323dfb3dfd32f6e1f2fa5"
+      },
+      {
+        "path": "sch/Schematic1/Schematic1.ecfg",
+        "sizeBytes": 440,
+        "sha256": "d9243ea7cbd372550809ccadfbc2f840fa3868aa41c27ae01114bd3c87b461cf"
+      },
+      {
+        "path": "STM32f103c8t6最小系统板.eprj3",
+        "sizeBytes": 1929,
+        "sha256": "3a1ce7703b25254a8150055a06cd520566e0ecd02aa1bcb93f7ba5b7673d8401"
+      }
+    ]
+  },
+  "readbackAfterReject": {
+    "schematicU1": "STM32F103C8T6",
+    "pcbU1": "STM32F103C8T6",
+    "schematicPinCount": 48,
+    "pcbPinCount": 48,
+    "schematicPinNetworkMapBefore": {
+      "1": {
+        "number": "1",
+        "name": "VBAT",
+        "net": "VBAT"
+      },
+      "2": {
+        "number": "2",
+        "name": "PC13-TAMPER-RTC",
+        "net": "PC13"
+      },
+      "3": {
+        "number": "3",
+        "name": "PC14-OSC32_IN",
+        "net": "OSC_32_IN_PC14"
+      },
+      "4": {
+        "number": "4",
+        "name": "PC15-OSC32_OUT",
+        "net": "OSC_32_OUT_PC15"
+      },
+      "5": {
+        "number": "5",
+        "name": "PD0-OSC_IN",
+        "net": "OSC_IN"
+      },
+      "6": {
+        "number": "6",
+        "name": "PD1-OSC_OUT",
+        "net": "OSC_OUT"
+      },
+      "7": {
+        "number": "7",
+        "name": "NRST",
+        "net": "NRST"
+      },
+      "8": {
+        "number": "8",
+        "name": "VSSA",
+        "net": "GND"
+      },
+      "9": {
+        "number": "9",
+        "name": "VDDA",
+        "net": "+3.3V"
+      },
+      "10": {
+        "number": "10",
+        "name": "PA0-WKUP",
+        "net": "PA0"
+      },
+      "11": {
+        "number": "11",
+        "name": "PA1",
+        "net": "PA1"
+      },
+      "12": {
+        "number": "12",
+        "name": "PA2",
+        "net": "PA2"
+      },
+      "13": {
+        "number": "13",
+        "name": "PA3",
+        "net": "PA3"
+      },
+      "14": {
+        "number": "14",
+        "name": "PA4",
+        "net": "PA4"
+      },
+      "15": {
+        "number": "15",
+        "name": "PA5",
+        "net": "PA5"
+      },
+      "16": {
+        "number": "16",
+        "name": "PA6",
+        "net": "PA6"
+      },
+      "17": {
+        "number": "17",
+        "name": "PA7",
+        "net": "PA7"
+      },
+      "18": {
+        "number": "18",
+        "name": "PB0",
+        "net": "PB0"
+      },
+      "19": {
+        "number": "19",
+        "name": "PB1",
+        "net": "PB1"
+      },
+      "20": {
+        "number": "20",
+        "name": "PB2",
+        "net": "BOOT1"
+      },
+      "21": {
+        "number": "21",
+        "name": "PB10",
+        "net": "PB10"
+      },
+      "22": {
+        "number": "22",
+        "name": "PB11",
+        "net": "PB11"
+      },
+      "23": {
+        "number": "23",
+        "name": "VSS_1",
+        "net": "GND"
+      },
+      "24": {
+        "number": "24",
+        "name": "VDD_1",
+        "net": "+3.3V"
+      },
+      "25": {
+        "number": "25",
+        "name": "PB12",
+        "net": "PB12"
+      },
+      "26": {
+        "number": "26",
+        "name": "PB13",
+        "net": "PB13"
+      },
+      "27": {
+        "number": "27",
+        "name": "PB14",
+        "net": "PB14"
+      },
+      "28": {
+        "number": "28",
+        "name": "PB15",
+        "net": "PB15"
+      },
+      "29": {
+        "number": "29",
+        "name": "PA8",
+        "net": "PA8"
+      },
+      "30": {
+        "number": "30",
+        "name": "PA9",
+        "net": "PA9_TX"
+      },
+      "31": {
+        "number": "31",
+        "name": "PA10",
+        "net": "PA10_RX"
+      },
+      "32": {
+        "number": "32",
+        "name": "PA11",
+        "net": "PA11"
+      },
+      "33": {
+        "number": "33",
+        "name": "PA12",
+        "net": "PA12"
+      },
+      "34": {
+        "number": "34",
+        "name": "PA13",
+        "net": "SWDIO"
+      },
+      "35": {
+        "number": "35",
+        "name": "VSS_2",
+        "net": "GND"
+      },
+      "36": {
+        "number": "36",
+        "name": "VDD_2",
+        "net": "+3.3V"
+      },
+      "37": {
+        "number": "37",
+        "name": "PA14",
+        "net": "SWCLK"
+      },
+      "38": {
+        "number": "38",
+        "name": "PA15",
+        "net": "PA15"
+      },
+      "39": {
+        "number": "39",
+        "name": "PB3",
+        "net": "PB3"
+      },
+      "40": {
+        "number": "40",
+        "name": "PB4",
+        "net": "PB4"
+      },
+      "41": {
+        "number": "41",
+        "name": "PB5",
+        "net": "PB5"
+      },
+      "42": {
+        "number": "42",
+        "name": "PB6",
+        "net": "PB6"
+      },
+      "43": {
+        "number": "43",
+        "name": "PB7",
+        "net": "PB7"
+      },
+      "44": {
+        "number": "44",
+        "name": "BOOT0",
+        "net": "BOOT0"
+      },
+      "45": {
+        "number": "45",
+        "name": "PB8",
+        "net": "PB8"
+      },
+      "46": {
+        "number": "46",
+        "name": "PB9",
+        "net": "PB9"
+      },
+      "47": {
+        "number": "47",
+        "name": "VSS_3",
+        "net": "GND"
+      },
+      "48": {
+        "number": "48",
+        "name": "VDD_3",
+        "net": "+3.3V"
+      }
+    },
+    "schematicPinNetworkMapAfter": {
+      "1": {
+        "number": "1",
+        "name": "VBAT",
+        "net": "VBAT"
+      },
+      "2": {
+        "number": "2",
+        "name": "PC13-TAMPER-RTC",
+        "net": "PC13"
+      },
+      "3": {
+        "number": "3",
+        "name": "PC14-OSC32_IN",
+        "net": "OSC_32_IN_PC14"
+      },
+      "4": {
+        "number": "4",
+        "name": "PC15-OSC32_OUT",
+        "net": "OSC_32_OUT_PC15"
+      },
+      "5": {
+        "number": "5",
+        "name": "PD0-OSC_IN",
+        "net": "OSC_IN"
+      },
+      "6": {
+        "number": "6",
+        "name": "PD1-OSC_OUT",
+        "net": "OSC_OUT"
+      },
+      "7": {
+        "number": "7",
+        "name": "NRST",
+        "net": "NRST"
+      },
+      "8": {
+        "number": "8",
+        "name": "VSSA",
+        "net": "GND"
+      },
+      "9": {
+        "number": "9",
+        "name": "VDDA",
+        "net": "+3.3V"
+      },
+      "10": {
+        "number": "10",
+        "name": "PA0-WKUP",
+        "net": "PA0"
+      },
+      "11": {
+        "number": "11",
+        "name": "PA1",
+        "net": "PA1"
+      },
+      "12": {
+        "number": "12",
+        "name": "PA2",
+        "net": "PA2"
+      },
+      "13": {
+        "number": "13",
+        "name": "PA3",
+        "net": "PA3"
+      },
+      "14": {
+        "number": "14",
+        "name": "PA4",
+        "net": "PA4"
+      },
+      "15": {
+        "number": "15",
+        "name": "PA5",
+        "net": "PA5"
+      },
+      "16": {
+        "number": "16",
+        "name": "PA6",
+        "net": "PA6"
+      },
+      "17": {
+        "number": "17",
+        "name": "PA7",
+        "net": "PA7"
+      },
+      "18": {
+        "number": "18",
+        "name": "PB0",
+        "net": "PB0"
+      },
+      "19": {
+        "number": "19",
+        "name": "PB1",
+        "net": "PB1"
+      },
+      "20": {
+        "number": "20",
+        "name": "PB2",
+        "net": "BOOT1"
+      },
+      "21": {
+        "number": "21",
+        "name": "PB10",
+        "net": "PB10"
+      },
+      "22": {
+        "number": "22",
+        "name": "PB11",
+        "net": "PB11"
+      },
+      "23": {
+        "number": "23",
+        "name": "VSS_1",
+        "net": "GND"
+      },
+      "24": {
+        "number": "24",
+        "name": "VDD_1",
+        "net": "+3.3V"
+      },
+      "25": {
+        "number": "25",
+        "name": "PB12",
+        "net": "PB12"
+      },
+      "26": {
+        "number": "26",
+        "name": "PB13",
+        "net": "PB13"
+      },
+      "27": {
+        "number": "27",
+        "name": "PB14",
+        "net": "PB14"
+      },
+      "28": {
+        "number": "28",
+        "name": "PB15",
+        "net": "PB15"
+      },
+      "29": {
+        "number": "29",
+        "name": "PA8",
+        "net": "PA8"
+      },
+      "30": {
+        "number": "30",
+        "name": "PA9",
+        "net": "PA9_TX"
+      },
+      "31": {
+        "number": "31",
+        "name": "PA10",
+        "net": "PA10_RX"
+      },
+      "32": {
+        "number": "32",
+        "name": "PA11",
+        "net": "PA11"
+      },
+      "33": {
+        "number": "33",
+        "name": "PA12",
+        "net": "PA12"
+      },
+      "34": {
+        "number": "34",
+        "name": "PA13",
+        "net": "SWDIO"
+      },
+      "35": {
+        "number": "35",
+        "name": "VSS_2",
+        "net": "GND"
+      },
+      "36": {
+        "number": "36",
+        "name": "VDD_2",
+        "net": "+3.3V"
+      },
+      "37": {
+        "number": "37",
+        "name": "PA14",
+        "net": "SWCLK"
+      },
+      "38": {
+        "number": "38",
+        "name": "PA15",
+        "net": "PA15"
+      },
+      "39": {
+        "number": "39",
+        "name": "PB3",
+        "net": "PB3"
+      },
+      "40": {
+        "number": "40",
+        "name": "PB4",
+        "net": "PB4"
+      },
+      "41": {
+        "number": "41",
+        "name": "PB5",
+        "net": "PB5"
+      },
+      "42": {
+        "number": "42",
+        "name": "PB6",
+        "net": "PB6"
+      },
+      "43": {
+        "number": "43",
+        "name": "PB7",
+        "net": "PB7"
+      },
+      "44": {
+        "number": "44",
+        "name": "BOOT0",
+        "net": "BOOT0"
+      },
+      "45": {
+        "number": "45",
+        "name": "PB8",
+        "net": "PB8"
+      },
+      "46": {
+        "number": "46",
+        "name": "PB9",
+        "net": "PB9"
+      },
+      "47": {
+        "number": "47",
+        "name": "VSS_3",
+        "net": "GND"
+      },
+      "48": {
+        "number": "48",
+        "name": "VDD_3",
+        "net": "+3.3V"
+      }
+    },
+    "pcbPinNetworkMapBefore": {
+      "1": {
+        "number": "1",
+        "name": "",
+        "net": "VBAT"
+      },
+      "2": {
+        "number": "2",
+        "name": "",
+        "net": "PC13"
+      },
+      "3": {
+        "number": "3",
+        "name": "",
+        "net": "OSC_32_IN_PC14"
+      },
+      "4": {
+        "number": "4",
+        "name": "",
+        "net": "OSC_32_OUT_PC15"
+      },
+      "5": {
+        "number": "5",
+        "name": "",
+        "net": "OSC_IN"
+      },
+      "6": {
+        "number": "6",
+        "name": "",
+        "net": "OSC_OUT"
+      },
+      "7": {
+        "number": "7",
+        "name": "",
+        "net": "NRST"
+      },
+      "8": {
+        "number": "8",
+        "name": "",
+        "net": "GND"
+      },
+      "9": {
+        "number": "9",
+        "name": "",
+        "net": "+3.3V"
+      },
+      "10": {
+        "number": "10",
+        "name": "",
+        "net": "PA0"
+      },
+      "11": {
+        "number": "11",
+        "name": "",
+        "net": "PA1"
+      },
+      "12": {
+        "number": "12",
+        "name": "",
+        "net": "PA2"
+      },
+      "13": {
+        "number": "13",
+        "name": "",
+        "net": "PA3"
+      },
+      "14": {
+        "number": "14",
+        "name": "",
+        "net": "PA4"
+      },
+      "15": {
+        "number": "15",
+        "name": "",
+        "net": "PA5"
+      },
+      "16": {
+        "number": "16",
+        "name": "",
+        "net": "PA6"
+      },
+      "17": {
+        "number": "17",
+        "name": "",
+        "net": "PA7"
+      },
+      "18": {
+        "number": "18",
+        "name": "",
+        "net": "PB0"
+      },
+      "19": {
+        "number": "19",
+        "name": "",
+        "net": "PB1"
+      },
+      "20": {
+        "number": "20",
+        "name": "",
+        "net": "BOOT1"
+      },
+      "21": {
+        "number": "21",
+        "name": "",
+        "net": "PB10"
+      },
+      "22": {
+        "number": "22",
+        "name": "",
+        "net": "PB11"
+      },
+      "23": {
+        "number": "23",
+        "name": "",
+        "net": "GND"
+      },
+      "24": {
+        "number": "24",
+        "name": "",
+        "net": "+3.3V"
+      },
+      "25": {
+        "number": "25",
+        "name": "",
+        "net": "PB12"
+      },
+      "26": {
+        "number": "26",
+        "name": "",
+        "net": "PB13"
+      },
+      "27": {
+        "number": "27",
+        "name": "",
+        "net": "PB14"
+      },
+      "28": {
+        "number": "28",
+        "name": "",
+        "net": "PB15"
+      },
+      "29": {
+        "number": "29",
+        "name": "",
+        "net": "PA8"
+      },
+      "30": {
+        "number": "30",
+        "name": "",
+        "net": "PA9_TX"
+      },
+      "31": {
+        "number": "31",
+        "name": "",
+        "net": "PA10_RX"
+      },
+      "32": {
+        "number": "32",
+        "name": "",
+        "net": "PA11"
+      },
+      "33": {
+        "number": "33",
+        "name": "",
+        "net": "PA12"
+      },
+      "34": {
+        "number": "34",
+        "name": "",
+        "net": "SWDIO"
+      },
+      "35": {
+        "number": "35",
+        "name": "",
+        "net": "GND"
+      },
+      "36": {
+        "number": "36",
+        "name": "",
+        "net": "+3.3V"
+      },
+      "37": {
+        "number": "37",
+        "name": "",
+        "net": "SWCLK"
+      },
+      "38": {
+        "number": "38",
+        "name": "",
+        "net": "PA15"
+      },
+      "39": {
+        "number": "39",
+        "name": "",
+        "net": "PB3"
+      },
+      "40": {
+        "number": "40",
+        "name": "",
+        "net": "PB4"
+      },
+      "41": {
+        "number": "41",
+        "name": "",
+        "net": "PB5"
+      },
+      "42": {
+        "number": "42",
+        "name": "",
+        "net": "PB6"
+      },
+      "43": {
+        "number": "43",
+        "name": "",
+        "net": "PB7"
+      },
+      "44": {
+        "number": "44",
+        "name": "",
+        "net": "BOOT0"
+      },
+      "45": {
+        "number": "45",
+        "name": "",
+        "net": "PB8"
+      },
+      "46": {
+        "number": "46",
+        "name": "",
+        "net": "PB9"
+      },
+      "47": {
+        "number": "47",
+        "name": "",
+        "net": "GND"
+      },
+      "48": {
+        "number": "48",
+        "name": "",
+        "net": "+3.3V"
+      }
+    },
+    "pcbPinNetworkMapAfter": {
+      "1": {
+        "number": "1",
+        "name": "",
+        "net": "VBAT"
+      },
+      "2": {
+        "number": "2",
+        "name": "",
+        "net": "PC13"
+      },
+      "3": {
+        "number": "3",
+        "name": "",
+        "net": "OSC_32_IN_PC14"
+      },
+      "4": {
+        "number": "4",
+        "name": "",
+        "net": "OSC_32_OUT_PC15"
+      },
+      "5": {
+        "number": "5",
+        "name": "",
+        "net": "OSC_IN"
+      },
+      "6": {
+        "number": "6",
+        "name": "",
+        "net": "OSC_OUT"
+      },
+      "7": {
+        "number": "7",
+        "name": "",
+        "net": "NRST"
+      },
+      "8": {
+        "number": "8",
+        "name": "",
+        "net": "GND"
+      },
+      "9": {
+        "number": "9",
+        "name": "",
+        "net": "+3.3V"
+      },
+      "10": {
+        "number": "10",
+        "name": "",
+        "net": "PA0"
+      },
+      "11": {
+        "number": "11",
+        "name": "",
+        "net": "PA1"
+      },
+      "12": {
+        "number": "12",
+        "name": "",
+        "net": "PA2"
+      },
+      "13": {
+        "number": "13",
+        "name": "",
+        "net": "PA3"
+      },
+      "14": {
+        "number": "14",
+        "name": "",
+        "net": "PA4"
+      },
+      "15": {
+        "number": "15",
+        "name": "",
+        "net": "PA5"
+      },
+      "16": {
+        "number": "16",
+        "name": "",
+        "net": "PA6"
+      },
+      "17": {
+        "number": "17",
+        "name": "",
+        "net": "PA7"
+      },
+      "18": {
+        "number": "18",
+        "name": "",
+        "net": "PB0"
+      },
+      "19": {
+        "number": "19",
+        "name": "",
+        "net": "PB1"
+      },
+      "20": {
+        "number": "20",
+        "name": "",
+        "net": "BOOT1"
+      },
+      "21": {
+        "number": "21",
+        "name": "",
+        "net": "PB10"
+      },
+      "22": {
+        "number": "22",
+        "name": "",
+        "net": "PB11"
+      },
+      "23": {
+        "number": "23",
+        "name": "",
+        "net": "GND"
+      },
+      "24": {
+        "number": "24",
+        "name": "",
+        "net": "+3.3V"
+      },
+      "25": {
+        "number": "25",
+        "name": "",
+        "net": "PB12"
+      },
+      "26": {
+        "number": "26",
+        "name": "",
+        "net": "PB13"
+      },
+      "27": {
+        "number": "27",
+        "name": "",
+        "net": "PB14"
+      },
+      "28": {
+        "number": "28",
+        "name": "",
+        "net": "PB15"
+      },
+      "29": {
+        "number": "29",
+        "name": "",
+        "net": "PA8"
+      },
+      "30": {
+        "number": "30",
+        "name": "",
+        "net": "PA9_TX"
+      },
+      "31": {
+        "number": "31",
+        "name": "",
+        "net": "PA10_RX"
+      },
+      "32": {
+        "number": "32",
+        "name": "",
+        "net": "PA11"
+      },
+      "33": {
+        "number": "33",
+        "name": "",
+        "net": "PA12"
+      },
+      "34": {
+        "number": "34",
+        "name": "",
+        "net": "SWDIO"
+      },
+      "35": {
+        "number": "35",
+        "name": "",
+        "net": "GND"
+      },
+      "36": {
+        "number": "36",
+        "name": "",
+        "net": "+3.3V"
+      },
+      "37": {
+        "number": "37",
+        "name": "",
+        "net": "SWCLK"
+      },
+      "38": {
+        "number": "38",
+        "name": "",
+        "net": "PA15"
+      },
+      "39": {
+        "number": "39",
+        "name": "",
+        "net": "PB3"
+      },
+      "40": {
+        "number": "40",
+        "name": "",
+        "net": "PB4"
+      },
+      "41": {
+        "number": "41",
+        "name": "",
+        "net": "PB5"
+      },
+      "42": {
+        "number": "42",
+        "name": "",
+        "net": "PB6"
+      },
+      "43": {
+        "number": "43",
+        "name": "",
+        "net": "PB7"
+      },
+      "44": {
+        "number": "44",
+        "name": "",
+        "net": "BOOT0"
+      },
+      "45": {
+        "number": "45",
+        "name": "",
+        "net": "PB8"
+      },
+      "46": {
+        "number": "46",
+        "name": "",
+        "net": "PB9"
+      },
+      "47": {
+        "number": "47",
+        "name": "",
+        "net": "GND"
+      },
+      "48": {
+        "number": "48",
+        "name": "",
+        "net": "+3.3V"
+      }
+    },
+    "schematicAndPcbU1MapIdenticalAfter": false,
+    "footprintGeometrySha256": "a5c5dff44e1cf2f5f66d24319377aeaf260b2be17c2fc5fcf25a8a9322eef1d6",
+    "bomUnchanged": true,
+    "schematicDrcUnchanged": true,
+    "pcbDrcFindingsUnchangedIgnoringCheckTimestamp": true
+  },
+  "approvalGate": {
+    "approvalSha256": "1a64aa8a0bd3d224010bd787b2c49510c82b5376156d467d531ba2f0d6179fe8",
+    "automaticPinEvidenceSha256": "73ee40bae02073004dba272f3cb04d456115886d28f35227f3a80761f0111338",
+    "swdio34AutomaticStatus": "pending_review",
+    "swclk37AutomaticStatus": "pending_review",
+    "approvalChanged": false,
+    "automaticDispositionChanged": false
+  },
+  "preservedPreviousRejections": {
+    "reports/eco/mapped-u1-rejection-audit.json": "553fc640968d59ac5905d902cf10eb8e3aea4d079303de2dc3bbac32d982a7d1",
+    "reports/eco/replace-u1-mapped-gd32.log": "7516c21417fd430e946ed5b23c376afe381b20edb929bc99bb227fc1b27fad7d",
+    "reports/eco/derived-symbol/derived-replace-rejection-audit.json": "4949502bace8150da240e6ddf8c79c51cbd6993c8ca35e59496856b4029769de",
+    "reports/eco/replace-u1-derived-gd32.log": "21c3e08067cab8566364dd5677e3fe240999d65f69b73e0dd77f9177681bc24b"
+  },
+  "nextActionNotTaken": "No further geometry change or replace attempt was made. The reported width check passes (150), but the real EDA replace rejects the reported height 250 vs 230. Per authorization, stop after the rejection.",
+  "fullECOValidation": "Not run: replacement did not occur. No post-GD32 BOM/DRC diff, rollback injection, or three-run ECO determinism claim is made.",
+  "rawEvidence": {
+    "replace-u1.log": {
+      "path": "reports/eco/pin-layout/replace-u1.log",
+      "sha256": "12cb0ede9ac6f27c2239079a5b5dac64cb139c7452420bbdfbba14f04e314eb0"
+    },
+    "before-replace-state.log": {
+      "path": "reports/eco/pin-layout/before-replace-state.log",
+      "sha256": "54c3f9b01f897cb78541308c601132667b6fa6e58a99eba3d736fba2307e90b2"
+    },
+    "after-rejection-state.log": {
+      "path": "reports/eco/pin-layout/after-rejection-state.log",
+      "sha256": "b555270a5b208a07d6c2678d9676cd8aca5ced0caa52c6dcfd87e0fbdfe20897"
+    },
+    "derive-layout.log": {
+      "path": "reports/eco/pin-layout/derive-layout.log",
+      "sha256": "22652f05b3aff9096c9a63a61ed0712a66ef660a47de43f56a6994ca55095da6"
+    }
+  }
+}
