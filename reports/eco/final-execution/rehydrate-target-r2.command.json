@@ -1,0 +1,15 @@
+{
+  "command": [
+    "C:\\Program Files\\lceda-pro\\lceda-pro.exe",
+    "invoke",
+    "--session",
+    "48cb890e-f4dd-490c-aba0-9a7c03593d93",
+    "--code-file",
+    "D:\\JLC-ECO-Agent\\reports\\eco\\final-execution\\prepare_target.js",
+    "--timeout",
+    "180000"
+  ],
+  "exitCode": 1,
+  "durationSeconds": 3.015,
+  "stdoutSha256": "4ef5e2f806d40af715202d15833bcedb1f38c823085cf96d0023d6dee5820f9f"
+}
