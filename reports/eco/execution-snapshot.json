@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "eco-execution-snapshot.v1",
+  "createdAtUtc": "2026-12-17T06:11:09.989164+00:00",
+  "sourceProject": {
+    "path": "D:\\JLC-ECO-Agent\\data\\baseline\\calibrated\\STM32f103c8t6最小系统板",
+    "entrySha256": "3339813e9ce41d93caef4765106d806a3d98350df942784a060fc0b9f29017d3",
+    "treeSha256": "f223de44416cc2bcb16c77f9d9d3ff07b96bf2e2e0456072fd1e5fe4f3119b59",
+    "fileCount": 5
+  },
+  "snapshot": {
+    "path": "D:\\JLC-ECO-Agent\\data\\baseline\\eco_runs\\gd32f103c8t6-20261217\\snapshot",
+    "treeSha256": "f223de44416cc2bcb16c77f9d9d3ff07b96bf2e2e0456072fd1e5fe4f3119b59",
+    "files": [
+      {
+        "path": "STM32f103c8t6最小系统板.eprj3",
+        "bytes": 1929,
+        "sha256": "3339813e9ce41d93caef4765106d806a3d98350df942784a060fc0b9f29017d3"
+      },
+      {
+        "path": "eprj3-intro.md",
+        "bytes": 5831,
+        "sha256": "562c143f175d6d8f86f9566f28444a5154caa9d4c01ee4d57eea092910486c5f"
+      },
+      {
+        "path": "pcb\\PCB1.epcb2",
+        "bytes": 1975560,
+        "sha256": "57b650514c985f5c84744b9749ce0f290dde6281b35ad05366ce36d95f9a0f39"
+      },
+      {
+        "path": "sch\\Schematic1\\P1.esch2",
+        "bytes": 1090927,
+        "sha256": "c175a59c1be61346adafa0f93af8af8c2a52cd50cc2d312e8983dd05bea5a050"
+      },
+      {
+        "path": "sch\\Schematic1\\Schematic1.ecfg",
+        "bytes": 440,
+        "sha256": "d9243ea7cbd372550809ccadfbc2f840fa3868aa41c27ae01114bd3c87b461cf"
+      }
+    ]
+  },
+  "workingCopy": {
+    "path": "D:\\JLC-ECO-Agent\\data\\baseline\\eco_runs\\gd32f103c8t6-20261217\\project",
+    "treeSha256BeforeECO": "f223de44416cc2bcb16c77f9d9d3ff07b96bf2e2e0456072fd1e5fe4f3119b59",
+    "files": [
+      {
+        "path": "STM32f103c8t6最小系统板.eprj3",
+        "bytes": 1929,
+        "sha256": "3339813e9ce41d93caef4765106d806a3d98350df942784a060fc0b9f29017d3"
+      },
+      {
+        "path": "eprj3-intro.md",
+        "bytes": 5831,
+        "sha256": "562c143f175d6d8f86f9566f28444a5154caa9d4c01ee4d57eea092910486c5f"
+      },
+      {
+        "path": "pcb\\PCB1.epcb2",
+        "bytes": 1975560,
+        "sha256": "57b650514c985f5c84744b9749ce0f290dde6281b35ad05366ce36d95f9a0f39"
+      },
+      {
+        "path": "sch\\Schematic1\\P1.esch2",
+        "bytes": 1090927,
+        "sha256": "c175a59c1be61346adafa0f93af8af8c2a52cd50cc2d312e8983dd05bea5a050"
+      },
+      {
+        "path": "sch\\Schematic1\\Schematic1.ecfg",
+        "bytes": 440,
+        "sha256": "d9243ea7cbd372550809ccadfbc2f840fa3868aa41c27ae01114bd3c87b461cf"
+      }
+    ]
+  },
+  "sourceBaselineModified": false,
+  "snapshotImmutable": true
+}
