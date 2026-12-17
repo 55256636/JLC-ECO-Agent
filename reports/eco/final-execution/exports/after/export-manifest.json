@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "eco-final-live-export.v1",
+  "phase": "after",
+  "sessionLog": "real-exports-after.log",
+  "sessionLogSha256": "72651edbe53c1e184a8727b0efd5b666013041e4b3c3705aa828c8df36951bed",
+  "summary": {
+    "schematicComponentCount": 37,
+    "schematicErcErrors": 0,
+    "schematicErcWarnings": 2,
+    "schematicWarningRules": [
+      "ATTRMATCHCODE",
+      "CHECKFLOATPIN"
+    ],
+    "pcbDrcState": "failed",
+    "pcbDrcTotalCount": 4,
+    "pcbDrcFailedItems": 0
+  },
+  "artifacts": [
+    {
+      "path": "reports/eco/final-execution/exports/after/schematic-netlist.json",
+      "bytes": 100587,
+      "sha256": "35eb6fa70adc6ee0b4838fb460d2bf5251e8bf6423216371f70b9b8b6fcd715a"
+    },
+    {
+      "path": "reports/eco/final-execution/exports/after/pcb-netlist.json",
+      "bytes": 87544,
+      "sha256": "1cdad64f4d3bd0f5089b6aa9ecd330ff1c79eabd97204d9e40859edc0f8adac7"
+    },
+    {
+      "path": "reports/eco/final-execution/exports/after/schematic-bom.tsv",
+      "bytes": 1473,
+      "sha256": "78190244aa0ad38a37efebc167d982f589a25a63499c0e9b8bfe7bb4fd0439a6"
+    },
+    {
+      "path": "reports/eco/final-execution/exports/after/pcb-bom.tsv",
+      "bytes": 1473,
+      "sha256": "78190244aa0ad38a37efebc167d982f589a25a63499c0e9b8bfe7bb4fd0439a6"
+    },
+    {
+      "path": "reports/eco/final-execution/exports/after/schematic-erc.json",
+      "bytes": 1540,
+      "sha256": "82d64017a03bc9ee35163663f1c8b23000b9db0bcd1705fc633a3cd52dff1f25"
+    },
+    {
+      "path": "reports/eco/final-execution/exports/after/pcb-drc.json",
+      "bytes": 2732,
+      "sha256": "5e62f532931597e4fb7826129cb761c3e0254e932ec4f2d43ce37eddb8a3cc76"
+    }
+  ]
+}

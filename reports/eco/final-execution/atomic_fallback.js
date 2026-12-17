@@ -19,11 +19,11 @@ try{
  const originalEntry=u1FromNet(out.schematicNetlistBefore);const expected=netMap(originalEntry);
  if(Object.keys(expected).length!==48||prior.value.pins.length!==48)throw new Error('Missing 48-pin original network record.');
  out.expectedPinNetMap=expected;
- const name='ECO_GD32F103C8T6_PINLAYOUT_W150_KEEP_LQFP48';
+ const name='ECO_GD32F103C8T6_FINAL_W150_H230_KEEP_LQFP48';
  const candidate=(await eda.lib_Device.search(name,p.uuid,undefined,undefined,20,1)).find(x=>x.name===name);
  if(!candidate||candidate.otherProperty?.['Manufacturer Part']!=='GD32F103C8T6'||candidate.footprintUuid!==prior.value.properties.Footprint)throw new Error('Missing exact GD32 candidate retaining original footprint.');
  out.candidate=candidate;out.footprintGeometryBefore=await eda.lib_Footprint.getGeometry(candidate.footprintUuid,'project');
- const geo=await eda.lib_Symbol.getGeometry(candidate.symbolUuid,'project','GD32F103C8T6.1');out.frozenSymbolGeometry=geo;
+ const geo=await eda.lib_Symbol.getGeometry(candidate.symbolUuid,'project','ECO_GD32F103C8T6_FINAL_W150_H230.1');out.frozenSymbolGeometry=geo;
  if(geo?.pins?.length!==48||geo.fullBBox.maxX-geo.fullBBox.minX!==150||geo.fullBBox.maxY-geo.fullBBox.minY!==230)throw new Error('Frozen symbol is not exact W150 H230; no further geometry adjustment is allowed.');
  out.remove=await step('sch_SourcePrimitiveComponent.remove',prior.value.primitiveId,'Restore full five-file pre-ECO snapshot after closing session.',()=>eda.sch_SourcePrimitiveComponent.remove({...identity,primitiveId:prior.value.primitiveId,withWires:false}));
  out.add=await step('sch_SourcePrimitiveComponent.add','U1 GD32F103C8T6','Remove new U1 and all generated wires by restoring five-file snapshot.',()=>eda.sch_SourcePrimitiveComponent.add({...identity,libraryUuid:p.uuid,name,x:prior.value.x,y:prior.value.y,rotation:prior.value.rotation,mirror:prior.value.mirror,designator:'U1',subPartName:'GD32F103C8T6.1'}));

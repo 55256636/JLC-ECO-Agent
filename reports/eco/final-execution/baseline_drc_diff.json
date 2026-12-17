@@ -1,0 +1,484 @@
+{
+  "schemaVersion": "eco-final-baseline-drc-diff.v1",
+  "status": "REAL_EDA_REPLACEMENT_APPLIED_VALIDATION_HAS_DRC_ERRORS",
+  "baselineSource": "Genuine live EDA capture immediately before atomic fallback; C5/C6 30pF and C7/C8 10pF already present.",
+  "afterSource": "Genuine live 嘉立创 EDA CLI capture after schematic replacement, PCB identity import, save and readback.",
+  "approvalAndGates": {
+    "swdio34": "automatic pending_review preserved; human approval file unchanged",
+    "swclk37": "automatic pending_review preserved; human approval file unchanged",
+    "firmware": "not modified or verified; USART1-to-USART0 migration remains a risk",
+    "crystals": "hardware_in_loop_pending"
+  },
+  "erc": {
+    "beforeErrors": 0,
+    "afterErrors": 0,
+    "beforeWarnings": 2,
+    "afterWarnings": 2,
+    "beforeSemantic": [
+      [
+        "warn",
+        "ATTRMATCHCODE",
+        [
+          "LED1",
+          "LED2",
+          "U3",
+          "U4"
+        ]
+      ],
+      [
+        "warn",
+        "CHECKFLOATPIN",
+        [
+          "TP1",
+          "TP2",
+          "TP3",
+          "TP4"
+        ]
+      ]
+    ],
+    "afterSemantic": [
+      [
+        "warn",
+        "ATTRMATCHCODE",
+        [
+          "LED1",
+          "LED2",
+          "U1",
+          "U3",
+          "U4"
+        ]
+      ],
+      [
+        "warn",
+        "CHECKFLOATPIN",
+        [
+          "TP1",
+          "TP2",
+          "TP3",
+          "TP4"
+        ]
+      ]
+    ],
+    "semanticDelta": {
+      "added": [
+        [
+          "warn",
+          "ATTRMATCHCODE",
+          [
+            "LED1",
+            "LED2",
+            "U1",
+            "U3",
+            "U4"
+          ]
+        ]
+      ],
+      "removed": [
+        [
+          "warn",
+          "ATTRMATCHCODE",
+          [
+            "LED1",
+            "LED2",
+            "U3",
+            "U4"
+          ]
+        ]
+      ]
+    },
+    "explanation": "Two warning classes remain: ATTRMATCHCODE still covers U3/U4/LED1/LED2 and now also includes the replaced U1; CHECKFLOATPIN remains on TP1-TP4. Raw warnings are preserved; none are called passing.",
+    "rawReports": [
+      "exports/before/schematic-erc.json",
+      "exports/after/schematic-erc.json"
+    ]
+  },
+  "drc": {
+    "beforeState": "passed",
+    "beforeTotalCount": 0,
+    "afterState": "failed",
+    "afterTotalCount": 4,
+    "afterFailedItems": 0,
+    "beforeSemanticHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "afterSemanticHash": "c4745a5de246b73a694be4e07aadf410e23f272b50ebb67fa7d21aca31672d08",
+    "newViolations": [
+      {
+        "ruleName": "Copper_copperRegion",
+        "errorType": "Safe Spacing",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 1307.8060444575328,
+          "y": 496.7256340290181
+        },
+        "obj1": "e18414",
+        "obj1Type": "Copper Region(Filled)",
+        "obj2": "21d8bb4b7c94cccc",
+        "obj2Type": "TearDrop",
+        "explanation": "Copper_copperRegion",
+        "minDistance": 0.9768205873309456,
+        "clearance": 1,
+        "globalIndex": "err0"
+      },
+      {
+        "ruleName": "Copper_copperRegion",
+        "errorType": "Safe Spacing",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 1142.6041082153356,
+          "y": 672.9259028380983
+        },
+        "obj1": "e18417",
+        "obj1Type": "Copper Region(Filled)",
+        "obj2": "5d7b78e8578a95f8",
+        "obj2Type": "TearDrop",
+        "explanation": "Copper_copperRegion",
+        "minDistance": 0.9873622876452989,
+        "clearance": 1,
+        "globalIndex": "err1"
+      },
+      {
+        "ruleName": "Copper_copperRegion",
+        "errorType": "Safe Spacing",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 867.0740971619011,
+          "y": 397.3958917846635
+        },
+        "obj1": "e18391",
+        "obj1Type": "Copper Region(Filled)",
+        "obj2": "74ac48a7633a42ea",
+        "obj2Type": "TearDrop",
+        "explanation": "Copper_copperRegion",
+        "minDistance": 0.9873622876452938,
+        "clearance": 1,
+        "globalIndex": "err2"
+      },
+      {
+        "ruleName": "Copper_copperRegion",
+        "errorType": "Safe Spacing",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 1076.2997365110236,
+          "y": 265.9779688639394
+        },
+        "obj1": "e18391",
+        "obj1Type": "Copper Region(Filled)",
+        "obj2": "99f60431fe08ceee",
+        "obj2Type": "TearDrop",
+        "explanation": "Copper_copperRegion",
+        "minDistance": 0.9873656418875453,
+        "clearance": 1,
+        "globalIndex": "err3"
+      }
+    ],
+    "baselineSemantic": [],
+    "afterSemantic": [
+      [
+        "Copper_copperRegion",
+        "Safe Spacing",
+        [
+          1
+        ],
+        1076.299737,
+        265.977969,
+        "Copper Region(Filled)",
+        "TearDrop",
+        0.987365642,
+        1
+      ],
+      [
+        "Copper_copperRegion",
+        "Safe Spacing",
+        [
+          1
+        ],
+        1142.604108,
+        672.925903,
+        "Copper Region(Filled)",
+        "TearDrop",
+        0.987362288,
+        1
+      ],
+      [
+        "Copper_copperRegion",
+        "Safe Spacing",
+        [
+          1
+        ],
+        1307.806044,
+        496.725634,
+        "Copper Region(Filled)",
+        "TearDrop",
+        0.976820587,
+        1
+      ],
+      [
+        "Copper_copperRegion",
+        "Safe Spacing",
+        [
+          1
+        ],
+        867.074097,
+        397.395892,
+        "Copper Region(Filled)",
+        "TearDrop",
+        0.987362288,
+        1
+      ]
+    ],
+    "rawReports": [
+      "exports/before/pcb-drc.json",
+      "exports/after/pcb-drc.json"
+    ]
+  },
+  "bom": {
+    "beforeRowCount": 37,
+    "afterRowCount": 37,
+    "changedReferences": [
+      {
+        "designator": "U1",
+        "before": {
+          "Comment": "STM32F103C8T6",
+          "Footprint": "LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL",
+          "Value": "",
+          "Manufacturer Part": "STM32F103C8T6",
+          "Manufacturer": "ST(意法半导体)",
+          "Supplier Part": "C8734",
+          "Supplier": "LCSC"
+        },
+        "after": {
+          "Comment": "GD32F103C8T6",
+          "Footprint": "LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL",
+          "Value": "",
+          "Manufacturer Part": "GD32F103C8T6",
+          "Manufacturer": "GigaDevice(兆易创新)",
+          "Supplier Part": "C77994",
+          "Supplier": "LCSC"
+        }
+      }
+    ],
+    "rawReports": [
+      "exports/before/schematic-bom.tsv",
+      "exports/after/schematic-bom.tsv"
+    ]
+  },
+  "topology": {
+    "beforeComponentCount": 37,
+    "afterComponentCount": 37,
+    "componentPinNetMapsChanged": [],
+    "allNonU1TopologyUnchanged": true,
+    "u1PinNetMapUnchanged": true,
+    "u1Before": {
+      "1": "VBAT",
+      "2": "PC13",
+      "3": "OSC_32_IN_PC14",
+      "4": "OSC_32_OUT_PC15",
+      "5": "OSC_IN",
+      "6": "OSC_OUT",
+      "7": "NRST",
+      "8": "GND",
+      "9": "+3.3V",
+      "10": "PA0",
+      "11": "PA1",
+      "12": "PA2",
+      "13": "PA3",
+      "14": "PA4",
+      "15": "PA5",
+      "16": "PA6",
+      "17": "PA7",
+      "18": "PB0",
+      "19": "PB1",
+      "20": "BOOT1",
+      "21": "PB10",
+      "22": "PB11",
+      "23": "GND",
+      "24": "+3.3V",
+      "25": "PB12",
+      "26": "PB13",
+      "27": "PB14",
+      "28": "PB15",
+      "29": "PA8",
+      "30": "PA9_TX",
+      "31": "PA10_RX",
+      "32": "PA11",
+      "33": "PA12",
+      "34": "SWDIO",
+      "35": "GND",
+      "36": "+3.3V",
+      "37": "SWCLK",
+      "38": "PA15",
+      "39": "PB3",
+      "40": "PB4",
+      "41": "PB5",
+      "42": "PB6",
+      "43": "PB7",
+      "44": "BOOT0",
+      "45": "PB8",
+      "46": "PB9",
+      "47": "GND",
+      "48": "+3.3V"
+    },
+    "u1After": {
+      "1": "VBAT",
+      "2": "PC13",
+      "3": "OSC_32_IN_PC14",
+      "4": "OSC_32_OUT_PC15",
+      "5": "OSC_IN",
+      "6": "OSC_OUT",
+      "7": "NRST",
+      "8": "GND",
+      "9": "+3.3V",
+      "10": "PA0",
+      "11": "PA1",
+      "12": "PA2",
+      "13": "PA3",
+      "14": "PA4",
+      "15": "PA5",
+      "16": "PA6",
+      "17": "PA7",
+      "18": "PB0",
+      "19": "PB1",
+      "20": "BOOT1",
+      "21": "PB10",
+      "22": "PB11",
+      "23": "GND",
+      "24": "+3.3V",
+      "25": "PB12",
+      "26": "PB13",
+      "27": "PB14",
+      "28": "PB15",
+      "29": "PA8",
+      "30": "PA9_TX",
+      "31": "PA10_RX",
+      "32": "PA11",
+      "33": "PA12",
+      "34": "SWDIO",
+      "35": "GND",
+      "36": "+3.3V",
+      "37": "SWCLK",
+      "38": "PA15",
+      "39": "PB3",
+      "40": "PB4",
+      "41": "PB5",
+      "42": "PB6",
+      "43": "PB7",
+      "44": "BOOT0",
+      "45": "PB8",
+      "46": "PB9",
+      "47": "GND",
+      "48": "+3.3V"
+    },
+    "normalizedTopologyBeforeSha256": "3586d82effb944c233b10cc59e89820ce36a4c3cc797cfad2b8c08327b6c8703",
+    "normalizedTopologyAfterSha256": "3586d82effb944c233b10cc59e89820ce36a4c3cc797cfad2b8c08327b6c8703"
+  },
+  "sourceManifests": {
+    "before": {
+      "schemaVersion": "eco-final-live-export.v1",
+      "phase": "before",
+      "sessionLog": "final-before-atomic.log",
+      "sessionLogSha256": "0f1b80c8764fc8374fccc255deaba22d5429b08f47163a00a75fd5e51ce45537",
+      "summary": {
+        "schematicComponentCount": 37,
+        "schematicErcErrors": 0,
+        "schematicErcWarnings": 2,
+        "schematicWarningRules": [
+          "ATTRMATCHCODE",
+          "CHECKFLOATPIN"
+        ],
+        "pcbDrcState": "passed",
+        "pcbDrcTotalCount": 0,
+        "pcbDrcFailedItems": 0
+      },
+      "artifacts": [
+        {
+          "path": "reports/eco/final-execution/exports/before/schematic-netlist.json",
+          "bytes": 102047,
+          "sha256": "9045eaae43a565304c0bbc30c365372c74f803dae95ad59d10bd4e3c02b4e127"
+        },
+        {
+          "path": "reports/eco/final-execution/exports/before/pcb-netlist.json",
+          "bytes": 88983,
+          "sha256": "0511da8a0712c7ff7e8bca51e08c5d2ed4878e8669b9264b8abc975d29548f89"
+        },
+        {
+          "path": "reports/eco/final-execution/exports/before/schematic-bom.tsv",
+          "bytes": 1469,
+          "sha256": "3b9587129d428c59a8cfc3ff1859bab9c3ee5958be6a0e4c042de0af31efbccd"
+        },
+        {
+          "path": "reports/eco/final-execution/exports/before/pcb-bom.tsv",
+          "bytes": 1469,
+          "sha256": "3b9587129d428c59a8cfc3ff1859bab9c3ee5958be6a0e4c042de0af31efbccd"
+        },
+        {
+          "path": "reports/eco/final-execution/exports/before/schematic-erc.json",
+          "bytes": 1391,
+          "sha256": "b32192d10cb252f2090b3b9dfa50c45f5791cec8f52818d780df0cc18575f7d2"
+        },
+        {
+          "path": "reports/eco/final-execution/exports/before/pcb-drc.json",
+          "bytes": 706,
+          "sha256": "1cc75a8933c8bc3adbb7f5c1f5dcee0c684ef1b63394499c49246cdfb95186ec"
+        }
+      ]
+    },
+    "after": {
+      "schemaVersion": "eco-final-live-export.v1",
+      "phase": "after",
+      "sessionLog": "real-exports-after.log",
+      "sessionLogSha256": "72651edbe53c1e184a8727b0efd5b666013041e4b3c3705aa828c8df36951bed",
+      "summary": {
+        "schematicComponentCount": 37,
+        "schematicErcErrors": 0,
+        "schematicErcWarnings": 2,
+        "schematicWarningRules": [
+          "ATTRMATCHCODE",
+          "CHECKFLOATPIN"
+        ],
+        "pcbDrcState": "failed",
+        "pcbDrcTotalCount": 4,
+        "pcbDrcFailedItems": 0
+      },
+      "artifacts": [
+        {
+          "path": "reports/eco/final-execution/exports/after/schematic-netlist.json",
+          "bytes": 100587,
+          "sha256": "35eb6fa70adc6ee0b4838fb460d2bf5251e8bf6423216371f70b9b8b6fcd715a"
+        },
+        {
+          "path": "reports/eco/final-execution/exports/after/pcb-netlist.json",
+          "bytes": 87544,
+          "sha256": "1cdad64f4d3bd0f5089b6aa9ecd330ff1c79eabd97204d9e40859edc0f8adac7"
+        },
+        {
+          "path": "reports/eco/final-execution/exports/after/schematic-bom.tsv",
+          "bytes": 1473,
+          "sha256": "78190244aa0ad38a37efebc167d982f589a25a63499c0e9b8bfe7bb4fd0439a6"
+        },
+        {
+          "path": "reports/eco/final-execution/exports/after/pcb-bom.tsv",
+          "bytes": 1473,
+          "sha256": "78190244aa0ad38a37efebc167d982f589a25a63499c0e9b8bfe7bb4fd0439a6"
+        },
+        {
+          "path": "reports/eco/final-execution/exports/after/schematic-erc.json",
+          "bytes": 1540,
+          "sha256": "82d64017a03bc9ee35163663f1c8b23000b9db0bcd1705fc633a3cd52dff1f25"
+        },
+        {
+          "path": "reports/eco/final-execution/exports/after/pcb-drc.json",
+          "bytes": 2732,
+          "sha256": "5e62f532931597e4fb7826129cb761c3e0254e932ec4f2d43ce37eddb8a3cc76"
+        }
+      ]
+    }
+  },
+  "claims": "Real outputs only. PCB DRC has four measured Safe Spacing violations; no ERC/DRC pass is claimed."
+}

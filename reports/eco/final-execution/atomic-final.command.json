@@ -1,0 +1,15 @@
+{
+  "command": [
+    "C:\\Program Files\\lceda-pro\\lceda-pro.exe",
+    "invoke",
+    "--session",
+    "48cb890e-f4dd-490c-aba0-9a7c03593d93",
+    "--code-file",
+    "D:\\JLC-ECO-Agent\\reports\\eco\\final-execution\\atomic_fallback.js",
+    "--timeout",
+    "180000"
+  ],
+  "exitCode": 0,
+  "durationSeconds": 11.641,
+  "stdoutSha256": "4f24c132df72b3b106b7b3e9e80d028f61d2b9df5a6f277ad5f0e6390cfd7c89"
+}
