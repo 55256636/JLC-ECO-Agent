@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "eco-mapped-gd32-device-audit.v1",
+  "scope": "Create and read back a project-local GD32 replacement candidate; U1 has not yet been replaced.",
+  "candidate": {
+    "name": "ECO_GD32F103C8T6_DRAWING_W150_KEEP_LQFP48",
+    "uuid": "38005180e2655364",
+    "projectLibraryUuid": "0047f4b4413763fd63a0b9355bd01c41b03620b8946be1315ceb0a42c6f597d3",
+    "targetManufacturerPart": "GD32F103C8T6",
+    "targetSupplierPart": "C77994",
+    "derivedSymbolUuid": "ecf3429f9b7fec7c",
+    "derivedSymbolLibraryUuid": "0047f4b4413763fd63a0b9355bd01c41b03620b8946be1315ceb0a42c6f597d3",
+    "derivedSymbolBodyBBox": {
+      "minX": -75,
+      "minY": -135,
+      "maxX": 75,
+      "maxY": 135
+    },
+    "derivedSymbolPinCount": 48,
+    "retainedFootprintUuid": "b54faa56988440b3bc8f4ec657d1dca3",
+    "retainedFootprintName": "LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL",
+    "retainedFootprintPadCount": 48,
+    "retainedFootprintCanonicalSha256": "a5c5dff44e1cf2f5f66d24319377aeaf260b2be17c2fc5fcf25a8a9322eef1d6",
+    "matchesOriginal48PadGeometry": true
+  },
+  "u1AfterCandidateCreation": {
+    "manufacturerPart": "STM32F103C8T6",
+    "symbolUuid": "2c4824d8742a49018684b3517a5ba57a",
+    "footprintUuid": "b54faa56988440b3bc8f4ec657d1dca3",
+    "primitiveId": "e9507"
+  },
+  "approvalGates": {
+    "criticalDebugPins": {
+      "34": {
+        "pinName": "PA13",
+        "automaticReviewStatus": "pending_review",
+        "originalAutomaticDisposition": "pending_review",
+        "humanDecision": "approved_for_execution"
+      },
+      "37": {
+        "pinName": "PA14",
+        "automaticReviewStatus": "pending_review",
+        "originalAutomaticDisposition": "pending_review",
+        "humanDecision": "approved_for_execution"
+      }
+    },
+    "humanApprovalPath": "eval/models/review/human_approval.json",
+    "humanApprovalSha256": "1a64aa8a0bd3d224010bd787b2c49510c82b5376156d467d531ba2f0d6179fe8",
+    "automaticTargetPinEvidencePath": "data/datasheets/gd32f103c8t6_pins.json",
+    "automaticTargetPinEvidenceSha256": "73ee40bae02073004dba272f3cb04d456115886d28f35227f3a80761f0111338"
+  },
+  "preservedOriginalRejection": {
+    "auditPath": "reports/eco/mapped-u1-rejection-audit.json",
+    "auditSha256": "553fc640968d59ac5905d902cf10eb8e3aea4d079303de2dc3bbac32d982a7d1",
+    "rawLogPath": "reports/eco/replace-u1-mapped-gd32.log",
+    "rawLogSha256": "7516c21417fd430e946ed5b23c376afe381b20edb929bc99bb227fc1b27fad7d",
+    "originalErrorCode": "REPLACE_REJECTED"
+  },
+  "projectSnapshot": {
+    "beforePath": "reports/eco/mcu-symbol-project-snapshot-before.json",
+    "beforeTreeSha256": "58a92514c1107e1c81e2db09d6d5770f5a8f817ec47254e35c67020873115f07",
+    "afterCandidatePath": "reports/eco/mcu-symbol-project-snapshot-after-device.json",
+    "afterCandidateTreeSha256": "58a92514c1107e1c81e2db09d6d5770f5a8f817ec47254e35c67020873115f07",
+    "engineeringFilesOnDiskUnchanged": true
+  },
+  "replacementStatus": "PENDING_SEPARATE_REPLACE_ATTEMPT"
+}

@@ -1,0 +1,32 @@
+{
+  "root": "D:\\JLC-ECO-Agent\\data\\baseline\\eco_runs\\gd32f103c8t6-20261217\\project",
+  "fileCount": 5,
+  "treeSha256": "58a92514c1107e1c81e2db09d6d5770f5a8f817ec47254e35c67020873115f07",
+  "files": [
+    {
+      "path": "STM32f103c8t6最小系统板.eprj3",
+      "sizeBytes": 1929,
+      "sha256": "3a1ce7703b25254a8150055a06cd520566e0ecd02aa1bcb93f7ba5b7673d8401"
+    },
+    {
+      "path": "eprj3-intro.md",
+      "sizeBytes": 5831,
+      "sha256": "562c143f175d6d8f86f9566f28444a5154caa9d4c01ee4d57eea092910486c5f"
+    },
+    {
+      "path": "pcb/PCB1.epcb2",
+      "sizeBytes": 1997740,
+      "sha256": "eb309940453cf970ca48b00374c144f073a245b23579043ad225656d6e1566d8"
+    },
+    {
+      "path": "sch/Schematic1/P1.esch2",
+      "sizeBytes": 1136715,
+      "sha256": "ecf91dcaa6950b82a9cb3fb119dab83ef06aac558ee323dfb3dfd32f6e1f2fa5"
+    },
+    {
+      "path": "sch/Schematic1/Schematic1.ecfg",
+      "sizeBytes": 440,
+      "sha256": "d9243ea7cbd372550809ccadfbc2f840fa3868aa41c27ae01114bd3c87b461cf"
+    }
+  ]
+}
