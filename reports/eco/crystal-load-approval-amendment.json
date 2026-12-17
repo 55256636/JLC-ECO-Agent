@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "eco-human-approval-amendment.v1",
+  "recordedAtUtc": "2026-12-17T06:06:53Z",
+  "reviewer": "55256636（项目负责人/硬件工程师，GitHub 账号 55256636）",
+  "supersedesCondition": "hse_lse_load_match",
+  "baseApprovalSha256": "1a64aa8a0bd3d224010bd787b2c49510c82b5376156d467d531ba2f0d6179fe8",
+  "decision": "approved_with_conditions",
+  "conditions": [
+    "Preserve previous crystal and capacitor facts and calculations unchanged as historical evidence.",
+    "Authorize selecting capacitor values using stated stray-capacitance assumptions; assumptions are engineering estimates, not measurements.",
+    "Move physical oscillator start-up and frequency-deviation validation to hardware_in_loop_pending; it does not block software ECO execution.",
+    "Include schematic and BOM changes to C5-C8 in the isolated-copy ECO and preserve before/after reports."
+  ],
+  "selection": {
+    "HSE": {
+      "crystal": {
+        "designator": "X2",
+        "mpn": "S1C80000ZWGAC",
+        "frequency": "8MHz",
+        "loadCapacitancePf": 20,
+        "source": "data/datasheets/clock_references/S1C80000ZWGAC-manufacturer-datasheet.pdf",
+        "page": 2,
+        "sha256": "5fccaf6a82aa84c99c8fedaf7670f74a3a08df8eaf9c4848617ca4dfd0439cce"
+      },
+      "previousCaps": {
+        "designators": [
+          "C5",
+          "C6"
+        ],
+        "valueEachPf": 22,
+        "mpn": "CC0603JRNPO9BN220"
+      },
+      "previousCalculation": {
+        "equivalentExternalLoadWithoutStrayPf": 11,
+        "estimatedStrayRequiredPf": 9,
+        "measured": false
+      },
+      "selectedCaps": {
+        "designators": [
+          "C5",
+          "C6"
+        ],
+        "valueEachPf": 30,
+        "manufacturer": "YAGEO",
+        "mpn": "CC0603JRNPO9BN300",
+        "lcscPart": "C113797",
+        "package": "0603",
+        "dielectric": "NP0",
+        "tolerancePercent": 5,
+        "voltageRating": 50,
+        "sourceUrl": "https://www.lcsc.com/product-detail/C113797.html"
+      },
+      "assumption": {
+        "strayCapacitanceRangePf": [
+          3,
+          5
+        ],
+        "measured": false,
+        "calculation": "C_HXTAL1=C_HXTAL2=2*(C_LOAD-C_S); at C_S=5pF, 2*(20-5)=30pF; at C_S=3pF the formula gives 34pF, so chosen 30pF is the authorized nominal estimate at the upper end of assumed stray."
+      },
+      "projectedLoadUsingParallelModelPf": {
+        "atStray3": 18,
+        "atStray5": 20
+      }
+    },
+    "LSE": {
+      "crystal": {
+        "designator": "X3",
+        "mpn": "X321532768KGD2SI",
+        "frequency": "32.768kHz",
+        "loadCapacitancePf": 12.5,
+        "source": "data/datasheets/clock_references/X321532768KGD2SI-YXC-datasheet.pdf",
+        "page": 3,
+        "sha256": "b1d6e29d568445f89c82aec3daed82ee906852195e209afad0ade72a27b73e6c"
+      },
+      "previousCaps": {
+        "designators": [
+          "C7",
+          "C8"
+        ],
+        "valueEachPf": 22,
+        "manufacturerPart": "CC0603JRNPO9BN220"
+      },
+      "previousCalculation": {
+        "equivalentExternalLoadWithoutStrayPf": 11,
+        "estimatedStrayRequiredForCrystalLoadPf": 1.5,
+        "measured": false
+      },
+      "selectedCaps": {
+        "designators": [
+          "C7",
+          "C8"
+        ],
+        "valueEachPf": 10,
+        "manufacturer": "YAGEO",
+        "mpn": "CC0603JRNPO9BN100",
+        "lcscPart": "C106245",
+        "package": "0603",
+        "dielectric": "NP0",
+        "tolerancePercent": 5,
+        "voltageRating": 50,
+        "sourceUrl": "https://www.lcsc.com/product-detail/C106245.html"
+      },
+      "basis": "GD32F103 Rev 3.4 Table 4-19 typical recommended matching capacitance is 10pF; datasheet equation implies Cstray=12.5-10/2=7.5pF with the X3 CL=12.5pF. This is an implied design assumption, not a measured stray capacitance.",
+      "hardwareInLoopPending": [
+        "Physical LSE oscillator start-up over voltage and temperature range",
+        "LSE frequency deviation against the 32.768kHz reference after start-up",
+        "Record instrument, supply, ambient temperature, waveform/start-up time and measured frequency; do not infer from EDA ERC/DRC."
+      ]
+    }
+  },
+  "scope": {
+    "modifyOriginalBaseline": false,
+    "modifyDe05b1cReports": false,
+    "modifyAutomaticPinReviewRecords": false,
+    "isolatedCopyOnly": true
+  },
+  "approvalEvidence": {
+    "gd32Datasheet": "data/datasheets/GD32F103C8T6.pdf",
+    "gd32DatasheetSha256": "e541b41a8fd94c6cd3a7ab025a8afc0dfa0e2ee6da1713cff5a6bd9e4ae76b3c",
+    "gd32HxtalTable": "Rev3.4 Table 4-16 p70",
+    "gd32LxtalTable": "Rev3.4 Table 4-19 p71",
+    "equation": "C_HXTAL1=C_HXTAL2=2*(C_LOAD-C_S); C_LXTAL1=C_LXTAL2=2*(C_LOAD-C_S)"
+  },
+  "physicalMeasurementsPerformed": false,
+  "edaProjectModified": false
+}
