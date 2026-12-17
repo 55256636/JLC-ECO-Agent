@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "eco-execution-preflight.v1",
+  "packetSha256": "53a69390bc9c413802695216c4a459e3a830a9da64908654b6ce0f804826ca7d",
+  "approvalSha256": "1a64aa8a0bd3d224010bd787b2c49510c82b5376156d467d531ba2f0d6179fe8",
+  "status": "READY",
+  "blockers": [],
+  "scope": "One final replace attempt and preauthorized atomic fallback, preserving physical pin-to-net associations. READY means approval gate verified, not completed ECO or hardware validation.",
+  "operationAuthorizationSha256": "78f1ecd8c7df2f1759f817921f4bf461d328532da4fc3b30726bb3c796005255",
+  "conditionResults": [
+    {
+      "id": "boot0_pull_down",
+      "status": "satisfied",
+      "evidence": [
+        "topologySha256:4c6fb9d5c6e92c2f888b96bbbb007491a996f2b91917605b1028002f9c25bcf6",
+        "R2=10K; R2.1=GND; R2.2=BOOT0"
+      ]
+    },
+    {
+      "id": "uart_migration_report",
+      "status": "satisfied",
+      "evidence": [
+        "reportSha256:469e10b3791e419fcd05013522922f5e2d3019e2a628b008f8f758975283b23b"
+      ]
+    },
+    {
+      "id": "hse_lse_load_match",
+      "status": "satisfied",
+      "evidence": [
+        "Written risk-transfer amendment reports/eco/crystal-load-approval-amendment.json sha256:3575d01e506253d26e1c375bcd3396df9f21f620027baf3a36be9bb27ba08373",
+        "Live before-state: C5/C6 30pF, C7/C8 10pF; physical start-up/frequency remains hardware_in_loop_pending."
+      ]
+    },
+    {
+      "id": "pending_pin_exclusion",
+      "status": "satisfied",
+      "evidence": [
+        "approvalSha256:1a64aa8a0bd3d224010bd787b2c49510c82b5376156d467d531ba2f0d6179fe8",
+        "excludedPins:10,2,20,38,39,40"
+      ]
+    }
+  ],
+  "supportingEvidence": {
+    "heightAudit": "2099c530cd23ed4995c4cf3d7268d1c17ec3351ce5d9cdf2fd0d11e6e115e654",
+    "snapshot": "f7215efe026129c7790ebb35bd173337fecc5efe1d95af38453fb4a21cc6bef0",
+    "signedApproval": "1a64aa8a0bd3d224010bd787b2c49510c82b5376156d467d531ba2f0d6179fe8",
+    "uartMigrationRisk": "469e10b3791e419fcd05013522922f5e2d3019e2a628b008f8f758975283b23b"
+  }
+}

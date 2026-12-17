@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "eco-human-review-audit.v1",
+  "checkedAtUtc": "2026-12-17T12:05:53.298629+00:00",
+  "packetSha256": "53a69390bc9c413802695216c4a459e3a830a9da64908654b6ce0f804826ca7d",
+  "decisionFileSha256": "1a64aa8a0bd3d224010bd787b2c49510c82b5376156d467d531ba2f0d6179fe8",
+  "preflightFileSha256": "b4a40ad27cad77ae12d2bdb53c84e5b25894d0b2eb91f3ef453c72c4b1c38320",
+  "reviewer": "55256636（项目负责人/硬件工程师，GitHub 账号 55256636）",
+  "verdict": "APPROVED_WITH_CONDITIONS",
+  "reviewApproved": true,
+  "executionAuthorized": true,
+  "automaticExecutionStarted": false,
+  "blockers": []
+}

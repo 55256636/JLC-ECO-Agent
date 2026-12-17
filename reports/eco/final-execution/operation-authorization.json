@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "eco-operation-authorization-amendment.v1",
+  "recordedAtUtc": "2026-12-17T12:05:53.293104+00:00",
+  "source": "Current user written authorization in this chat; recording timestamp, not a new reviewer signature",
+  "baseHumanApprovalSha256": "1a64aa8a0bd3d224010bd787b2c49510c82b5376156d467d531ba2f0d6179fe8",
+  "allowLastReplaceAttemptCount": 1,
+  "heightTarget": 230,
+  "widthTarget": 150,
+  "allowAtomicFallbackOnlyIfReplaceGeometryRejected": true,
+  "fallback": [
+    "snapshot",
+    "remove U1 preserving wires",
+    "add exact GD32 candidate",
+    "reconnect identical physical pin numbers to existing approved nets",
+    "retain existing PCB component footprint and bind new schematic identity",
+    "verify all 48 networks"
+  ],
+  "invariants": [
+    "no system library mutation",
+    "no footprint geometry change",
+    "no pin identity/type/function mutation",
+    "no functional net remap",
+    "automatic pending_review and existing approval unchanged"
+  ],
+  "failurePolicy": "Rollback all five engineering files on any step failure. No additional replace or geometry retry."
+}

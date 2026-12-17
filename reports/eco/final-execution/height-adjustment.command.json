@@ -1,0 +1,15 @@
+{
+  "command": [
+    "C:\\Program Files\\lceda-pro\\lceda-pro.exe",
+    "invoke",
+    "--session",
+    "87a1199e-b385-42ae-b7c4-d630dc9c791e",
+    "--code-file",
+    "D:\\JLC-ECO-Agent\\reports\\eco\\final-execution\\adjust_height_once.js",
+    "--timeout",
+    "180000"
+  ],
+  "exitCode": 0,
+  "durationSeconds": 3.937,
+  "stdoutSha256": "4403437e384677005bccb293546b8241a4f991b5374b64abdc9285fa85df2b33"
+}
