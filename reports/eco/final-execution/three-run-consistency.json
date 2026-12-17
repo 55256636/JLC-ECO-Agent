@@ -1,0 +1,258 @@
+{
+  "schemaVersion": "eco-final-three-independent-runs.v2",
+  "status": "THREE_ISOLATED_POST_ECO_READBACKS_COMPLETE",
+  "executionScope": "Each run is an independent copy of the successful post-ECO five-file snapshot, opened by real 嘉立创 EDA CLI, then read back with live schematic/PCB netlist, BOM, ERC and DRC calls. The atomic mutation itself was not replayed after the one authorized fallback; this avoids claiming a second unneeded mutation.",
+  "sourcePostEcoSnapshot": "data/baseline/eco_runs/gd32-final-20261217/after-snapshot",
+  "runs": [
+    {
+      "run": 1,
+      "projectId": "2604fff050818cb5507464c54676dc0eefe5b9edc23945c69d0b1f936c2756fb",
+      "componentCount": 37,
+      "networkMapCount": 184,
+      "bomReferenceCount": 37,
+      "u1ManufacturerPart": "GD32F103C8T6",
+      "erc": {
+        "errors": 0,
+        "warnings": 2
+      },
+      "drc": {
+        "state": "failed",
+        "totalCount": 4,
+        "failedItems": 0,
+        "violations": [
+          [
+            "Copper_copperRegion",
+            "Safe Spacing",
+            [
+              1
+            ],
+            1076.299737,
+            265.977969,
+            "Copper Region(Filled)",
+            "TearDrop",
+            0.987365642,
+            1
+          ],
+          [
+            "Copper_copperRegion",
+            "Safe Spacing",
+            [
+              1
+            ],
+            1142.604108,
+            672.925903,
+            "Copper Region(Filled)",
+            "TearDrop",
+            0.987362288,
+            1
+          ],
+          [
+            "Copper_copperRegion",
+            "Safe Spacing",
+            [
+              1
+            ],
+            1307.806044,
+            496.725634,
+            "Copper Region(Filled)",
+            "TearDrop",
+            0.976820587,
+            1
+          ],
+          [
+            "Copper_copperRegion",
+            "Safe Spacing",
+            [
+              1
+            ],
+            867.074097,
+            397.395892,
+            "Copper Region(Filled)",
+            "TearDrop",
+            0.987362288,
+            1
+          ]
+        ]
+      },
+      "semanticHashes": {
+        "schematicTopology": "3586d82effb944c233b10cc59e89820ce36a4c3cc797cfad2b8c08327b6c8703",
+        "pcbTopology": "3586d82effb944c233b10cc59e89820ce36a4c3cc797cfad2b8c08327b6c8703",
+        "schematicBom": "9a838a3f4ded342b35e28e2dfaf813b16068303054b326314ca99e2007059526",
+        "pcbBom": "9a838a3f4ded342b35e28e2dfaf813b16068303054b326314ca99e2007059526",
+        "schematicErc": "4f0801d4f1f193bcb4a2ee3b20f78eb8091c32c3f3f73631630622d2b925a271",
+        "pcbDrc": "ff4924cb5983e06448108c3bbf34d5e703c7dcc0e6289f8b293c7d5559f3f50b"
+      },
+      "rawCapture": "readback-runs/run1/capture3.log"
+    },
+    {
+      "run": 2,
+      "projectId": "80a861db1b84d48945aa8942b825c1200f95a78e3f32d1eefc6e83d3ec39e141",
+      "componentCount": 37,
+      "networkMapCount": 184,
+      "bomReferenceCount": 37,
+      "u1ManufacturerPart": "GD32F103C8T6",
+      "erc": {
+        "errors": 0,
+        "warnings": 2
+      },
+      "drc": {
+        "state": "failed",
+        "totalCount": 4,
+        "failedItems": 0,
+        "violations": [
+          [
+            "Copper_copperRegion",
+            "Safe Spacing",
+            [
+              1
+            ],
+            1076.299737,
+            265.977969,
+            "Copper Region(Filled)",
+            "TearDrop",
+            0.987365642,
+            1
+          ],
+          [
+            "Copper_copperRegion",
+            "Safe Spacing",
+            [
+              1
+            ],
+            1142.604108,
+            672.925903,
+            "Copper Region(Filled)",
+            "TearDrop",
+            0.987362288,
+            1
+          ],
+          [
+            "Copper_copperRegion",
+            "Safe Spacing",
+            [
+              1
+            ],
+            1307.806044,
+            496.725634,
+            "Copper Region(Filled)",
+            "TearDrop",
+            0.976820587,
+            1
+          ],
+          [
+            "Copper_copperRegion",
+            "Safe Spacing",
+            [
+              1
+            ],
+            867.074097,
+            397.395892,
+            "Copper Region(Filled)",
+            "TearDrop",
+            0.987362288,
+            1
+          ]
+        ]
+      },
+      "semanticHashes": {
+        "schematicTopology": "3586d82effb944c233b10cc59e89820ce36a4c3cc797cfad2b8c08327b6c8703",
+        "pcbTopology": "3586d82effb944c233b10cc59e89820ce36a4c3cc797cfad2b8c08327b6c8703",
+        "schematicBom": "9a838a3f4ded342b35e28e2dfaf813b16068303054b326314ca99e2007059526",
+        "pcbBom": "9a838a3f4ded342b35e28e2dfaf813b16068303054b326314ca99e2007059526",
+        "schematicErc": "4f0801d4f1f193bcb4a2ee3b20f78eb8091c32c3f3f73631630622d2b925a271",
+        "pcbDrc": "ff4924cb5983e06448108c3bbf34d5e703c7dcc0e6289f8b293c7d5559f3f50b"
+      },
+      "rawCapture": "readback-runs/run2/capture3.log"
+    },
+    {
+      "run": 3,
+      "projectId": "7485410f0dd69ed9d059b929aa1c10c807ba0a341f198ab0495aca87e011f829",
+      "componentCount": 37,
+      "networkMapCount": 184,
+      "bomReferenceCount": 37,
+      "u1ManufacturerPart": "GD32F103C8T6",
+      "erc": {
+        "errors": 0,
+        "warnings": 2
+      },
+      "drc": {
+        "state": "failed",
+        "totalCount": 4,
+        "failedItems": 0,
+        "violations": [
+          [
+            "Copper_copperRegion",
+            "Safe Spacing",
+            [
+              1
+            ],
+            1076.299737,
+            265.977969,
+            "Copper Region(Filled)",
+            "TearDrop",
+            0.987365642,
+            1
+          ],
+          [
+            "Copper_copperRegion",
+            "Safe Spacing",
+            [
+              1
+            ],
+            1142.604108,
+            672.925903,
+            "Copper Region(Filled)",
+            "TearDrop",
+            0.987362288,
+            1
+          ],
+          [
+            "Copper_copperRegion",
+            "Safe Spacing",
+            [
+              1
+            ],
+            1307.806044,
+            496.725634,
+            "Copper Region(Filled)",
+            "TearDrop",
+            0.976820587,
+            1
+          ],
+          [
+            "Copper_copperRegion",
+            "Safe Spacing",
+            [
+              1
+            ],
+            867.074097,
+            397.395892,
+            "Copper Region(Filled)",
+            "TearDrop",
+            0.987362288,
+            1
+          ]
+        ]
+      },
+      "semanticHashes": {
+        "schematicTopology": "3586d82effb944c233b10cc59e89820ce36a4c3cc797cfad2b8c08327b6c8703",
+        "pcbTopology": "3586d82effb944c233b10cc59e89820ce36a4c3cc797cfad2b8c08327b6c8703",
+        "schematicBom": "9a838a3f4ded342b35e28e2dfaf813b16068303054b326314ca99e2007059526",
+        "pcbBom": "9a838a3f4ded342b35e28e2dfaf813b16068303054b326314ca99e2007059526",
+        "schematicErc": "4f0801d4f1f193bcb4a2ee3b20f78eb8091c32c3f3f73631630622d2b925a271",
+        "pcbDrc": "ff4924cb5983e06448108c3bbf34d5e703c7dcc0e6289f8b293c7d5559f3f50b"
+      },
+      "rawCapture": "readback-runs/run3/capture3.log"
+    }
+  ],
+  "consistency": {
+    "schematicTopology": true,
+    "pcbTopology": true,
+    "schematicBom": true,
+    "pcbBom": true,
+    "schematicErc": true,
+    "pcbDrc": true
+  },
+  "allSemanticHashesMatch": true,
+  "drcObservation": "All three live readbacks report the same four Copper_copperRegion Safe Spacing violations; state=failed, so no DRC pass is claimed."
+}

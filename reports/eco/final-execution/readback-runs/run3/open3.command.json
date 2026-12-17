@@ -1,0 +1,13 @@
+{
+  "command": [
+    "C:\\Program Files\\lceda-pro\\lceda-pro.exe",
+    "open",
+    "--path",
+    "D:\\JLC-ECO-Agent\\data\\baseline\\eco_runs\\gd32-final-20261217\\readback-runs\\run3\\project\\STM32f103c8t6最小系统板.eprj3",
+    "--headless",
+    "true"
+  ],
+  "exitCode": 0,
+  "durationSeconds": 2.89,
+  "stdoutSha256": "d8f175e30e6bb52e253c663762f2d5f606ea9af209d39a0520640d8209db19c6"
+}
