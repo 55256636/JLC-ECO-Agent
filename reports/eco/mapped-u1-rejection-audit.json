@@ -1,0 +1,152 @@
+{
+  "schemaVersion": "eco-mapped-u1-rejection-audit.v1",
+  "recordedAtUtc": "2026-12-17T08:53:54Z",
+  "authorization": {
+    "reviewer": "55256636",
+    "source": "Current user request selecting option A; time is audit recording time, not a new signer timestamp.",
+    "scope": "Map GD32 symbol to existing PCB footprint. Verify unchanged geometry. Stop upon REPLACE_REJECTED; do not bypass tolerance.",
+    "baseApprovalPath": "eval/models/review/human_approval.json",
+    "baseApprovalSha256": "1a64aa8a0bd3d224010bd787b2c49510c82b5376156d467d531ba2f0d6179fe8",
+    "automaticPinReviewRecordsChanged": false
+  },
+  "preAttemptEngineeringSnapshot": {
+    "commit": "d9569780080c34983fe385d7269701f51efd0dcc",
+    "recoverySource": "Exact Git blob bytes of the committed five-file capacitor-ECO project",
+    "allFiveFilesUnchanged": true,
+    "files": [
+      {
+        "path": "data/baseline/eco_runs/gd32f103c8t6-20261217/project/STM32f103c8t6最小系统板.eprj3",
+        "sizeBytes": 1929,
+        "sha256": "3a1ce7703b25254a8150055a06cd520566e0ecd02aa1bcb93f7ba5b7673d8401",
+        "matchesPreAttemptCommit": true
+      },
+      {
+        "path": "data/baseline/eco_runs/gd32f103c8t6-20261217/project/eprj3-intro.md",
+        "sizeBytes": 5831,
+        "sha256": "562c143f175d6d8f86f9566f28444a5154caa9d4c01ee4d57eea092910486c5f",
+        "matchesPreAttemptCommit": true
+      },
+      {
+        "path": "data/baseline/eco_runs/gd32f103c8t6-20261217/project/pcb/PCB1.epcb2",
+        "sizeBytes": 1997740,
+        "sha256": "eb309940453cf970ca48b00374c144f073a245b23579043ad225656d6e1566d8",
+        "matchesPreAttemptCommit": true
+      },
+      {
+        "path": "data/baseline/eco_runs/gd32f103c8t6-20261217/project/sch/Schematic1/P1.esch2",
+        "sizeBytes": 1136715,
+        "sha256": "ecf91dcaa6950b82a9cb3fb119dab83ef06aac558ee323dfb3dfd32f6e1f2fa5",
+        "matchesPreAttemptCommit": true
+      },
+      {
+        "path": "data/baseline/eco_runs/gd32f103c8t6-20261217/project/sch/Schematic1/Schematic1.ecfg",
+        "sizeBytes": 440,
+        "sha256": "d9243ea7cbd372550809ccadfbc2f840fa3868aa41c27ae01114bd3c87b461cf",
+        "matchesPreAttemptCommit": true
+      }
+    ]
+  },
+  "session": {
+    "id": "a2ab0f0d-1b51-448c-a983-212b883165fd",
+    "projectId": "0047f4b4413763fd63a0b9355bd01c41b03620b8946be1315ceb0a42c6f597d3",
+    "closed": true
+  },
+  "mappedCandidate": {
+    "name": "ECO_GD32F103C8T6_KEEP_EXISTING_LQFP48",
+    "uuid": "d02afe75849511f7",
+    "targetMpn": "GD32F103C8T6",
+    "targetLcscPart": "C77994",
+    "symbolUuid": "231c0fd9495c7da4",
+    "footprintUuid": "b54faa56988440b3bc8f4ec657d1dca3",
+    "creationSucceededInLiveProjectLibrary": true,
+    "apiBoundary": "lib_Device.create required the actual project UUID, not the 'project' alias; lib_Device.get still threw, while search verified the created candidate. getGeometry requires the 'project' alias in this session.",
+    "persistedEngineeringFileChanged": false
+  },
+  "geometryInvariant": {
+    "method": "lib_Footprint.getGeometry source/candidate/PCB after rejection, parsed JSON exact equality and SHA256 of UTF-8 sorted-key compact JSON",
+    "sourceFullGeometrySha256": "a5c5dff44e1cf2f5f66d24319377aeaf260b2be17c2fc5fcf25a8a9322eef1d6",
+    "mappedFullGeometrySha256": "a5c5dff44e1cf2f5f66d24319377aeaf260b2be17c2fc5fcf25a8a9322eef1d6",
+    "pcbAfterRejectionFullGeometrySha256": "a5c5dff44e1cf2f5f66d24319377aeaf260b2be17c2fc5fcf25a8a9322eef1d6",
+    "canonicalPadGeometrySha256": "9a77089702b1fcf1479714db397ddf054a4e8fe3344fb96acdbf99b2e18094fd",
+    "exactFullGeometryMatch": true,
+    "padCount": 48
+  },
+  "replacement": {
+    "command": "lceda-pro invoke --session a2ab0f0d-1b51-448c-a983-212b883165fd --code-file reports/eco/replace_u1_with_mapped_gd32.js --timeout 180000",
+    "cliEnvelopeOk": true,
+    "operationResult": {
+      "ok": false,
+      "error": {
+        "code": "REPLACE_REJECTED",
+        "message": "符号外框宽度偏差超过 5%（当前 150，目标 270）（目标器件 libraryUuid=0047f4b4413763fd63a0b9355bd01c41b03620b8946be1315ceb0a42c6f597d3 name=ECO_GD32F103C8T6_KEEP_EXISTING_LQFP48，当前器件 primitiveId=e9507）"
+      }
+    },
+    "status": "BLOCKED_REPLACE_REJECTED",
+    "explanation": "CLI code ran successfully, but the inner replacement operation failed. The rejection is schematic symbol width, not PCB footprint geometry.",
+    "sourceSymbolBodyBBox": {
+      "minX": -75,
+      "minY": -125,
+      "maxX": 75,
+      "maxY": 125
+    },
+    "targetSymbolBodyBBox": {
+      "minX": -135,
+      "minY": -135,
+      "maxX": 135,
+      "maxY": 135
+    },
+    "sourceSymbolWidth": 150,
+    "targetSymbolWidth": 270,
+    "widthDelta": 120,
+    "widthDeviationPercent": 80.0,
+    "reportedTolerancePercent": 5,
+    "sourceSymbolHeight": 250,
+    "targetSymbolHeight": 270,
+    "symbolUnits": "schematic coordinate units (10 mil); these dimensions are schematic drawing dimensions, not physical package dimensions",
+    "bypassAttempted": false,
+    "pcbImportChangesInvoked": false
+  },
+  "postRejectionReadback": {
+    "schematicU1Unchanged": true,
+    "pcbMpn": "STM32F103C8T6",
+    "footprintUuid": "b54faa56988440b3bc8f4ec657d1dca3",
+    "fullEngineeringProjectUnchanged": true
+  },
+  "successOnlyValidation": {
+    "postMcuEcoErcDrc": "NOT_RUN: no MCU ECO was accepted",
+    "mcuBomDiff": "NOT_APPLIED: U1 remains STM32F103C8T6",
+    "failureInjectionRollback": "NOT_RUN for MCU flow; no design changes to roll back",
+    "threeSuccessfulMcuRuns": "NOT_RUN: stopped at real tolerance rejection",
+    "previousCapacitorECO": "Preserved at d956978; earlier capacitor-only tests do not count as MCU ECO validation."
+  },
+  "evidence": [
+    {
+      "path": "reports/eco/create-mapped-gd32-device.log",
+      "sha256": "efa4d1cdeff458214ccd542ff6f535a8a5c2d72717c70cfb44ea5c7a8727ef00"
+    },
+    {
+      "path": "reports/eco/probe-project-device-mapping.log",
+      "sha256": "11e10d2c91dc88eb5ab5975491e63b2a16d3280827ab3ca0cbeae0ec2338b672"
+    },
+    {
+      "path": "reports/eco/verify-mapped-gd32-device.log",
+      "sha256": "3300a42a042190c189774d735565518ab36dd26bfc8b3e1da2309bd8be78128e"
+    },
+    {
+      "path": "reports/eco/verify-mapped-footprint-geometry.log",
+      "sha256": "d981592d8f9f0d2fa9ff754fe0593a1c52f1d8e1864cb078f4f164b4b478d281"
+    },
+    {
+      "path": "reports/eco/replace-u1-mapped-gd32.log",
+      "sha256": "7516c21417fd430e946ed5b23c376afe381b20edb929bc99bb227fc1b27fad7d"
+    },
+    {
+      "path": "reports/eco/verify-u1-after-rejected-replace.log",
+      "sha256": "d4616b6f651fb6616010a16b02d1a443e2b9a847ee695a51dadc86a86eb6b678"
+    },
+    {
+      "path": "reports/eco/mapped-u1-session-close.log",
+      "sha256": "4d5e48989e9284e031b5dfcaabccbcbe7c65d716543bf31d8ff4e465e276d2bb"
+    }
+  ]
+}

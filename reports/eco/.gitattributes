@@ -1,0 +1,8 @@
+# Preserve the raw bytes of the approval-A CLI evidence across checkouts.
+create-mapped-gd32-device.log -text
+mapped-u1-session-close.log -text
+probe-project-device-mapping.log -text
+replace-u1-mapped-gd32.log -text
+verify-mapped-footprint-geometry.log -text
+verify-mapped-gd32-device.log -text
+verify-u1-after-rejected-replace.log -text
