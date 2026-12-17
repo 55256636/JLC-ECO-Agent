@@ -1,0 +1,148 @@
+{
+  "schemaVersion": "eco-mcu-footprint-geometry-difference.v1",
+  "source": {
+    "name": "existing STM32F103C8T6 PCB footprint",
+    "uuid": "b54faa56988440b3bc8f4ec657d1dca3",
+    "padCount": 48,
+    "padsSha256": "9a77089702b1fcf1479714db397ddf054a4e8fe3344fb96acdbf99b2e18094fd"
+  },
+  "target": {
+    "name": "GD32F103C8T6",
+    "lcscPart": "C77994",
+    "footprintName": "TQFP-48_L7.0-W7.0-P0.50-LS9.0-BL",
+    "uuid": "c848d9fd8e134760a31ebc7487d1c106",
+    "padCount": 48,
+    "padsSha256": "8d0eb3bf62fc22f77d0b12e7006e24a515ac55f8c7e3b0b8ea85855b111453ef"
+  },
+  "padNumbersMatch": {
+    "sameSet": true,
+    "sourceOnly": [],
+    "targetOnly": []
+  },
+  "units": "EDA geometry coordinates are mil; mm values use 1 mil = 0.0254 mm.",
+  "groups": [
+    {
+      "padRange": "1-12",
+      "sourceXMil": -108.27,
+      "targetXMil": -108.27,
+      "sourceYMil": -167.32,
+      "targetYMil": -159.45,
+      "deltaCenterMil": [
+        0.0,
+        7.87
+      ],
+      "sourcePadSizeMil": [
+        10.63,
+        59.055
+      ],
+      "targetPadSizeMil": [
+        11.024,
+        70.866
+      ],
+      "sourcePadSizeMm": [
+        0.270002,
+        1.499997
+      ],
+      "targetPadSizeMm": [
+        0.28001,
+        1.799996
+      ]
+    },
+    {
+      "padRange": "13-24",
+      "sourceXMil": 167.32,
+      "targetXMil": 159.45,
+      "sourceYMil": -108.27,
+      "targetYMil": -108.27,
+      "deltaCenterMil": [
+        -7.87,
+        0.0
+      ],
+      "sourcePadSizeMil": [
+        59.055,
+        10.63
+      ],
+      "targetPadSizeMil": [
+        70.866,
+        11.024
+      ],
+      "sourcePadSizeMm": [
+        1.499997,
+        0.270002
+      ],
+      "targetPadSizeMm": [
+        1.799996,
+        0.28001
+      ]
+    },
+    {
+      "padRange": "25-36",
+      "sourceXMil": 108.27,
+      "targetXMil": 108.27,
+      "sourceYMil": 167.32,
+      "targetYMil": 159.45,
+      "deltaCenterMil": [
+        0.0,
+        -7.87
+      ],
+      "sourcePadSizeMil": [
+        10.63,
+        59.055
+      ],
+      "targetPadSizeMil": [
+        11.024,
+        70.866
+      ],
+      "sourcePadSizeMm": [
+        0.270002,
+        1.499997
+      ],
+      "targetPadSizeMm": [
+        0.28001,
+        1.799996
+      ]
+    },
+    {
+      "padRange": "37-48",
+      "sourceXMil": -167.32,
+      "targetXMil": -159.45,
+      "sourceYMil": 108.27,
+      "targetYMil": 108.27,
+      "deltaCenterMil": [
+        7.87,
+        0.0
+      ],
+      "sourcePadSizeMil": [
+        59.055,
+        10.63
+      ],
+      "targetPadSizeMil": [
+        70.866,
+        11.024
+      ],
+      "sourcePadSizeMm": [
+        1.499997,
+        0.270002
+      ],
+      "targetPadSizeMm": [
+        1.799996,
+        0.28001
+      ]
+    }
+  ],
+  "allPadGeometryComparison": {
+    "changedPadCount": 48,
+    "centerOffsetMagnitudeMil": 7.87,
+    "centerOffsetMagnitudeMm": 0.199898,
+    "sourceNarrowPadWidthMil": 10.63,
+    "targetNarrowPadWidthMil": 11.024,
+    "sourceNarrowPadWidthMm": 0.270002,
+    "targetNarrowPadWidthMm": 0.28001,
+    "sourcePadLengthMil": 59.055,
+    "targetPadLengthMil": 70.866,
+    "sourcePadLengthMm": 1.499997,
+    "targetPadLengthMm": 1.799996
+  },
+  "sourceEvidenceLog": "reports/eco/compare-mcu-geometry-invoke.log",
+  "geometryRetrievedFromLiveEda": true
+}
