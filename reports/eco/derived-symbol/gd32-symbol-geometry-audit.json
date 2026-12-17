@@ -1,0 +1,889 @@
+{
+  "schemaVersion": "eco-derived-symbol-geometry-audit.v1",
+  "scope": "Isolated project-library symbol derivation only; U1 replacement has not yet been attempted with this derived symbol.",
+  "edaSession": {
+    "projectId": "0047f4b4413763fd63a0b9355bd01c41b03620b8946be1315ceb0a42c6f597d3",
+    "systemLibraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "derivedSymbol": {
+      "name": "ECO_GD32F103C8T6_DRAWING_W150_R2",
+      "symbolUuid": "ecf3429f9b7fec7c",
+      "destinationLibrary": "project"
+    },
+    "apiOperation": "lib_Symbol.copy(system -> project library), editor source update, lib_Symbol.updateDocumentSource, then live lib_Symbol.getGeometry"
+  },
+  "preservedEarlierRejection": {
+    "reportPath": "reports/eco/mapped-u1-rejection-audit.json",
+    "reportSha256": "553fc640968d59ac5905d902cf10eb8e3aea4d079303de2dc3bbac32d982a7d1",
+    "rawLogPath": "reports/eco/replace-u1-mapped-gd32.log",
+    "rawLogSha256": "7516c21417fd430e946ed5b23c376afe381b20edb929bc99bb227fc1b27fad7d",
+    "errorCode": "REPLACE_REJECTED",
+    "originalSTM32Width": 150,
+    "originalGD32Width": 270,
+    "deviationPercent": 80.0,
+    "reportedTolerancePercent": 5,
+    "footprintPadCount": 48,
+    "footprintFullGeometrySha256": "a5c5dff44e1cf2f5f66d24319377aeaf260b2be17c2fc5fcf25a8a9322eef1d6",
+    "footprintGeometryExactlyMatched": true
+  },
+  "drawingGeometryAdjustment": {
+    "beforeGD32BodyWidth": 270,
+    "afterDerivedBodyWidth": 150,
+    "STM32ReferenceWidth": 150,
+    "tolerancePercent": 5,
+    "allowedRange": {
+      "min": 142.5,
+      "max": 157.5
+    },
+    "postAdjustmentDeviationFromSTM32Percent": 0,
+    "changedDrawingRecords": [
+      {
+        "type": "RECT",
+        "id": "e3",
+        "fields": [
+          "dotX1",
+          "dotX2"
+        ]
+      },
+      {
+        "type": "ELLIPSE",
+        "id": "e4",
+        "fields": [
+          "centerX"
+        ]
+      }
+    ],
+    "declaration": "Only project-local drawing geometry was adjusted for the EDA replace width tolerance. Pin definitions, electrical data, function labels, and pin coordinates were not modified.",
+    "liveGeometry": {
+      "uuid": "ecf3429f9b7fec7c",
+      "bodyBBox": {
+        "minX": -75,
+        "minY": -135,
+        "maxX": 75,
+        "maxY": 135
+      },
+      "fullBBox": {
+        "minX": -145,
+        "minY": -145,
+        "maxX": 145,
+        "maxY": 145
+      },
+      "pins": [
+        {
+          "pinId": "e5",
+          "pinNumber": "1",
+          "pinName": "VBAT",
+          "x": -145,
+          "y": 55,
+          "rotation": 180,
+          "side": "left",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e9",
+          "pinNumber": "2",
+          "pinName": "PC13_TAMPER_RTC",
+          "x": -145,
+          "y": 45,
+          "rotation": 180,
+          "side": "left",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e13",
+          "pinNumber": "3",
+          "pinName": "PC14_OSC32_IN",
+          "x": -145,
+          "y": 35,
+          "rotation": 180,
+          "side": "left",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e17",
+          "pinNumber": "4",
+          "pinName": "PC15_OSC32_OUT",
+          "x": -145,
+          "y": 25,
+          "rotation": 180,
+          "side": "left",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e21",
+          "pinNumber": "5",
+          "pinName": "PD0_OSC_IN",
+          "x": -145,
+          "y": 15,
+          "rotation": 180,
+          "side": "left",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e25",
+          "pinNumber": "6",
+          "pinName": "PD1_OSC_OUT",
+          "x": -145,
+          "y": 5,
+          "rotation": 180,
+          "side": "left",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e29",
+          "pinNumber": "7",
+          "pinName": "NRST",
+          "x": -145,
+          "y": -5,
+          "rotation": 180,
+          "side": "left",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e33",
+          "pinNumber": "8",
+          "pinName": "VSSA",
+          "x": -145,
+          "y": -15,
+          "rotation": 180,
+          "side": "left",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e37",
+          "pinNumber": "9",
+          "pinName": "VDDA",
+          "x": -145,
+          "y": -25,
+          "rotation": 180,
+          "side": "left",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e41",
+          "pinNumber": "10",
+          "pinName": "PA0_WAKEUP",
+          "x": -145,
+          "y": -35,
+          "rotation": 180,
+          "side": "left",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e45",
+          "pinNumber": "11",
+          "pinName": "PA1",
+          "x": -145,
+          "y": -45,
+          "rotation": 180,
+          "side": "left",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e49",
+          "pinNumber": "12",
+          "pinName": "PA2",
+          "x": -145,
+          "y": -55,
+          "rotation": 180,
+          "side": "left",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e53",
+          "pinNumber": "13",
+          "pinName": "PA3",
+          "x": -55,
+          "y": -145,
+          "rotation": 270,
+          "side": "bottom",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e57",
+          "pinNumber": "14",
+          "pinName": "PA4",
+          "x": -45,
+          "y": -145,
+          "rotation": 270,
+          "side": "bottom",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e61",
+          "pinNumber": "15",
+          "pinName": "PA5",
+          "x": -35,
+          "y": -145,
+          "rotation": 270,
+          "side": "bottom",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e65",
+          "pinNumber": "16",
+          "pinName": "PA6",
+          "x": -25,
+          "y": -145,
+          "rotation": 270,
+          "side": "bottom",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e69",
+          "pinNumber": "17",
+          "pinName": "PA7",
+          "x": -15,
+          "y": -145,
+          "rotation": 270,
+          "side": "bottom",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e73",
+          "pinNumber": "18",
+          "pinName": "PB0",
+          "x": -5,
+          "y": -145,
+          "rotation": 270,
+          "side": "bottom",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e77",
+          "pinNumber": "19",
+          "pinName": "PB1",
+          "x": 5,
+          "y": -145,
+          "rotation": 270,
+          "side": "bottom",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e81",
+          "pinNumber": "20",
+          "pinName": "PB2",
+          "x": 15,
+          "y": -145,
+          "rotation": 270,
+          "side": "bottom",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e85",
+          "pinNumber": "21",
+          "pinName": "PB10",
+          "x": 25,
+          "y": -145,
+          "rotation": 270,
+          "side": "bottom",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e89",
+          "pinNumber": "22",
+          "pinName": "PB11",
+          "x": 35,
+          "y": -145,
+          "rotation": 270,
+          "side": "bottom",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e93",
+          "pinNumber": "23",
+          "pinName": "VSS_1",
+          "x": 45,
+          "y": -145,
+          "rotation": 270,
+          "side": "bottom",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e97",
+          "pinNumber": "24",
+          "pinName": "VDD_1",
+          "x": 55,
+          "y": -145,
+          "rotation": 270,
+          "side": "bottom",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e101",
+          "pinNumber": "25",
+          "pinName": "PB12",
+          "x": 145,
+          "y": -55,
+          "rotation": 0,
+          "side": "right",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e105",
+          "pinNumber": "26",
+          "pinName": "PB13",
+          "x": 145,
+          "y": -45,
+          "rotation": 0,
+          "side": "right",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e109",
+          "pinNumber": "27",
+          "pinName": "PB14",
+          "x": 145,
+          "y": -35,
+          "rotation": 0,
+          "side": "right",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e113",
+          "pinNumber": "28",
+          "pinName": "PB15",
+          "x": 145,
+          "y": -25,
+          "rotation": 0,
+          "side": "right",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e117",
+          "pinNumber": "29",
+          "pinName": "PA8",
+          "x": 145,
+          "y": -15,
+          "rotation": 0,
+          "side": "right",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e121",
+          "pinNumber": "30",
+          "pinName": "PA9",
+          "x": 145,
+          "y": -5,
+          "rotation": 0,
+          "side": "right",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e125",
+          "pinNumber": "31",
+          "pinName": "PA10",
+          "x": 145,
+          "y": 5,
+          "rotation": 0,
+          "side": "right",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e129",
+          "pinNumber": "32",
+          "pinName": "PA11",
+          "x": 145,
+          "y": 15,
+          "rotation": 0,
+          "side": "right",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e133",
+          "pinNumber": "33",
+          "pinName": "PA12",
+          "x": 145,
+          "y": 25,
+          "rotation": 0,
+          "side": "right",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e137",
+          "pinNumber": "34",
+          "pinName": "PA13",
+          "x": 145,
+          "y": 35,
+          "rotation": 0,
+          "side": "right",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e141",
+          "pinNumber": "35",
+          "pinName": "VSS_2",
+          "x": 145,
+          "y": 45,
+          "rotation": 0,
+          "side": "right",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e145",
+          "pinNumber": "36",
+          "pinName": "VDD_2",
+          "x": 145,
+          "y": 55,
+          "rotation": 0,
+          "side": "right",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e149",
+          "pinNumber": "37",
+          "pinName": "PA14",
+          "x": 55,
+          "y": 145,
+          "rotation": 90,
+          "side": "top",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e153",
+          "pinNumber": "38",
+          "pinName": "PA15",
+          "x": 45,
+          "y": 145,
+          "rotation": 90,
+          "side": "top",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e157",
+          "pinNumber": "39",
+          "pinName": "PB3",
+          "x": 35,
+          "y": 145,
+          "rotation": 90,
+          "side": "top",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e161",
+          "pinNumber": "40",
+          "pinName": "PB4",
+          "x": 25,
+          "y": 145,
+          "rotation": 90,
+          "side": "top",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e165",
+          "pinNumber": "41",
+          "pinName": "PB5",
+          "x": 15,
+          "y": 145,
+          "rotation": 90,
+          "side": "top",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e169",
+          "pinNumber": "42",
+          "pinName": "PB6",
+          "x": 5,
+          "y": 145,
+          "rotation": 90,
+          "side": "top",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e173",
+          "pinNumber": "43",
+          "pinName": "PB7",
+          "x": -5,
+          "y": 145,
+          "rotation": 90,
+          "side": "top",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e177",
+          "pinNumber": "44",
+          "pinName": "BOOT0",
+          "x": -15,
+          "y": 145,
+          "rotation": 90,
+          "side": "top",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e181",
+          "pinNumber": "45",
+          "pinName": "PB8",
+          "x": -25,
+          "y": 145,
+          "rotation": 90,
+          "side": "top",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e185",
+          "pinNumber": "46",
+          "pinName": "PB9",
+          "x": -35,
+          "y": 145,
+          "rotation": 90,
+          "side": "top",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e189",
+          "pinNumber": "47",
+          "pinName": "VSS_3",
+          "x": -45,
+          "y": 145,
+          "rotation": 90,
+          "side": "top",
+          "length": 10,
+          "direction": "Undefined"
+        },
+        {
+          "pinId": "e193",
+          "pinNumber": "48",
+          "pinName": "VDD_3",
+          "x": -55,
+          "y": 145,
+          "rotation": 90,
+          "side": "top",
+          "length": 10,
+          "direction": "Undefined"
+        }
+      ],
+      "textAnchors": []
+    },
+    "liveGeometryCanonicalSha256": "08914207fe7f006e2f07dc37887383fde97ae0ee3955243c73433763df147636"
+  },
+  "pinConsistency": {
+    "count": 48,
+    "numbersExactly1Through48": true,
+    "systemSourceVersusDerivedNumberNameElectricalTypeAndFunctionLabelsEqual": true,
+    "pinRecordsAndPinAttributesUnchangedDuringEdit": true,
+    "pins": [
+      {
+        "number": "1",
+        "name": "VBAT",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "2",
+        "name": "PC13_TAMPER_RTC",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "3",
+        "name": "PC14_OSC32_IN",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "4",
+        "name": "PC15_OSC32_OUT",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "5",
+        "name": "PD0_OSC_IN",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "6",
+        "name": "PD1_OSC_OUT",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "7",
+        "name": "NRST",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "8",
+        "name": "VSSA",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "9",
+        "name": "VDDA",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "10",
+        "name": "PA0_WAKEUP",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "11",
+        "name": "PA1",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "12",
+        "name": "PA2",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "13",
+        "name": "PA3",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "14",
+        "name": "PA4",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "15",
+        "name": "PA5",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "16",
+        "name": "PA6",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "17",
+        "name": "PA7",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "18",
+        "name": "PB0",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "19",
+        "name": "PB1",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "20",
+        "name": "PB2",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "21",
+        "name": "PB10",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "22",
+        "name": "PB11",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "23",
+        "name": "VSS_1",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "24",
+        "name": "VDD_1",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "25",
+        "name": "PB12",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "26",
+        "name": "PB13",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "27",
+        "name": "PB14",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "28",
+        "name": "PB15",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "29",
+        "name": "PA8",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "30",
+        "name": "PA9",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "31",
+        "name": "PA10",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "32",
+        "name": "PA11",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "33",
+        "name": "PA12",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "34",
+        "name": "PA13",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "35",
+        "name": "VSS_2",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "36",
+        "name": "VDD_2",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "37",
+        "name": "PA14",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "38",
+        "name": "PA15",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "39",
+        "name": "PB3",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "40",
+        "name": "PB4",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "41",
+        "name": "PB5",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "42",
+        "name": "PB6",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "43",
+        "name": "PB7",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "44",
+        "name": "BOOT0",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "45",
+        "name": "PB8",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "46",
+        "name": "PB9",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "47",
+        "name": "VSS_3",
+        "electricalType": "Undefined"
+      },
+      {
+        "number": "48",
+        "name": "VDD_3",
+        "electricalType": "Undefined"
+      }
+    ],
+    "criticalDebugPins": {
+      "34": {
+        "targetPinName": "PA13",
+        "automaticReviewStatus": "pending_review",
+        "automaticReviewEvidenceSha256": "5804cf0f5ffe7c0bad0a58f655b8bb1ea859f650f718f19b3dc11b2553822aa9",
+        "humanDecision": "approved_for_execution",
+        "originalAutomaticDisposition": "pending_review"
+      },
+      "37": {
+        "targetPinName": "PA14",
+        "automaticReviewStatus": "pending_review",
+        "automaticReviewEvidenceSha256": "6e49b0dc2d273f1fcd30c2879698b18ce4d8e4dd54a2e1151a6347e44553d47f",
+        "humanDecision": "approved_for_execution",
+        "originalAutomaticDisposition": "pending_review"
+      }
+    },
+    "humanApprovalFilePath": "eval/models/review/human_approval.json",
+    "humanApprovalFileSha256": "1a64aa8a0bd3d224010bd787b2c49510c82b5376156d467d531ba2f0d6179fe8",
+    "automaticTargetPinFilePath": "data/datasheets/gd32f103c8t6_pins.json",
+    "automaticTargetPinFileSha256": "73ee40bae02073004dba272f3cb04d456115886d28f35227f3a80761f0111338"
+  },
+  "derivedSymbolSource": {
+    "path": "reports/eco/derived-symbol/GD32F103C8T6_DERIVED_W150.esym-source",
+    "sha256": "79bcab5e2be9a27365d9d40ca78fcb6cffd5394d10c6b084bff451ed96588478",
+    "bytes": 65042,
+    "systemSourceSha256": "47feec45f1ae429a69433facba9dfdc8bee462daecd971b8af670a653097f220",
+    "projectLibraryUuid": "0047f4b4413763fd63a0b9355bd01c41b03620b8946be1315ceb0a42c6f597d3",
+    "systemLibraryModified": false
+  },
+  "projectSnapshot": {
+    "beforeManifestPath": "reports/eco/mcu-symbol-project-snapshot-before.json",
+    "beforeTreeSha256": "58a92514c1107e1c81e2db09d6d5770f5a8f817ec47254e35c67020873115f07",
+    "afterManifestPath": "reports/eco/mcu-symbol-project-snapshot-after.json",
+    "afterTreeSha256": "58a92514c1107e1c81e2db09d6d5770f5a8f817ec47254e35c67020873115f07",
+    "engineeringFilesOnDiskUnchanged": true,
+    "definition": "SHA256 of sorted relative path, file size, and per-file SHA256 entries for files under isolated project root; the derived library source is separately content-hashed above."
+  },
+  "replacementAttemptWithDerivedSymbol": "NOT_YET_ATTEMPTED"
+}
