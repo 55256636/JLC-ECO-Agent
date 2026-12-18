@@ -1,0 +1,26 @@
+{
+  "status": "INJECTED_FAILURE_AFTER_REAL_REPOUR_CLONE_MUTATION",
+  "steps": [
+    {
+      "operation": "sch_SourcePrimitiveComponent.remove",
+      "target": "acb345f034f6e208",
+      "result": {
+        "ok": true,
+        "value": {
+          "primitiveId": "acb345f034f6e208",
+          "removedWires": 0
+        }
+      }
+    },
+    {
+      "operation": "sch_Document.save",
+      "result": true
+    }
+  ],
+  "afterMutationU1Present": false,
+  "error": {
+    "message": "INJECTED_FAILURE_AFTER_REPOUR_U1_DELETE",
+    "code": "INJECTED_FAILURE",
+    "name": "Error"
+  }
+}
