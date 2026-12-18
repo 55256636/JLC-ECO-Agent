@@ -1,0 +1,99 @@
+{
+  "preRepour": {
+    "definition": "SHA256 of UTF-8 compact sorted-key JSON slash-relative file manifest",
+    "treeSha256": "bb93efb4106b9ed1371d22ca0433667a70df099c62297eb38861b0c40b26dc26",
+    "fileCount": 5,
+    "files": [
+      {
+        "path": "STM32f103c8t6最小系统板.eprj3",
+        "sizeBytes": 1929,
+        "sha256": "6ee02aaca13615a8771519eb02ccbf22ec027b9d8715a4fdcf9fe0f32762fd0e"
+      },
+      {
+        "path": "eprj3-intro.md",
+        "sizeBytes": 5831,
+        "sha256": "562c143f175d6d8f86f9566f28444a5154caa9d4c01ee4d57eea092910486c5f"
+      },
+      {
+        "path": "pcb/PCB1.epcb2",
+        "sizeBytes": 1996675,
+        "sha256": "0e0081618a8accdfdb3bd8d0e0552f2d3b4fcbfd70ccb0303b4a30fe7dd421ae"
+      },
+      {
+        "path": "sch/Schematic1/P1.esch2",
+        "sizeBytes": 1165339,
+        "sha256": "8d85385bdec37d6d010aea43252c8a3ed9dbc1ed1870b6f9a7cccbedf796d34c"
+      },
+      {
+        "path": "sch/Schematic1/Schematic1.ecfg",
+        "sizeBytes": 440,
+        "sha256": "d9243ea7cbd372550809ccadfbc2f840fa3868aa41c27ae01114bd3c87b461cf"
+      }
+    ]
+  },
+  "postRepour": {
+    "definition": "SHA256 of UTF-8 compact sorted-key JSON slash-relative file manifest",
+    "treeSha256": "0882f607d40e3e0fa1de60973ffa9ed5f5d02c51fcc8c8f8113b42f3304a2241",
+    "fileCount": 5,
+    "files": [
+      {
+        "path": "STM32f103c8t6最小系统板.eprj3",
+        "sizeBytes": 1929,
+        "sha256": "52ec6eac8e78510fc88793daf22e8f654c80ee6248612181c2986701efd79c18"
+      },
+      {
+        "path": "eprj3-intro.md",
+        "sizeBytes": 5831,
+        "sha256": "562c143f175d6d8f86f9566f28444a5154caa9d4c01ee4d57eea092910486c5f"
+      },
+      {
+        "path": "pcb/PCB1.epcb2",
+        "sizeBytes": 1980006,
+        "sha256": "142293cc4ead2d2fb625c6146f5637e7f518f79a1e1ce263aa7fe63ac8724ea5"
+      },
+      {
+        "path": "sch/Schematic1/P1.esch2",
+        "sizeBytes": 1165339,
+        "sha256": "8d85385bdec37d6d010aea43252c8a3ed9dbc1ed1870b6f9a7cccbedf796d34c"
+      },
+      {
+        "path": "sch/Schematic1/Schematic1.ecfg",
+        "sizeBytes": 440,
+        "sha256": "d9243ea7cbd372550809ccadfbc2f840fa3868aa41c27ae01114bd3c87b461cf"
+      }
+    ]
+  },
+  "projectAfterClose": {
+    "definition": "SHA256 of UTF-8 compact sorted-key JSON slash-relative file manifest",
+    "treeSha256": "0882f607d40e3e0fa1de60973ffa9ed5f5d02c51fcc8c8f8113b42f3304a2241",
+    "fileCount": 5,
+    "files": [
+      {
+        "path": "STM32f103c8t6最小系统板.eprj3",
+        "sizeBytes": 1929,
+        "sha256": "52ec6eac8e78510fc88793daf22e8f654c80ee6248612181c2986701efd79c18"
+      },
+      {
+        "path": "eprj3-intro.md",
+        "sizeBytes": 5831,
+        "sha256": "562c143f175d6d8f86f9566f28444a5154caa9d4c01ee4d57eea092910486c5f"
+      },
+      {
+        "path": "pcb/PCB1.epcb2",
+        "sizeBytes": 1980006,
+        "sha256": "142293cc4ead2d2fb625c6146f5637e7f518f79a1e1ce263aa7fe63ac8724ea5"
+      },
+      {
+        "path": "sch/Schematic1/P1.esch2",
+        "sizeBytes": 1165339,
+        "sha256": "8d85385bdec37d6d010aea43252c8a3ed9dbc1ed1870b6f9a7cccbedf796d34c"
+      },
+      {
+        "path": "sch/Schematic1/Schematic1.ecfg",
+        "sizeBytes": 440,
+        "sha256": "d9243ea7cbd372550809ccadfbc2f840fa3868aa41c27ae01114bd3c87b461cf"
+      }
+    ]
+  },
+  "sameProjectAndSnapshot": true
+}
