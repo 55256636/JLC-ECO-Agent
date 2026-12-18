@@ -1,0 +1,1032 @@
+{
+  "schemaVersion": "eco-drc-closure-repour.v1",
+  "status": "REAL_TOP_LAYER_REPOUR_RESOLVED_DRC",
+  "toolBoundary": "Real lceda-pro session on isolated post-ECO clone. No rule mutation, no report editing, no DRC suppression. Called PCB_PrimitivePour.rebuildCopperRegionsByLayer(1) after selecting exactly GND/POUR1.",
+  "diagnosisRef": "diagnosis/drc-object-diagnosis.json",
+  "beforeRepair": {
+    "projectTreeSha256": "bb93efb4106b9ed1371d22ca0433667a70df099c62297eb38861b0c40b26dc26",
+    "drc": {
+      "state": "failed",
+      "violations": 4
+    },
+    "ercErrors": 0,
+    "ercWarnings": 2
+  },
+  "repair": {
+    "command": "eda.pcb_PrimitivePour.rebuildCopperRegionsByLayer(1)",
+    "target": [
+      {
+        "id": "e6181",
+        "net": "GND",
+        "layer": 1,
+        "name": "POUR1",
+        "fillMethod": "solid",
+        "priority": 0,
+        "locked": false
+      }
+    ],
+    "rebuildResultCount": 1,
+    "rebuiltCopperRegions": [
+      {
+        "pourId": "e6181",
+        "layer": 1,
+        "fillCount": 46
+      }
+    ],
+    "ruleThresholdChanged": false,
+    "networkOrBoundaryEdited": false,
+    "beforeDrc": {
+      "state": "failed",
+      "totalCount": 4,
+      "failedItems": 0,
+      "violations": [
+        {
+          "ruleName": "Copper_copperRegion",
+          "errorType": "Safe Spacing",
+          "layerIds": [
+            1
+          ],
+          "position": {
+            "x": 1307.8060444575328,
+            "y": 496.7256340290181
+          },
+          "obj1": "e18414",
+          "obj1Type": "Copper Region(Filled)",
+          "obj2": "21d8bb4b7c94cccc",
+          "obj2Type": "TearDrop",
+          "explanation": "Copper_copperRegion",
+          "minDistance": 0.9768205873309456,
+          "clearance": 1,
+          "globalIndex": "err0"
+        },
+        {
+          "ruleName": "Copper_copperRegion",
+          "errorType": "Safe Spacing",
+          "layerIds": [
+            1
+          ],
+          "position": {
+            "x": 1142.6041082153356,
+            "y": 672.9259028380983
+          },
+          "obj1": "e18417",
+          "obj1Type": "Copper Region(Filled)",
+          "obj2": "5d7b78e8578a95f8",
+          "obj2Type": "TearDrop",
+          "explanation": "Copper_copperRegion",
+          "minDistance": 0.9873622876452989,
+          "clearance": 1,
+          "globalIndex": "err1"
+        },
+        {
+          "ruleName": "Copper_copperRegion",
+          "errorType": "Safe Spacing",
+          "layerIds": [
+            1
+          ],
+          "position": {
+            "x": 867.0740971619011,
+            "y": 397.3958917846635
+          },
+          "obj1": "e18391",
+          "obj1Type": "Copper Region(Filled)",
+          "obj2": "74ac48a7633a42ea",
+          "obj2Type": "TearDrop",
+          "explanation": "Copper_copperRegion",
+          "minDistance": 0.9873622876452938,
+          "clearance": 1,
+          "globalIndex": "err2"
+        },
+        {
+          "ruleName": "Copper_copperRegion",
+          "errorType": "Safe Spacing",
+          "layerIds": [
+            1
+          ],
+          "position": {
+            "x": 1076.2997365110236,
+            "y": 265.9779688639394
+          },
+          "obj1": "e18391",
+          "obj1Type": "Copper Region(Filled)",
+          "obj2": "99f60431fe08ceee",
+          "obj2Type": "TearDrop",
+          "explanation": "Copper_copperRegion",
+          "minDistance": 0.9873656418875453,
+          "clearance": 1,
+          "globalIndex": "err3"
+        }
+      ],
+      "checkedAt": 1797567694654,
+      "groups": [
+        {
+          "name": "Clearance Error",
+          "count": 1
+        },
+        {
+          "name": "Clearance Error in the same footprint",
+          "count": 0
+        },
+        {
+          "name": "Physical Error",
+          "count": 0
+        },
+        {
+          "name": "Differential Pair Error",
+          "count": 0
+        },
+        {
+          "name": "Connection Error",
+          "count": 0
+        },
+        {
+          "name": "Netlist Error",
+          "count": 0
+        },
+        {
+          "name": "Panel Interference",
+          "count": 0
+        },
+        {
+          "name": "Creepage Error",
+          "count": 0
+        }
+      ]
+    },
+    "afterRebuildDrc": {
+      "state": "passed",
+      "totalCount": 0,
+      "failedItems": 0,
+      "violations": [],
+      "checkedAt": 1797567698019,
+      "groups": [
+        {
+          "name": "Clearance Error",
+          "count": 0
+        },
+        {
+          "name": "Clearance Error in the same footprint",
+          "count": 0
+        },
+        {
+          "name": "Physical Error",
+          "count": 0
+        },
+        {
+          "name": "Differential Pair Error",
+          "count": 0
+        },
+        {
+          "name": "Connection Error",
+          "count": 0
+        },
+        {
+          "name": "Netlist Error",
+          "count": 0
+        },
+        {
+          "name": "Panel Interference",
+          "count": 0
+        },
+        {
+          "name": "Creepage Error",
+          "count": 0
+        }
+      ]
+    },
+    "finalDrc": {
+      "state": "passed",
+      "totalCount": 0,
+      "failedItems": 0,
+      "violations": [],
+      "checkedAt": 1797567699225,
+      "groups": [
+        {
+          "name": "Clearance Error",
+          "count": 0
+        },
+        {
+          "name": "Clearance Error in the same footprint",
+          "count": 0
+        },
+        {
+          "name": "Physical Error",
+          "count": 0
+        },
+        {
+          "name": "Differential Pair Error",
+          "count": 0
+        },
+        {
+          "name": "Connection Error",
+          "count": 0
+        },
+        {
+          "name": "Netlist Error",
+          "count": 0
+        },
+        {
+          "name": "Panel Interference",
+          "count": 0
+        },
+        {
+          "name": "Creepage Error",
+          "count": 0
+        }
+      ]
+    },
+    "fillCountBefore": 45,
+    "fillCountAfter": 46
+  },
+  "afterRepair": {
+    "projectTreeSha256": "0882f607d40e3e0fa1de60973ffa9ed5f5d02c51fcc8c8f8113b42f3304a2241",
+    "u1": "GD32F103C8T6",
+    "ercErrors": 0,
+    "ercWarnings": 2,
+    "ercReport": [
+      {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "primitives": [
+          {
+            "primitiveId": "e10125",
+            "sheet": "86394673acc14395b2ab2a27e0179924",
+            "name": "U3($1I10125)"
+          },
+          {
+            "primitiveId": "e11290",
+            "sheet": "86394673acc14395b2ab2a27e0179924",
+            "name": "LED1($1I11290)"
+          },
+          {
+            "primitiveId": "e11321",
+            "sheet": "86394673acc14395b2ab2a27e0179924",
+            "name": "LED2($1I11321)"
+          },
+          {
+            "primitiveId": "e11383",
+            "sheet": "86394673acc14395b2ab2a27e0179924",
+            "name": "U4($1I11383)"
+          },
+          {
+            "primitiveId": "acb345f034f6e208",
+            "sheet": "86394673acc14395b2ab2a27e0179924",
+            "name": "U1($1I18438)"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "CHECKFLOATPIN",
+        "primitives": [
+          {
+            "primitiveId": "e17303-e27",
+            "sheet": "86394673acc14395b2ab2a27e0179924",
+            "designator": "TP1",
+            "name": "1"
+          },
+          {
+            "primitiveId": "e17320-e27",
+            "sheet": "86394673acc14395b2ab2a27e0179924",
+            "designator": "TP2",
+            "name": "1"
+          },
+          {
+            "primitiveId": "e17337-e27",
+            "sheet": "86394673acc14395b2ab2a27e0179924",
+            "designator": "TP3",
+            "name": "1"
+          },
+          {
+            "primitiveId": "e17354-e27",
+            "sheet": "86394673acc14395b2ab2a27e0179924",
+            "designator": "TP4",
+            "name": "1"
+          }
+        ]
+      }
+    ],
+    "pcbDrc": {
+      "state": "passed",
+      "totalCount": 0,
+      "failedItems": 0,
+      "violations": [],
+      "checkedAt": 1797567818124,
+      "groups": [
+        {
+          "name": "Clearance Error",
+          "count": 0
+        },
+        {
+          "name": "Clearance Error in the same footprint",
+          "count": 0
+        },
+        {
+          "name": "Physical Error",
+          "count": 0
+        },
+        {
+          "name": "Differential Pair Error",
+          "count": 0
+        },
+        {
+          "name": "Connection Error",
+          "count": 0
+        },
+        {
+          "name": "Netlist Error",
+          "count": 0
+        },
+        {
+          "name": "Panel Interference",
+          "count": 0
+        },
+        {
+          "name": "Creepage Error",
+          "count": 0
+        }
+      ]
+    },
+    "captureLog": "repour/post-repour-live-exports.log"
+  },
+  "bom": {
+    "before": {
+      "C1": {
+        "Comment": "100nF",
+        "Footprint": "C0603",
+        "Value": "100nF",
+        "Manufacturer Part": "",
+        "Manufacturer": "",
+        "Supplier Part": "",
+        "Supplier": ""
+      },
+      "C2": {
+        "Comment": "100nF",
+        "Footprint": "C0603",
+        "Value": "100nF",
+        "Manufacturer Part": "",
+        "Manufacturer": "",
+        "Supplier Part": "",
+        "Supplier": ""
+      },
+      "C3": {
+        "Comment": "100nF",
+        "Footprint": "C0603",
+        "Value": "100nF",
+        "Manufacturer Part": "",
+        "Manufacturer": "",
+        "Supplier Part": "",
+        "Supplier": ""
+      },
+      "C4": {
+        "Comment": "100nF",
+        "Footprint": "C0603",
+        "Value": "100nF",
+        "Manufacturer Part": "",
+        "Manufacturer": "",
+        "Supplier Part": "",
+        "Supplier": ""
+      },
+      "C13": {
+        "Comment": "100nF",
+        "Footprint": "C0603",
+        "Value": "100nF",
+        "Manufacturer Part": "",
+        "Manufacturer": "",
+        "Supplier Part": "",
+        "Supplier": ""
+      },
+      "C5": {
+        "Comment": "30pF",
+        "Footprint": "C0603",
+        "Value": "30pF",
+        "Manufacturer Part": "CC0603JRNPO9BN300",
+        "Manufacturer": "YAGEO(国巨)",
+        "Supplier Part": "C113797",
+        "Supplier": "LCSC"
+      },
+      "C6": {
+        "Comment": "30pF",
+        "Footprint": "C0603",
+        "Value": "30pF",
+        "Manufacturer Part": "CC0603JRNPO9BN300",
+        "Manufacturer": "YAGEO(国巨)",
+        "Supplier Part": "C113797",
+        "Supplier": "LCSC"
+      },
+      "C7": {
+        "Comment": "10pF",
+        "Footprint": "C0603",
+        "Value": "10pF",
+        "Manufacturer Part": "CC0603JRNPO9BN100",
+        "Manufacturer": "YAGEO(国巨)",
+        "Supplier Part": "C106245",
+        "Supplier": "LCSC"
+      },
+      "C8": {
+        "Comment": "10pF",
+        "Footprint": "C0603",
+        "Value": "10pF",
+        "Manufacturer Part": "CC0603JRNPO9BN100",
+        "Manufacturer": "YAGEO(国巨)",
+        "Supplier Part": "C106245",
+        "Supplier": "LCSC"
+      },
+      "C9": {
+        "Comment": "10uF",
+        "Footprint": "C0603",
+        "Value": "10uF",
+        "Manufacturer Part": "CL10A106KP8NNNC",
+        "Manufacturer": "SAMSUNG(三星)",
+        "Supplier Part": "C19702",
+        "Supplier": "LCSC"
+      },
+      "C10": {
+        "Comment": "10uF",
+        "Footprint": "C0603",
+        "Value": "10uF",
+        "Manufacturer Part": "CL10A106KP8NNNC",
+        "Manufacturer": "SAMSUNG(三星)",
+        "Supplier Part": "C19702",
+        "Supplier": "LCSC"
+      },
+      "C15": {
+        "Comment": "10uF",
+        "Footprint": "C0603",
+        "Value": "10uF",
+        "Manufacturer Part": "CL10A106KP8NNNC",
+        "Manufacturer": "SAMSUNG(三星)",
+        "Supplier Part": "C19702",
+        "Supplier": "LCSC"
+      },
+      "C11": {
+        "Comment": "100nF",
+        "Footprint": "C0603",
+        "Value": "100nF",
+        "Manufacturer Part": "0603B104K500NT",
+        "Manufacturer": "FH(风华)",
+        "Supplier Part": "C30926",
+        "Supplier": "LCSC"
+      },
+      "C12": {
+        "Comment": "100nF",
+        "Footprint": "C0603",
+        "Value": "100nF",
+        "Manufacturer Part": "0603B104K500NT",
+        "Manufacturer": "FH(风华)",
+        "Supplier Part": "C30926",
+        "Supplier": "LCSC"
+      },
+      "C14": {
+        "Comment": "100nF",
+        "Footprint": "C0603",
+        "Value": "100nF",
+        "Manufacturer Part": "0603B104K500NT",
+        "Manufacturer": "FH(风华)",
+        "Supplier Part": "C30926",
+        "Supplier": "LCSC"
+      },
+      "H3": {
+        "Comment": "PZ254-1-20-Z-8.5",
+        "Footprint": "HDR-TH_20P-P2.54-V-M",
+        "Value": "",
+        "Manufacturer Part": "PZ254-1-20-Z-8.5",
+        "Manufacturer": "HCTL(华灿天禄)",
+        "Supplier Part": "C2894943",
+        "Supplier": "LCSC"
+      },
+      "H4": {
+        "Comment": "PZ254-1-20-Z-8.5",
+        "Footprint": "HDR-TH_20P-P2.54-V-M",
+        "Value": "",
+        "Manufacturer Part": "PZ254-1-20-Z-8.5",
+        "Manufacturer": "HCTL(华灿天禄)",
+        "Supplier Part": "C2894943",
+        "Supplier": "LCSC"
+      },
+      "H5": {
+        "Comment": "PZ254V-11-04P",
+        "Footprint": "HDR-TH_4P-P2.54-V-M",
+        "Value": "",
+        "Manufacturer Part": "PZ254V-11-04P",
+        "Manufacturer": "XFCN(兴飞)",
+        "Supplier Part": "C2691448",
+        "Supplier": "LCSC"
+      },
+      "LED1": {
+        "Comment": "NCD0805R1",
+        "Footprint": "LED0805-RD_RED",
+        "Value": "",
+        "Manufacturer Part": "NCD0805R1",
+        "Manufacturer": "国星光电",
+        "Supplier Part": "C84256",
+        "Supplier": "LCSC"
+      },
+      "LED2": {
+        "Comment": "NCD0805R1",
+        "Footprint": "LED0805-RD_RED",
+        "Value": "",
+        "Manufacturer Part": "NCD0805R1",
+        "Manufacturer": "国星光电",
+        "Supplier Part": "C84256",
+        "Supplier": "LCSC"
+      },
+      "R1": {
+        "Comment": "10K",
+        "Footprint": "R0603",
+        "Value": "10K",
+        "Manufacturer Part": "",
+        "Manufacturer": "",
+        "Supplier Part": "",
+        "Supplier": ""
+      },
+      "R2": {
+        "Comment": "10K",
+        "Footprint": "R0603",
+        "Value": "10K",
+        "Manufacturer Part": "",
+        "Manufacturer": "",
+        "Supplier Part": "",
+        "Supplier": ""
+      },
+      "R3": {
+        "Comment": "10K",
+        "Footprint": "R0603",
+        "Value": "10K",
+        "Manufacturer Part": "",
+        "Manufacturer": "",
+        "Supplier Part": "",
+        "Supplier": ""
+      },
+      "R5": {
+        "Comment": "10K",
+        "Footprint": "R0603",
+        "Value": "10K",
+        "Manufacturer Part": "",
+        "Manufacturer": "",
+        "Supplier Part": "",
+        "Supplier": ""
+      },
+      "R6": {
+        "Comment": "10K",
+        "Footprint": "R0603",
+        "Value": "10K",
+        "Manufacturer Part": "",
+        "Manufacturer": "",
+        "Supplier Part": "",
+        "Supplier": ""
+      },
+      "SW2": {
+        "Comment": "K2-1808SN-A3SW-01",
+        "Footprint": "SW-SMD_4P-L4.2-W3.3-P2.15-LS5.1",
+        "Value": "",
+        "Manufacturer Part": "K2-1808SN-A3SW-01",
+        "Manufacturer": "韩国韩荣",
+        "Supplier Part": "C2690012",
+        "Supplier": "LCSC"
+      },
+      "SW3": {
+        "Comment": "K2-1808SN-A3SW-01",
+        "Footprint": "SW-SMD_4P-L4.2-W3.3-P2.15-LS5.1",
+        "Value": "",
+        "Manufacturer Part": "K2-1808SN-A3SW-01",
+        "Manufacturer": "韩国韩荣",
+        "Supplier Part": "C2690012",
+        "Supplier": "LCSC"
+      },
+      "TP1": {
+        "Comment": "M3螺丝",
+        "Footprint": "M3螺丝",
+        "Value": "",
+        "Manufacturer Part": "",
+        "Manufacturer": "",
+        "Supplier Part": "",
+        "Supplier": ""
+      },
+      "TP2": {
+        "Comment": "M3螺丝",
+        "Footprint": "M3螺丝",
+        "Value": "",
+        "Manufacturer Part": "",
+        "Manufacturer": "",
+        "Supplier Part": "",
+        "Supplier": ""
+      },
+      "TP3": {
+        "Comment": "M3螺丝",
+        "Footprint": "M3螺丝",
+        "Value": "",
+        "Manufacturer Part": "",
+        "Manufacturer": "",
+        "Supplier Part": "",
+        "Supplier": ""
+      },
+      "TP4": {
+        "Comment": "M3螺丝",
+        "Footprint": "M3螺丝",
+        "Value": "",
+        "Manufacturer Part": "",
+        "Manufacturer": "",
+        "Supplier Part": "",
+        "Supplier": ""
+      },
+      "U1": {
+        "Comment": "GD32F103C8T6",
+        "Footprint": "LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL",
+        "Value": "",
+        "Manufacturer Part": "GD32F103C8T6",
+        "Manufacturer": "GigaDevice(兆易创新)",
+        "Supplier Part": "C77994",
+        "Supplier": "LCSC"
+      },
+      "U3": {
+        "Comment": "AMS1117-3.3",
+        "Footprint": "SOT-223-4_L6.5-W3.5-P2.30-LS7.0-BR",
+        "Value": "",
+        "Manufacturer Part": "AMS1117-3.3",
+        "Manufacturer": "UMW(广东友台半导体)",
+        "Supplier Part": "C347222",
+        "Supplier": "LCSC"
+      },
+      "U4": {
+        "Comment": "CH340N",
+        "Footprint": "SOP-8_L4.9-W3.9-P1.27-LS6.0-BL",
+        "Value": "",
+        "Manufacturer Part": "CH340N",
+        "Manufacturer": "WCH(南京沁恒)",
+        "Supplier Part": "C2977777",
+        "Supplier": "LCSC"
+      },
+      "USB1": {
+        "Comment": "KH-TYPE-C-16P",
+        "Footprint": "USB-C-SMD_KH-TYPE-C-16P",
+        "Value": "",
+        "Manufacturer Part": "KH-TYPE-C-16P",
+        "Manufacturer": "kinghelm(金航标)",
+        "Supplier Part": "C709357",
+        "Supplier": "LCSC"
+      },
+      "X2": {
+        "Comment": "8MHz",
+        "Footprint": "HC-49S_L11.0-W4.7-P4.88",
+        "Value": "8MHz",
+        "Manufacturer Part": "S1C80000ZWGAC",
+        "Manufacturer": "JYJE(晶友嘉)",
+        "Supplier Part": "C2929685",
+        "Supplier": "LCSC"
+      },
+      "X3": {
+        "Comment": "32.768kHz",
+        "Footprint": "OSC-SMD_L3.2-W1.5",
+        "Value": "32.768kHz",
+        "Manufacturer Part": "X321532768KGD2SI",
+        "Manufacturer": "YXC(扬兴晶振)",
+        "Supplier Part": "C620155",
+        "Supplier": "LCSC"
+      }
+    },
+    "after": {
+      "C1": {
+        "Comment": "100nF",
+        "Footprint": "C0603",
+        "Value": "100nF",
+        "Manufacturer Part": "",
+        "Manufacturer": "",
+        "Supplier Part": "",
+        "Supplier": ""
+      },
+      "C2": {
+        "Comment": "100nF",
+        "Footprint": "C0603",
+        "Value": "100nF",
+        "Manufacturer Part": "",
+        "Manufacturer": "",
+        "Supplier Part": "",
+        "Supplier": ""
+      },
+      "C3": {
+        "Comment": "100nF",
+        "Footprint": "C0603",
+        "Value": "100nF",
+        "Manufacturer Part": "",
+        "Manufacturer": "",
+        "Supplier Part": "",
+        "Supplier": ""
+      },
+      "C4": {
+        "Comment": "100nF",
+        "Footprint": "C0603",
+        "Value": "100nF",
+        "Manufacturer Part": "",
+        "Manufacturer": "",
+        "Supplier Part": "",
+        "Supplier": ""
+      },
+      "C13": {
+        "Comment": "100nF",
+        "Footprint": "C0603",
+        "Value": "100nF",
+        "Manufacturer Part": "",
+        "Manufacturer": "",
+        "Supplier Part": "",
+        "Supplier": ""
+      },
+      "C5": {
+        "Comment": "30pF",
+        "Footprint": "C0603",
+        "Value": "30pF",
+        "Manufacturer Part": "CC0603JRNPO9BN300",
+        "Manufacturer": "YAGEO(国巨)",
+        "Supplier Part": "C113797",
+        "Supplier": "LCSC"
+      },
+      "C6": {
+        "Comment": "30pF",
+        "Footprint": "C0603",
+        "Value": "30pF",
+        "Manufacturer Part": "CC0603JRNPO9BN300",
+        "Manufacturer": "YAGEO(国巨)",
+        "Supplier Part": "C113797",
+        "Supplier": "LCSC"
+      },
+      "C7": {
+        "Comment": "10pF",
+        "Footprint": "C0603",
+        "Value": "10pF",
+        "Manufacturer Part": "CC0603JRNPO9BN100",
+        "Manufacturer": "YAGEO(国巨)",
+        "Supplier Part": "C106245",
+        "Supplier": "LCSC"
+      },
+      "C8": {
+        "Comment": "10pF",
+        "Footprint": "C0603",
+        "Value": "10pF",
+        "Manufacturer Part": "CC0603JRNPO9BN100",
+        "Manufacturer": "YAGEO(国巨)",
+        "Supplier Part": "C106245",
+        "Supplier": "LCSC"
+      },
+      "C9": {
+        "Comment": "10uF",
+        "Footprint": "C0603",
+        "Value": "10uF",
+        "Manufacturer Part": "CL10A106KP8NNNC",
+        "Manufacturer": "SAMSUNG(三星)",
+        "Supplier Part": "C19702",
+        "Supplier": "LCSC"
+      },
+      "C10": {
+        "Comment": "10uF",
+        "Footprint": "C0603",
+        "Value": "10uF",
+        "Manufacturer Part": "CL10A106KP8NNNC",
+        "Manufacturer": "SAMSUNG(三星)",
+        "Supplier Part": "C19702",
+        "Supplier": "LCSC"
+      },
+      "C15": {
+        "Comment": "10uF",
+        "Footprint": "C0603",
+        "Value": "10uF",
+        "Manufacturer Part": "CL10A106KP8NNNC",
+        "Manufacturer": "SAMSUNG(三星)",
+        "Supplier Part": "C19702",
+        "Supplier": "LCSC"
+      },
+      "C11": {
+        "Comment": "100nF",
+        "Footprint": "C0603",
+        "Value": "100nF",
+        "Manufacturer Part": "0603B104K500NT",
+        "Manufacturer": "FH(风华)",
+        "Supplier Part": "C30926",
+        "Supplier": "LCSC"
+      },
+      "C12": {
+        "Comment": "100nF",
+        "Footprint": "C0603",
+        "Value": "100nF",
+        "Manufacturer Part": "0603B104K500NT",
+        "Manufacturer": "FH(风华)",
+        "Supplier Part": "C30926",
+        "Supplier": "LCSC"
+      },
+      "C14": {
+        "Comment": "100nF",
+        "Footprint": "C0603",
+        "Value": "100nF",
+        "Manufacturer Part": "0603B104K500NT",
+        "Manufacturer": "FH(风华)",
+        "Supplier Part": "C30926",
+        "Supplier": "LCSC"
+      },
+      "H3": {
+        "Comment": "PZ254-1-20-Z-8.5",
+        "Footprint": "HDR-TH_20P-P2.54-V-M",
+        "Value": "",
+        "Manufacturer Part": "PZ254-1-20-Z-8.5",
+        "Manufacturer": "HCTL(华灿天禄)",
+        "Supplier Part": "C2894943",
+        "Supplier": "LCSC"
+      },
+      "H4": {
+        "Comment": "PZ254-1-20-Z-8.5",
+        "Footprint": "HDR-TH_20P-P2.54-V-M",
+        "Value": "",
+        "Manufacturer Part": "PZ254-1-20-Z-8.5",
+        "Manufacturer": "HCTL(华灿天禄)",
+        "Supplier Part": "C2894943",
+        "Supplier": "LCSC"
+      },
+      "H5": {
+        "Comment": "PZ254V-11-04P",
+        "Footprint": "HDR-TH_4P-P2.54-V-M",
+        "Value": "",
+        "Manufacturer Part": "PZ254V-11-04P",
+        "Manufacturer": "XFCN(兴飞)",
+        "Supplier Part": "C2691448",
+        "Supplier": "LCSC"
+      },
+      "LED1": {
+        "Comment": "NCD0805R1",
+        "Footprint": "LED0805-RD_RED",
+        "Value": "",
+        "Manufacturer Part": "NCD0805R1",
+        "Manufacturer": "国星光电",
+        "Supplier Part": "C84256",
+        "Supplier": "LCSC"
+      },
+      "LED2": {
+        "Comment": "NCD0805R1",
+        "Footprint": "LED0805-RD_RED",
+        "Value": "",
+        "Manufacturer Part": "NCD0805R1",
+        "Manufacturer": "国星光电",
+        "Supplier Part": "C84256",
+        "Supplier": "LCSC"
+      },
+      "R1": {
+        "Comment": "10K",
+        "Footprint": "R0603",
+        "Value": "10K",
+        "Manufacturer Part": "",
+        "Manufacturer": "",
+        "Supplier Part": "",
+        "Supplier": ""
+      },
+      "R2": {
+        "Comment": "10K",
+        "Footprint": "R0603",
+        "Value": "10K",
+        "Manufacturer Part": "",
+        "Manufacturer": "",
+        "Supplier Part": "",
+        "Supplier": ""
+      },
+      "R3": {
+        "Comment": "10K",
+        "Footprint": "R0603",
+        "Value": "10K",
+        "Manufacturer Part": "",
+        "Manufacturer": "",
+        "Supplier Part": "",
+        "Supplier": ""
+      },
+      "R5": {
+        "Comment": "10K",
+        "Footprint": "R0603",
+        "Value": "10K",
+        "Manufacturer Part": "",
+        "Manufacturer": "",
+        "Supplier Part": "",
+        "Supplier": ""
+      },
+      "R6": {
+        "Comment": "10K",
+        "Footprint": "R0603",
+        "Value": "10K",
+        "Manufacturer Part": "",
+        "Manufacturer": "",
+        "Supplier Part": "",
+        "Supplier": ""
+      },
+      "SW2": {
+        "Comment": "K2-1808SN-A3SW-01",
+        "Footprint": "SW-SMD_4P-L4.2-W3.3-P2.15-LS5.1",
+        "Value": "",
+        "Manufacturer Part": "K2-1808SN-A3SW-01",
+        "Manufacturer": "韩国韩荣",
+        "Supplier Part": "C2690012",
+        "Supplier": "LCSC"
+      },
+      "SW3": {
+        "Comment": "K2-1808SN-A3SW-01",
+        "Footprint": "SW-SMD_4P-L4.2-W3.3-P2.15-LS5.1",
+        "Value": "",
+        "Manufacturer Part": "K2-1808SN-A3SW-01",
+        "Manufacturer": "韩国韩荣",
+        "Supplier Part": "C2690012",
+        "Supplier": "LCSC"
+      },
+      "TP1": {
+        "Comment": "M3螺丝",
+        "Footprint": "M3螺丝",
+        "Value": "",
+        "Manufacturer Part": "",
+        "Manufacturer": "",
+        "Supplier Part": "",
+        "Supplier": ""
+      },
+      "TP2": {
+        "Comment": "M3螺丝",
+        "Footprint": "M3螺丝",
+        "Value": "",
+        "Manufacturer Part": "",
+        "Manufacturer": "",
+        "Supplier Part": "",
+        "Supplier": ""
+      },
+      "TP3": {
+        "Comment": "M3螺丝",
+        "Footprint": "M3螺丝",
+        "Value": "",
+        "Manufacturer Part": "",
+        "Manufacturer": "",
+        "Supplier Part": "",
+        "Supplier": ""
+      },
+      "TP4": {
+        "Comment": "M3螺丝",
+        "Footprint": "M3螺丝",
+        "Value": "",
+        "Manufacturer Part": "",
+        "Manufacturer": "",
+        "Supplier Part": "",
+        "Supplier": ""
+      },
+      "U1": {
+        "Comment": "GD32F103C8T6",
+        "Footprint": "LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL",
+        "Value": "",
+        "Manufacturer Part": "GD32F103C8T6",
+        "Manufacturer": "GigaDevice(兆易创新)",
+        "Supplier Part": "C77994",
+        "Supplier": "LCSC"
+      },
+      "U3": {
+        "Comment": "AMS1117-3.3",
+        "Footprint": "SOT-223-4_L6.5-W3.5-P2.30-LS7.0-BR",
+        "Value": "",
+        "Manufacturer Part": "AMS1117-3.3",
+        "Manufacturer": "UMW(广东友台半导体)",
+        "Supplier Part": "C347222",
+        "Supplier": "LCSC"
+      },
+      "U4": {
+        "Comment": "CH340N",
+        "Footprint": "SOP-8_L4.9-W3.9-P1.27-LS6.0-BL",
+        "Value": "",
+        "Manufacturer Part": "CH340N",
+        "Manufacturer": "WCH(南京沁恒)",
+        "Supplier Part": "C2977777",
+        "Supplier": "LCSC"
+      },
+      "USB1": {
+        "Comment": "KH-TYPE-C-16P",
+        "Footprint": "USB-C-SMD_KH-TYPE-C-16P",
+        "Value": "",
+        "Manufacturer Part": "KH-TYPE-C-16P",
+        "Manufacturer": "kinghelm(金航标)",
+        "Supplier Part": "C709357",
+        "Supplier": "LCSC"
+      },
+      "X2": {
+        "Comment": "8MHz",
+        "Footprint": "HC-49S_L11.0-W4.7-P4.88",
+        "Value": "8MHz",
+        "Manufacturer Part": "S1C80000ZWGAC",
+        "Manufacturer": "JYJE(晶友嘉)",
+        "Supplier Part": "C2929685",
+        "Supplier": "LCSC"
+      },
+      "X3": {
+        "Comment": "32.768kHz",
+        "Footprint": "OSC-SMD_L3.2-W1.5",
+        "Value": "32.768kHz",
+        "Manufacturer Part": "X321532768KGD2SI",
+        "Manufacturer": "YXC(扬兴晶振)",
+        "Supplier Part": "C620155",
+        "Supplier": "LCSC"
+      }
+    },
+    "changedReferences": {}
+  },
+  "topology": {
+    "beforeHash": "3586d82effb944c233b10cc59e89820ce36a4c3cc797cfad2b8c08327b6c8703",
+    "afterHash": "3586d82effb944c233b10cc59e89820ce36a4c3cc797cfad2b8c08327b6c8703",
+    "changedReferences": []
+  },
+  "rootCauseConclusion": "The isolated live test confirms the causal mechanism: before repair, rebuilding exactly the existing GND POUR1 on Top Layer changed the stored fill from 45 to 46 fragments and reduced PCB DRC from 4 Copper_copperRegion Safe Spacing violations to 0 without changing rule thresholds, net maps, or pour boundary. The validated root cause is stale copper fill after the importChanges / U1 identity reconnect path.",
+  "rollbackRequired": "Repair remains isolated; failure-injection rollback still required before accepting the closure."
+}

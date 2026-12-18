@@ -1,0 +1,1 @@
+const p=await eda.dmt_Project.getCurrentProjectInfo();return {dataCount:p?.data?.length,uuid:p?.uuid};

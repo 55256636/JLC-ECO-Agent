@@ -1,0 +1,5 @@
+Designator	Change	Field	Before	After
+U1	updated	Comment	STM32F103C8T6	GD32F103C8T6
+U1	updated	Manufacturer	ST(意法半导体)	GigaDevice(兆易创新)
+U1	updated	Manufacturer Part	STM32F103C8T6	GD32F103C8T6
+U1	updated	Supplier Part	C8734	C77994

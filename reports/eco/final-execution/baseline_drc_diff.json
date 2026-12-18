@@ -480,5 +480,145 @@
       ]
     }
   },
-  "claims": "Real outputs only. PCB DRC has four measured Safe Spacing violations; no ERC/DRC pass is claimed."
+  "claims": "Original final ECO report remains a truthful record of four DRC errors before repour. The isolated closure clone was repoured by real EDA and reached DRC 0; no claim is made that the main post-ECO project files have been changed by this closure experiment.",
+  "drcClosureValidation": {
+    "status": "REAL_TOP_LAYER_REPOUR_RESOLVED_DRC",
+    "scope": "isolated post-ECO clone only; original after-replacement four-violation record retained above",
+    "command": "eda.pcb_PrimitivePour.rebuildCopperRegionsByLayer(1)",
+    "target": [
+      {
+        "id": "e6181",
+        "net": "GND",
+        "layer": 1,
+        "name": "POUR1",
+        "fillMethod": "solid",
+        "priority": 0,
+        "locked": false
+      }
+    ],
+    "ruleThresholdChanged": false,
+    "networkOrBoundaryEdited": false,
+    "before": {
+      "projectTreeSha256": "bb93efb4106b9ed1371d22ca0433667a70df099c62297eb38861b0c40b26dc26",
+      "drc": {
+        "state": "failed",
+        "violations": 4
+      },
+      "ercErrors": 0,
+      "ercWarnings": 2
+    },
+    "after": {
+      "projectTreeSha256": "0882f607d40e3e0fa1de60973ffa9ed5f5d02c51fcc8c8f8113b42f3304a2241",
+      "u1": "GD32F103C8T6",
+      "ercErrors": 0,
+      "ercWarnings": 2,
+      "ercReport": [
+        {
+          "type": "warn",
+          "rule": "ATTRMATCHCODE",
+          "primitives": [
+            {
+              "primitiveId": "e10125",
+              "sheet": "86394673acc14395b2ab2a27e0179924",
+              "name": "U3($1I10125)"
+            },
+            {
+              "primitiveId": "e11290",
+              "sheet": "86394673acc14395b2ab2a27e0179924",
+              "name": "LED1($1I11290)"
+            },
+            {
+              "primitiveId": "e11321",
+              "sheet": "86394673acc14395b2ab2a27e0179924",
+              "name": "LED2($1I11321)"
+            },
+            {
+              "primitiveId": "e11383",
+              "sheet": "86394673acc14395b2ab2a27e0179924",
+              "name": "U4($1I11383)"
+            },
+            {
+              "primitiveId": "acb345f034f6e208",
+              "sheet": "86394673acc14395b2ab2a27e0179924",
+              "name": "U1($1I18438)"
+            }
+          ]
+        },
+        {
+          "type": "warn",
+          "rule": "CHECKFLOATPIN",
+          "primitives": [
+            {
+              "primitiveId": "e17303-e27",
+              "sheet": "86394673acc14395b2ab2a27e0179924",
+              "designator": "TP1",
+              "name": "1"
+            },
+            {
+              "primitiveId": "e17320-e27",
+              "sheet": "86394673acc14395b2ab2a27e0179924",
+              "designator": "TP2",
+              "name": "1"
+            },
+            {
+              "primitiveId": "e17337-e27",
+              "sheet": "86394673acc14395b2ab2a27e0179924",
+              "designator": "TP3",
+              "name": "1"
+            },
+            {
+              "primitiveId": "e17354-e27",
+              "sheet": "86394673acc14395b2ab2a27e0179924",
+              "designator": "TP4",
+              "name": "1"
+            }
+          ]
+        }
+      ],
+      "pcbDrc": {
+        "state": "passed",
+        "totalCount": 0,
+        "failedItems": 0,
+        "violations": [],
+        "checkedAt": 1797567818124,
+        "groups": [
+          {
+            "name": "Clearance Error",
+            "count": 0
+          },
+          {
+            "name": "Clearance Error in the same footprint",
+            "count": 0
+          },
+          {
+            "name": "Physical Error",
+            "count": 0
+          },
+          {
+            "name": "Differential Pair Error",
+            "count": 0
+          },
+          {
+            "name": "Connection Error",
+            "count": 0
+          },
+          {
+            "name": "Netlist Error",
+            "count": 0
+          },
+          {
+            "name": "Panel Interference",
+            "count": 0
+          },
+          {
+            "name": "Creepage Error",
+            "count": 0
+          }
+        ]
+      },
+      "captureLog": "repour/post-repour-live-exports.log"
+    },
+    "rootCauseConclusion": "The isolated live test confirms the causal mechanism: before repair, rebuilding exactly the existing GND POUR1 on Top Layer changed the stored fill from 45 to 46 fragments and reduced PCB DRC from 4 Copper_copperRegion Safe Spacing violations to 0 without changing rule thresholds, net maps, or pour boundary. The validated root cause is stale copper fill after the importChanges / U1 identity reconnect path.",
+    "rawEvidence": "drc-closure/repour/repour-result.json"
+  }
 }

@@ -1,0 +1,13 @@
+{
+  "command": [
+    "C:\\Program Files\\lceda-pro\\lceda-pro.exe",
+    "session",
+    "close",
+    "--session",
+    "8b57cabb-2b42-42ff-b593-87a7cb8bb691",
+    "--destroy"
+  ],
+  "exitCode": 0,
+  "durationSeconds": 1.718,
+  "stdoutSha256": "a886e088b1a1b94e66ad45ba71869f953e4cbc0e1dcbfd2bd649b7d1be208279"
+}
