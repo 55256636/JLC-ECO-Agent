@@ -1,0 +1,218 @@
+{
+  "schemaVersion": "eco-drc-readonly-diagnosis.v1",
+  "repository": {
+    "head": "ddf41a259303b59570e20435c8638331d3f179f8",
+    "workingTreeCleanBeforeEvidenceFiles": true,
+    "statusObservedAtStart": "No status entries were returned at the initial read-only check."
+  },
+  "toolProbe": {
+    "doctor": {
+      "connected": true,
+      "bridgeVersion": "4.1.128.eafc08c8"
+    },
+    "userSession": {
+      "available": true,
+      "activeProjectPath": null
+    },
+    "projectRead": {
+      "method": "opened a temporary byte-for-byte copy of the committed post-ECO project with lceda-pro; live DRC/BOM/netlist captured read-only",
+      "projectId": "a823c2112c5aae95a160f5f80538a63dcd83ec7e7ed53a5ef2c9a965bcf25f18",
+      "captureLog": "live-readonly-capture.log",
+      "captureLogSha256": "ba56631bc177793179100264798caddb96260188dc2260812b3fdb924f25e622"
+    },
+    "rawProbeLog": "tool-probe.json"
+  },
+  "confirmation": {
+    "sourceDiffStatus": "REAL_EDA_REPLACEMENT_APPLIED_VALIDATION_HAS_DRC_ERRORS",
+    "livePcbDrcState": "failed",
+    "liveViolationCount": 4,
+    "matchesCommittedViolationList": true,
+    "beforeDrc": {
+      "state": "passed",
+      "totalCount": 0
+    },
+    "afterDrc": {
+      "state": "failed",
+      "totalCount": 4
+    }
+  },
+  "violations": [
+    {
+      "globalIndex": "err0",
+      "ruleName": "Copper_copperRegion",
+      "errorType": "Safe Spacing",
+      "copperRegion": {
+        "fillObjectId": "e18414",
+        "sourcePrimitiveId": "e6181",
+        "name": "POUR1",
+        "net": "GND",
+        "layerId": 1,
+        "layerName": "Top Layer",
+        "fillFragmentSha256": "345ef396354c1f577653bf8f7a6459eb9fdad3bf03910a0e7f8c4d433e95eb81"
+      },
+      "teardrop": {
+        "objectId": "21d8bb4b7c94cccc",
+        "net": "VBAT",
+        "layerId": 1,
+        "trackRef": "e759",
+        "trackNet": "VBAT",
+        "padRef": "e1c1fd6a8030d065e6",
+        "padRefOwner": "U1 (replacement component; source reference is its pin child ID)",
+        "matchingU1PinsOnNet": [
+          "1"
+        ]
+      },
+      "position": {
+        "x": 1307.8060444575328,
+        "y": 496.7256340290181
+      },
+      "minimumDistance": 0.9768205873309456,
+      "requiredClearanceAsReturnedByEda": 1,
+      "clearanceUnit": "not explicitly serialized in DRC violation; source board safe-clearance rule declares mil",
+      "rawObjectTypes": [
+        "Copper Region(Filled)",
+        "TearDrop"
+      ]
+    },
+    {
+      "globalIndex": "err1",
+      "ruleName": "Copper_copperRegion",
+      "errorType": "Safe Spacing",
+      "copperRegion": {
+        "fillObjectId": "e18417",
+        "sourcePrimitiveId": "e6181",
+        "name": "POUR1",
+        "net": "GND",
+        "layerId": 1,
+        "layerName": "Top Layer",
+        "fillFragmentSha256": "0b91900f3f4cc5216dc7f2e9a618b8e7146d61f95f266c0aca653766d5c77526"
+      },
+      "teardrop": {
+        "objectId": "5d7b78e8578a95f8",
+        "net": "PA2",
+        "layerId": 1,
+        "trackRef": "e1049",
+        "trackNet": "PA2",
+        "padRef": "e1c1fd6a8030d065e17",
+        "padRefOwner": "U1 (replacement component; source reference is its pin child ID)",
+        "matchingU1PinsOnNet": [
+          "12"
+        ]
+      },
+      "position": {
+        "x": 1142.6041082153356,
+        "y": 672.9259028380983
+      },
+      "minimumDistance": 0.9873622876452989,
+      "requiredClearanceAsReturnedByEda": 1,
+      "clearanceUnit": "not explicitly serialized in DRC violation; source board safe-clearance rule declares mil",
+      "rawObjectTypes": [
+        "Copper Region(Filled)",
+        "TearDrop"
+      ]
+    },
+    {
+      "globalIndex": "err2",
+      "ruleName": "Copper_copperRegion",
+      "errorType": "Safe Spacing",
+      "copperRegion": {
+        "fillObjectId": "e18391",
+        "sourcePrimitiveId": "e6181",
+        "name": "POUR1",
+        "net": "GND",
+        "layerId": 1,
+        "layerName": "Top Layer",
+        "fillFragmentSha256": "1b4cd0a6bc9e825f7f8f08671b3c3d498a70786cab1caf44773fefe9c945f983"
+      },
+      "teardrop": {
+        "objectId": "74ac48a7633a42ea",
+        "net": "PB12",
+        "layerId": 1,
+        "trackRef": "e1294",
+        "trackNet": "PB12",
+        "padRef": "e1c1fd6a8030d065e30",
+        "padRefOwner": "U1 (replacement component; source reference is its pin child ID)",
+        "matchingU1PinsOnNet": [
+          "25"
+        ]
+      },
+      "position": {
+        "x": 867.0740971619011,
+        "y": 397.3958917846635
+      },
+      "minimumDistance": 0.9873622876452938,
+      "requiredClearanceAsReturnedByEda": 1,
+      "clearanceUnit": "not explicitly serialized in DRC violation; source board safe-clearance rule declares mil",
+      "rawObjectTypes": [
+        "Copper Region(Filled)",
+        "TearDrop"
+      ]
+    },
+    {
+      "globalIndex": "err3",
+      "ruleName": "Copper_copperRegion",
+      "errorType": "Safe Spacing",
+      "copperRegion": {
+        "fillObjectId": "e18391",
+        "sourcePrimitiveId": "e6181",
+        "name": "POUR1",
+        "net": "GND",
+        "layerId": 1,
+        "layerName": "Top Layer",
+        "fillFragmentSha256": "1b4cd0a6bc9e825f7f8f08671b3c3d498a70786cab1caf44773fefe9c945f983"
+      },
+      "teardrop": {
+        "objectId": "99f60431fe08ceee",
+        "net": "+3.3V",
+        "layerId": 1,
+        "trackRef": "e1782",
+        "trackNet": "+3.3V",
+        "padRef": "e1c1fd6a8030d065e41",
+        "padRefOwner": "U1 (replacement component; source reference is its pin child ID)",
+        "matchingU1PinsOnNet": [
+          "9",
+          "24",
+          "36",
+          "48"
+        ]
+      },
+      "position": {
+        "x": 1076.2997365110236,
+        "y": 265.9779688639394
+      },
+      "minimumDistance": 0.9873656418875453,
+      "requiredClearanceAsReturnedByEda": 1,
+      "clearanceUnit": "not explicitly serialized in DRC violation; source board safe-clearance rule declares mil",
+      "rawObjectTypes": [
+        "Copper Region(Filled)",
+        "TearDrop"
+      ]
+    }
+  ],
+  "rootCauseValidation": {
+    "netMapsChanged": [],
+    "allU1PinNetsUnchanged": true,
+    "copperOutlineDefinitionEqualBeforeAfter": true,
+    "copperOutlineDefinitionSha256": "4f297f324e2825df79d45db190e819212a7bb416ad5ead26e386bb8f4344a4f7",
+    "storedFilledCopperEqualBeforeAfter": true,
+    "storedFilledCopperSha256": "4e4c5402bc2e4b974470999ce17cf264a226d071c9b3d29b7fa2dab6e78260a5",
+    "storedFillPolygonCountBeforeAfter": [
+      45,
+      45
+    ],
+    "ruleRecordEqualBeforeAfter": true,
+    "assessment": "The GND pour boundary and serialized fill are byte-semantically unchanged across replacement; DRC then reports four new clearances against teardrops attached to new U1 pin references, while the 48-pin network map is unchanged. This strongly supports a stale-fill hypothesis after importChanges; final causal confirmation requires repouring the GND region in an isolated clone and observing whether all four violations disappear without rule/net/boundary edits. No root cause is declared final yet."
+  },
+  "sourceEvidence": {
+    "beforePcbSha256": "eb309940453cf970ca48b00374c144f073a245b23579043ad225656d6e1566d8",
+    "afterPcbSha256": "0e0081618a8accdfdb3bd8d0e0552f2d3b4fcbfd70ccb0303b4a30fe7dd421ae",
+    "reportSha256": "ba9ca3b1f7f3dbee41d6f50d639066d04dc5ccac8fcff1536e994579a2a9590c",
+    "atomicAuditSha256": "e2ab1968b0103f699094b6fd095bc15fcfa6888b1e07e5cb9f7cd761f4abeec1",
+    "gndPourSourceId": "e6181",
+    "gndPourName": "POUR1",
+    "gndNet": "GND",
+    "gndLayerId": 1,
+    "gndLayerName": "Top Layer",
+    "clearanceRuleUnit": "mil"
+  }
+}

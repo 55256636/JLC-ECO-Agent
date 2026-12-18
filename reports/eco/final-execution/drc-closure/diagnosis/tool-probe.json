@@ -1,0 +1,21 @@
+[
+  {
+    "command": [
+      "C:\\Program Files\\lceda-pro\\lceda-pro.exe",
+      "doctor"
+    ],
+    "returnCode": 0,
+    "stdout": "\r\n{\"ok\":true,\"value\":{\"endpoint\":\"JLCEDAProadd81c7c\",\"connected\":true,\"bridgeVersion\":\"4.1.128.eafc08c8\",\"versionMatch\":true,\"resultChannel\":true},\"logs\":[],\"durationMs\":5}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Program Files\\lceda-pro\\lceda-pro.exe",
+      "session",
+      "list"
+    ],
+    "returnCode": 0,
+    "stdout": "\r\n{\"ok\":true,\"value\":[{\"sessionId\":\"91edcded-2e63-4eaa-84c6-756d44a877bc\",\"renderId\":2,\"status\":\"alive\",\"headless\":false,\"origin\":\"user\",\"path\":null,\"title\":\"嘉立创EDA(专业版) - V4.1.128\"},{\"sessionId\":\"e812239b-52cb-4823-8ef0-7db4de1c815d\",\"renderId\":3,\"status\":\"closed\",\"headless\":true,\"origin\":\"cli\",\"path\":\"C:\\\\Users\\\\14614\\\\AppData\\\\Local\\\\Temp\\\\jlc-eco-drc-readonly-20261218\\\\project\\\\STM32f103c8t6最小系统板.eprj3\",\"title\":null}],\"logs\":[],\"durationMs\":1}\n",
+    "stderr": ""
+  }
+]
