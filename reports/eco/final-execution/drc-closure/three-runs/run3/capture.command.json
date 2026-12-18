@@ -1,0 +1,15 @@
+{
+  "command": [
+    "C:\\Program Files\\lceda-pro\\lceda-pro.exe",
+    "invoke",
+    "--session",
+    "96f8a65a-1c05-4162-8a0d-d013fc0faf38",
+    "--code-file",
+    "D:\\JLC-ECO-Agent\\reports\\eco\\capture-clock-cap-eco-after.js",
+    "--timeout",
+    "180000"
+  ],
+  "exitCode": 0,
+  "durationSeconds": 7.063,
+  "stdoutSha256": "befe06201c48c46ff6739feeff57134b2d1a12bb7c7f273e71dcd27b2bd195c0"
+}

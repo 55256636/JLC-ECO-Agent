@@ -1,0 +1,61 @@
+{
+  "run": 2,
+  "sourcePreRepourTreeSha256": "bb93efb4106b9ed1371d22ca0433667a70df099c62297eb38861b0c40b26dc26",
+  "cloneBeforeTreeSha256": "bb93efb4106b9ed1371d22ca0433667a70df099c62297eb38861b0c40b26dc26",
+  "projectId": "7f7c42d634d077165b8e5faebd3b3c0f1c6d4f54ded81f7ae11bb679e7b73f41",
+  "u1": "GD32F103C8T6",
+  "repourStatus": "TOP_LAYER_COPPER_REBUILD_COMPLETED",
+  "repourBeforeDrc": {
+    "state": "failed",
+    "totalCount": 4
+  },
+  "repourAfterDrc": {
+    "state": "passed",
+    "totalCount": 0
+  },
+  "erc": {
+    "errors": 0,
+    "warnings": 2,
+    "semantic": [
+      [
+        "warn",
+        "ATTRMATCHCODE",
+        [
+          "LED1",
+          "LED2",
+          "U1",
+          "U3",
+          "U4"
+        ]
+      ],
+      [
+        "warn",
+        "CHECKFLOATPIN",
+        [
+          "TP1",
+          "TP2",
+          "TP3",
+          "TP4"
+        ]
+      ]
+    ]
+  },
+  "drc": {
+    "state": "passed",
+    "totalCount": 0,
+    "failedItems": 0,
+    "violations": []
+  },
+  "semanticHashes": {
+    "schematicTopology": "3586d82effb944c233b10cc59e89820ce36a4c3cc797cfad2b8c08327b6c8703",
+    "pcbTopology": "3586d82effb944c233b10cc59e89820ce36a4c3cc797cfad2b8c08327b6c8703",
+    "schematicBom": "9a838a3f4ded342b35e28e2dfaf813b16068303054b326314ca99e2007059526",
+    "pcbBom": "9a838a3f4ded342b35e28e2dfaf813b16068303054b326314ca99e2007059526",
+    "schematicErc": "4f0801d4f1f193bcb4a2ee3b20f78eb8091c32c3f3f73631630622d2b925a271",
+    "pcbDrc": "6b393309775be40f19dc175c23e9e8ea493bcf1392bf9ed24b70512ac3c27048"
+  },
+  "captureLog": "three-runs/run2/capture.log",
+  "captureLogSha256": "3dc2b466ab812325f5bfd1b45a3c9cbc9b687d6f6ae6f144b3476cd7ab5112f4",
+  "bomReferenceCount": 37,
+  "networkMapCount": 184
+}

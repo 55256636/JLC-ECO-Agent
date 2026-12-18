@@ -1,0 +1,15 @@
+{
+  "command": [
+    "C:\\Program Files\\lceda-pro\\lceda-pro.exe",
+    "invoke",
+    "--session",
+    "96f8a65a-1c05-4162-8a0d-d013fc0faf38",
+    "--code-file",
+    "D:\\JLC-ECO-Agent\\reports\\eco\\final-execution\\drc-closure\\repour\\rebuild_top_copper_layer.js",
+    "--timeout",
+    "180000"
+  ],
+  "exitCode": 0,
+  "durationSeconds": 12.812,
+  "stdoutSha256": "a2a2ea4933c9674175a6904e5ac6cc540ec7a42c32cf68bd083ceba55c58fa64"
+}

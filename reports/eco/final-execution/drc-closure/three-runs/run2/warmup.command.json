@@ -1,0 +1,15 @@
+{
+  "command": [
+    "C:\\Program Files\\lceda-pro\\lceda-pro.exe",
+    "invoke",
+    "--session",
+    "92c21d13-94e8-491a-a0f5-72fe37fcaaad",
+    "--code-file",
+    "D:\\JLC-ECO-Agent\\reports\\eco\\final-execution\\drc-closure\\three-runs\\run2\\warmup.js",
+    "--timeout",
+    "180000"
+  ],
+  "exitCode": 0,
+  "durationSeconds": 1.937,
+  "stdoutSha256": "2de071565a229a959678a7cb85d423b82f13fa42b400e3e2a32ebedd1409207d"
+}
